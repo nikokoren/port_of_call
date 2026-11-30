@@ -87,6 +87,28 @@ LANDMARKS = {
       "fact_ids": [
         "helsinki:11"
       ]
+    },
+    {
+      "name": "Relandersgrund café berth",
+      "position": [
+        24.958886,
+        60.169389
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFS_Relandersgrund_in_Helsinki-Norra_Hamnen.JPG",
+      "fact_ids": [
+        "helsinki:12"
+      ]
+    },
+    {
+      "name": "Allas Pool",
+      "position": [
+        24.95806,
+        60.16711
+      ],
+      "source_url": "https://mapcarta.com/W443717282",
+      "fact_ids": [
+        "helsinki:13"
+      ]
     }
   ],
   "turku": [
@@ -221,7 +243,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q7296211",
       "fact_ids": [
-        "rauma:7"
+        "rauma:7",
+        "rauma:12"
       ]
     },
     {
@@ -332,6 +355,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q31836743",
       "fact_ids": [
         "rotterdam:10"
+      ]
+    },
+    {
+      "name": "Rijnhaven",
+      "position": [
+        4.491389,
+        51.904169
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q2103005",
+      "fact_ids": [
+        "rotterdam:11"
       ]
     }
   ],
@@ -498,6 +532,28 @@ LANDMARKS = {
       "fact_ids": [
         "hamburg:11"
       ]
+    },
+    {
+      "name": "Flussschifferkirche",
+      "position": [
+        9.98526,
+        53.54459
+      ],
+      "source_url": "https://mapcarta.com/W166390033",
+      "fact_ids": [
+        "hamburg:12"
+      ]
+    },
+    {
+      "name": "Uwe wreck",
+      "position": [
+        9.78837,
+        53.559165
+      ],
+      "source_url": "https://wie.de/poi/uwe.888150680658",
+      "fact_ids": [
+        "hamburg:13"
+      ]
     }
   ],
   "bremerhaven": [
@@ -652,6 +708,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q102422914",
       "fact_ids": [
         "felixstowe:10"
+      ]
+    },
+    {
+      "name": "Electric Palace",
+      "position": [
+        1.289,
+        51.9466
+      ],
+      "source_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
+      "fact_ids": [
+        "felixstowe:13"
       ]
     }
   ],
@@ -811,6 +878,28 @@ LANDMARKS = {
       "fact_ids": [
         "los-angeles-long-beach:12"
       ]
+    },
+    {
+      "name": "Cabrillo Beach",
+      "position": [
+        -118.28143,
+        33.71039
+      ],
+      "source_url": "https://mapcarta.com/23010536",
+      "fact_ids": [
+        "los-angeles-long-beach:13"
+      ]
+    },
+    {
+      "name": "Lions Lighthouse",
+      "position": [
+        -118.194111,
+        33.76025
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q108292860",
+      "fact_ids": [
+        "los-angeles-long-beach:14"
+      ]
     }
   ],
   "new-york-new-jersey": [
@@ -943,7 +1032,8 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q85797367",
       "fact_ids": [
         "savannah:2",
-        "savannah:8"
+        "savannah:8",
+        "savannah:10"
       ]
     },
     {
@@ -1079,6 +1169,17 @@ LANDMARKS = {
       "fact_ids": [
         "seattle:11"
       ]
+    },
+    {
+      "name": "Seattle Great Wheel",
+      "position": [
+        -122.3425,
+        47.6061
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Seattle_Great_Wheel",
+      "fact_ids": [
+        "seattle:12"
+      ]
     }
   ],
   "charleston": [
@@ -1147,6 +1248,17 @@ LANDMARKS = {
       "fact_ids": [
         "charleston:9"
       ]
+    },
+    {
+      "name": "Crab Bank",
+      "position": [
+        -79.884733,
+        32.77844
+      ],
+      "source_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
+      "fact_ids": [
+        "charleston:10"
+      ]
     }
   ],
   "singapore": [
@@ -1190,6 +1302,28 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q2383204",
       "fact_ids": [
         "singapore:8"
+      ]
+    },
+    {
+      "name": "Kusu Island",
+      "position": [
+        103.86052,
+        1.223
+      ],
+      "source_url": "https://www.singaporecity360.com/attractions/kusu-island/",
+      "fact_ids": [
+        "singapore:11"
+      ]
+    },
+    {
+      "name": "Small Sister’s Island",
+      "position": [
+        103.83278,
+        1.21611
+      ],
+      "source_url": "https://mapcarta.com/16111250",
+      "fact_ids": [
+        "singapore:12"
       ]
     }
   ]

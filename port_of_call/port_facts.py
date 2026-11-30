@@ -19,6 +19,8 @@ FACTS = {
         ("Icebreakers keep Helsinki’s harbours open through winters when the sea freezes over.", 'https://en.wikipedia.org/wiki/Port_of_Helsinki'),
         ("Overnight ships to Stockholm leave from the South Harbour, right by Market Square.", 'https://en.wikipedia.org/wiki/Port_of_Helsinki'),
         ("A cabin on Helsinki’s harbor Ferris wheel doubles as a sauna.", 'https://skywheel.fi/en/experiences/'),
+        ("Finland’s oldest surviving lightship, Relandersgrund, serves coffee at Helsinki’s waterfront.", 'https://www.myhelsinki.fi/places/lightship-relandersgrund/'),
+        ("Allas Pool pumps in water from farther out to sea for swims beside Helsinki’s Market Square.", 'https://www.allaspool.fi/en/info/'),
     ],
     'turku': [
         ("Ferries from Turku thread through the Archipelago Sea and its tens of thousands of islands.", 'https://en.wikipedia.org/wiki/Archipelago_Sea'),
@@ -32,6 +34,7 @@ FACTS = {
         ("Ships have been built in Turku since 1737, when the first yard opened on the River Aura.", 'https://www.meyerturku.fi/en/about-us/history/'),
         ("The 1887 wooden barque Sigyn is a museum ship on the River Aura.", 'https://en.wikipedia.org/wiki/Sigyn_(ship)'),
         ("Forum Marinum, Turku’s maritime museum, sits on the riverbank among its museum ships.", 'https://en.wikipedia.org/wiki/Forum_Marinum'),
+        ("Turku’s official city animal is Posankka, a giant mash-up of a marzipan pig and a rubber duck.", 'https://wam.fi/en/public-artworks/posankka-2/'),
     ],
     'rauma': [
         ("Old Rauma is the largest unified wooden town in the Nordic countries.", 'https://whc.unesco.org/en/list/582/'),
@@ -46,6 +49,7 @@ FACTS = {
         ("Marela, a shipowner’s house in Old Rauma, shows how the town’s seafaring families lived.", 'https://www.visitrauma.fi/en/see-and-experience/unesco-world-heritage-sites/old-rauma/old-rauma-buildings'),
         ("Paper reels from Rauma’s mill roll straight to the port, Finland’s largest paper export hub.", 'https://en.wikipedia.org/wiki/Port_of_Rauma'),
         ("Kuuskajaskari, a former fortress island, lies about four kilometres west of Rauma’s port.", 'https://itameri.fi/en/leisure/sights-at-sea/fortresses/kuuskajaskari-vacation-and-fortress-island-rauma/'),
+        ("Rauma’s former nautical college now has a ship simulator called JENNY II, where visitors can steer.", 'https://rmm.fi/en/vieraile/exhibitions/'),
     ],
     'rotterdam': [
         ("Rotterdam was the world’s busiest port from 1962 until 2004.", 'https://en.wikipedia.org/wiki/Port_of_Rotterdam'),
@@ -59,6 +63,7 @@ FACTS = {
         ("Rotterdam’s Maritime Museum, founded in 1874, is the oldest in the Netherlands.", 'https://en.wikipedia.org/wiki/Maritime_Museum_Rotterdam'),
         ("Water taxis zip across the Maas, connecting Rotterdam’s waterfront neighbourhoods.", 'https://en.wikipedia.org/wiki/Transport_in_Rotterdam'),
         ("Rotterdam opened a floating dairy farm in Merwehaven, one of its former cargo harbors.", 'https://www.rotterdam.info/en/visit/finder-locations/floating-farm'),
+        ("Rotterdam planted a floating forest in Rijnhaven in 2016, using old sea buoys as tree planters.", 'https://dobberendbos.nl/en/?p=1341'),
     ],
     'antwerp': [
         ("Antwerp-Bruges is Europe’s second-largest port, after Rotterdam.", 'https://en.wikipedia.org/wiki/Port_of_Antwerp-Bruges'),
@@ -86,6 +91,8 @@ FACTS = {
         ("Hamburg’s Fish Market by the Elbe has opened early on Sunday mornings since 1703.", 'https://en.wikipedia.org/wiki/Fischmarkt_Hamburg-Altona'),
         ("The tide makes the Elbe at Hamburg rise and fall by about 3.6 metres twice a day.", 'https://www.hafen-hamburg.de/en/portofhamburg/tide/'),
         ("The International Maritime Museum fills Hamburg’s oldest surviving warehouse, Kaispeicher B.", 'https://en.wikipedia.org/wiki/Internationales_Maritimes_Museum_Hamburg'),
+        ("Hamburg’s floating church began as a Weser cargo barge in 1906 and was converted in 1952.", 'https://www.flussschifferkirche.de/de/die-flusi-und-kirche-im-hafen/geschichte'),
+        ("At low tide, the stern of the freighter Uwe, wrecked in 1975, sticks out of the Elbe at Blankenese.", 'https://www.hamburg-tourism.de/sehen-erleben/sehenswuerdigkeiten/die-schiffswracks-von-blankenese/'),
     ],
     'bremerhaven': [
         ("Bremerhaven imports and exports more cars than any other port in Europe.", 'https://en.wikipedia.org/wiki/Bremerhaven'),
@@ -100,6 +107,7 @@ FACTS = {
         ("The Kaiserschleuse lock, rebuilt in 2011, lets big ships into Bremerhaven’s enclosed docks.", 'https://www.bremenports.de/en/company/remit/projects/kaiserschleuse-lock'),
         ("Bremerhaven’s fishing port, the Fischereihafen, has landed North Sea catches since the 1890s.", 'https://en.wikipedia.org/wiki/Bremerhaven'),
         ("Elvis Presley arrived in Bremerhaven aboard the troopship General Randall on 1 October 1958.", 'https://www.bremerhaven.de/en/tourism/architecture-monuments/elvis-bronze-plaque.21405.html'),
+        ("Bremerhaven’s RAU IX hunted whales for oil that went into margarine. Now it’s a museum ship.", 'https://www.bremerhaven.de/en/events/sail-2025/ships/rau-ix-whaling-ship.159311.html'),
     ],
     'felixstowe': [
         ("Felixstowe is Britain’s busiest container port.", 'https://en.wikipedia.org/wiki/Port_of_Felixstowe'),
@@ -115,6 +123,7 @@ FACTS = {
         ("Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.", 'https://lv18.org/timeline/'),
         ("Felixstowe’s port began in 1875 as the Felixstowe Railway and Pier Company.", 'https://www.portoffelixstowe.co.uk/about/history/'),
         ("Felixstowe introduced driverless tractors that move containers alongside human-driven trucks.", 'https://www.portoffelixstowe.co.uk/2022/12/13/port-of-felixstowe-deploys-first-autonomous-trucks/'),
+        ("Harwich’s 1911 Electric Palace still has its original silent film screen and projection room.", 'https://ahfund.org.uk/anniversary/electric-palace-cinema'),
     ],
     'southampton': [
         ("Titanic set sail from Southampton on 10 April 1912.", 'https://en.wikipedia.org/wiki/Titanic'),
@@ -144,6 +153,8 @@ FACTS = {
         ("The San Pedro breakwater, finished in 1912, shelters LA’s outer harbor.", 'https://en.wikipedia.org/wiki/Port_of_Los_Angeles'),
         ("In 2020, Long Beach opened a taller bridge to Terminal Island to let bigger ships into the harbor.", 'https://www.transportation.gov/buildamerica/projects/gerald-desmond-bridge-replacement'),
         ("Los Angeles built Warehouse No. 1 in 1917 in response to the opening of the Panama Canal.", 'https://portoflosangeles.org/about/history/historical-port-landmarks'),
+        ("San Pedro’s Cabrillo Beach was built up with sand dredged from Los Angeles Harbor.", 'https://www.waterandpower.org/museum/Early_Views_of_San_Pedro_and_Wilmington.html'),
+        ("Rainbow Harbor’s Lions Lighthouse was built to raise awareness of blindness, not guide ships.", 'https://visitgaylongbeach.org/lions-lighthouse/'),
     ],
     'new-york-new-jersey': [
         ("Container shipping began here: the Ideal X sailed from Port Newark in 1956.", 'https://en.wikipedia.org/wiki/SS_Ideal_X'),
@@ -157,6 +168,7 @@ FACTS = {
         ("The lightship Ambrose, which once marked the harbor entrance, is now a museum ship.", 'https://en.wikipedia.org/wiki/Lightship_Ambrose'),
         ("The battleship Missouri, where Japan surrendered in 1945, was built at the Brooklyn Navy Yard.", 'https://en.wikipedia.org/wiki/USS_Missouri_(BB-63)'),
         ("On Governors Island, young oysters grow in tanks of harbor water to help rebuild New York’s reefs.", 'https://www.billionoysterproject.org/restoration'),
+        ("Old tugs and other abandoned vessels rust in a boat graveyard on Staten Island’s Arthur Kill shore.", 'https://www.baruch.cuny.edu/nycdata/hidden_gems/boat_graveyard.html'),
     ],
     'savannah': [
         ("Garden City is the largest single-operator container terminal in North America.", 'https://en.wikipedia.org/wiki/Port_of_Savannah'),
@@ -169,6 +181,7 @@ FACTS = {
         ("Old Fort Jackson, begun in 1808, is the oldest standing brick fort in Georgia.", 'https://en.wikipedia.org/wiki/Fort_James_Jackson'),
         ("Savannah’s River Street was laid out in 1834 and paved with stones once carried as ships’ ballast.", 'https://www.georgiahistory.com/ghmi_marker_updated/savannah-waterfront/'),
         ("Savannah’s 1858 Old Harbor Light lined up with a beacon on Fig Island to guide ships upriver.", 'https://sah-archipedia.org/buildings/GA-02-1.9'),
+        ("Savannah’s Georgia Queen used to be a floating casino on the Mississippi.", 'https://www.wtoc.com/story/33715445/savannah-riverboat-cruises-welcomes-georgia-queen-on-river-st/'),
     ],
     'houston': [
         ("The Port of Houston is a 50-mile-long string of terminals along the Houston Ship Channel.", 'https://en.wikipedia.org/wiki/Port_of_Houston'),
@@ -196,6 +209,7 @@ FACTS = {
         ("Seattle–Bainbridge Island is the busiest route of Washington State Ferries.", 'https://en.wikipedia.org/wiki/Washington_State_Ferries'),
         ("Every summer, thousands of salmon climb the fish ladder at the Ballard Locks on their way upstream.", 'https://en.wikipedia.org/wiki/Ballard_Locks'),
         ("Seattle’s 1909 fireboat Duwamish had a bow designed to ram burning wooden ships in shallow water.", 'https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrptfireboatduwamish.pdf#page=2'),
+        ("Seattle’s Great Wheel sticks out nearly 40 feet past the end of Pier 57, over Elliott Bay.", 'https://seattlegreatwheel.com/faq'),
     ],
     'charleston': [
         ("Fort Sumter, at the harbor entrance, saw the first shots of the US Civil War in 1861.", 'https://en.wikipedia.org/wiki/Fort_Sumter'),
@@ -208,6 +222,7 @@ FACTS = {
         ("Rainbow Row’s pastel houses line East Bay Street, near the harbor.", 'https://en.wikipedia.org/wiki/Rainbow_Row'),
         ("Morris Island Lighthouse, from 1876, now stands in the sea as the shore has washed away.", 'https://en.wikipedia.org/wiki/Morris_Island_Lighthouse'),
         ("The Charleston Navy Yard built and repaired warships from 1901 until it closed in 1996.", 'https://en.wikipedia.org/wiki/Charleston_Naval_Shipyard'),
+        ("Charleston’s Crab Bank seabird island was rebuilt with sediment dredged from the shipping channel.", 'https://www.sac.usace.army.mil/Media/News-Stories/Article/2901290/crab-bank-seabird-sanctuary-a-landmark-legacy/'),
     ],
     'singapore': [
         ("Modern Singapore began as a British trading port in 1819.", 'https://en.wikipedia.org/wiki/Founding_of_modern_Singapore'),
@@ -221,6 +236,8 @@ FACTS = {
         ("Jurong Island, Singapore’s oil and chemical hub, was made by joining seven smaller islands.", 'https://en.wikipedia.org/wiki/Jurong_Island'),
         ("Horsburgh Lighthouse, lit in 1851, marks the eastern entrance to the Singapore Strait.", 'https://en.wikipedia.org/wiki/Horsburgh_Lighthouse'),
         ("Bumboats once carried cargo up the Singapore River; today they carry visitors.", 'https://en.wikipedia.org/wiki/Bumboat'),
+        ("Legend says Kusu Island was a giant tortoise that turned into land to save shipwrecked sailors.", 'https://www.sla.gov.sg/articles/kusu-island/'),
+        ("Singapore’s Small Sister’s Island has a hatchery for sea turtle eggs.", 'https://www.nparks.gov.sg/visit/parks/park-detail/sisters-islands-marine-park'),
     ],
 }
 

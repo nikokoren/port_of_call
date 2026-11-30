@@ -102,6 +102,32 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Relandersgrund café berth",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFS_Relandersgrund_in_Helsinki-Norra_Hamnen.JPG",
+      "facts": [
+        12
+      ],
+      "position": [
+        24.958886,
+        60.169389
+      ],
+      "decision": "added",
+      "reason": "The pin marks the public berth at Meritullintori."
+    },
+    {
+      "name": "Allas Pool",
+      "source_url": "https://mapcarta.com/W443717282",
+      "facts": [
+        13
+      ],
+      "position": [
+        24.95806,
+        60.16711
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "turku": [
@@ -253,7 +279,8 @@
     {
       "name": "Maritime Museum",
       "facts": [
-        7
+        7,
+        12
       ],
       "qid": "Q7296211",
       "position": [
@@ -392,6 +419,19 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Rijnhaven",
+      "qid": "Q2103005",
+      "facts": [
+        11
+      ],
+      "position": [
+        4.491389,
+        51.904169
+      ],
+      "decision": "added",
+      "reason": "This is where the trees originally floated."
     }
   ],
   "antwerp": [
@@ -587,6 +627,32 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Flussschifferkirche",
+      "source_url": "https://mapcarta.com/W166390033",
+      "facts": [
+        12
+      ],
+      "position": [
+        9.98526,
+        53.54459
+      ],
+      "decision": "added",
+      "reason": "The pin marks the public berth at Kajen."
+    },
+    {
+      "name": "Uwe wreck",
+      "source_url": "https://wie.de/poi/uwe.888150680658",
+      "facts": [
+        13
+      ],
+      "position": [
+        9.78837,
+        53.559165
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "bremerhaven": [
@@ -790,6 +856,19 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Electric Palace",
+      "source_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
+      "facts": [
+        13
+      ],
+      "position": [
+        1.289,
+        51.9466
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "southampton": [
@@ -976,6 +1055,32 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Cabrillo Beach",
+      "source_url": "https://mapcarta.com/23010536",
+      "facts": [
+        13
+      ],
+      "position": [
+        -118.28143,
+        33.71039
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Lions Lighthouse",
+      "qid": "Q108292860",
+      "facts": [
+        14
+      ],
+      "position": [
+        -118.194111,
+        33.76025
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "new-york-new-jersey": [
@@ -1135,7 +1240,8 @@
       "name": "River Street",
       "facts": [
         2,
-        8
+        8,
+        10
       ],
       "qid": "Q85797367",
       "position": [
@@ -1302,6 +1408,19 @@
       ],
       "decision": "added",
       "reason": "The pin marks the fireboat’s public museum berth."
+    },
+    {
+      "name": "Seattle Great Wheel",
+      "source_url": "https://en.wikipedia.org/wiki/Seattle_Great_Wheel",
+      "facts": [
+        12
+      ],
+      "position": [
+        -122.3425,
+        47.6061
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "charleston": [
@@ -1392,6 +1511,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Crab Bank",
+      "source_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
+      "facts": [
+        10
+      ],
+      "position": [
+        -79.884733,
+        32.77844
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "singapore": [
@@ -1454,6 +1586,32 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Kusu Island",
+      "source_url": "https://www.singaporecity360.com/attractions/kusu-island/",
+      "facts": [
+        11
+      ],
+      "position": [
+        103.86052,
+        1.223
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Small Sister’s Island",
+      "source_url": "https://mapcarta.com/16111250",
+      "facts": [
+        12
+      ],
+      "position": [
+        103.83278,
+        1.21611
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ]
 }
