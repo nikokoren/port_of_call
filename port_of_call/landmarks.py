@@ -587,6 +587,17 @@ LANDMARKS = {
         "bremerhaven:2",
         "bremerhaven:4"
       ]
+    },
+    {
+      "name": "Columbus Quay",
+      "position": [
+        8.552778,
+        53.560278
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1112828",
+      "fact_ids": [
+        "bremerhaven:11"
+      ]
     }
   ],
   "felixstowe": [
@@ -676,6 +687,28 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q7569186",
       "fact_ids": [
         "southampton:4"
+      ]
+    },
+    {
+      "name": "Empress Dock",
+      "position": [
+        -1.39503,
+        50.89055
+      ],
+      "source_url": "https://mapcarta.com/35567606",
+      "fact_ids": [
+        "southampton:10"
+      ]
+    },
+    {
+      "name": "Trafalgar Dry Dock",
+      "position": [
+        -1.401,
+        50.8939
+      ],
+      "source_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
+      "fact_ids": [
+        "southampton:11"
       ]
     }
   ],
@@ -909,7 +942,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q85797367",
       "fact_ids": [
-        "savannah:2"
+        "savannah:2",
+        "savannah:8"
       ]
     },
     {
@@ -921,6 +955,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q7859692",
       "fact_ids": [
         "savannah:3"
+      ]
+    },
+    {
+      "name": "Old Harbor Light",
+      "position": [
+        -81.08429,
+        32.07932
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+      "fact_ids": [
+        "savannah:9"
       ]
     }
   ],

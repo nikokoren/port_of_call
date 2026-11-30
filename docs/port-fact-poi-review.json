@@ -2347,6 +2347,110 @@
         }
       ],
       "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "savannah:8",
+      "text": "Savannah’s River Street was laid out in 1834 and paved with stones once carried as ships’ ballast.",
+      "source_url": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-waterfront/",
+      "places": [
+        {
+          "name": "River Street",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
+          "position": [
+            -81.09951,
+            32.085792
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "savannah:9",
+      "text": "Savannah’s 1858 Old Harbor Light lined up with a beacon on Fig Island to guide ships upriver.",
+      "source_url": "https://sah-archipedia.org/buildings/GA-02-1.9",
+      "places": [
+        {
+          "name": "Old Harbor Light",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+          "position": [
+            -81.08429,
+            32.07932
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "southampton:10",
+      "text": "Queen Victoria opened Empress Dock in 1890 so deep-draft ships could berth at any stage of the tide.",
+      "source_url": "https://www.southamptonvts.co.uk/media/remk2nzv/master-plan-2016-2035-consultation-document-oct-2016.pdf#page=8",
+      "places": [
+        {
+          "name": "Empress Dock",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/35567606",
+          "position": [
+            -1.39503,
+            50.89055
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "southampton:11",
+      "text": "Southampton’s Trafalgar Dry Dock opened in 1905 and was enlarged twice by 1922.",
+      "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1340039",
+      "places": [
+        {
+          "name": "Trafalgar Dry Dock",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
+          "position": [
+            -1.401,
+            50.8939
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "bremerhaven:11",
+      "text": "Elvis Presley arrived in Bremerhaven aboard the troopship General Randall on 1 October 1958.",
+      "source_url": "https://www.bremerhaven.de/en/tourism/architecture-monuments/elvis-bronze-plaque.21405.html",
+      "places": [
+        {
+          "name": "Columbus Quay",
+          "decision": "added",
+          "reason": "The pin marks the cruise terminal by the quay where the plaque is displayed.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1112828",
+          "position": [
+            8.552778,
+            53.560278
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "felixstowe:11",
+      "text": "Felixstowe’s port began in 1875 as the Felixstowe Railway and Pier Company.",
+      "source_url": "https://www.portoffelixstowe.co.uk/about/history/",
+      "places": [],
+      "review_note": "Starred in the maintainer’s second review. The fact is about the company’s founding, before the layout of the modern terminal."
+    },
+    {
+      "fact_id": "felixstowe:12",
+      "text": "Felixstowe introduced driverless tractors that move containers alongside human-driven trucks.",
+      "source_url": "https://www.portoffelixstowe.co.uk/2022/12/13/port-of-felixstowe-deploys-first-autonomous-trucks/",
+      "places": [],
+      "review_note": "Starred in the maintainer’s second review. The tractors move around the terminal. The source does not identify a fixed operating point."
     }
   ]
 }

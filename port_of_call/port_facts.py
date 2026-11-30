@@ -99,6 +99,7 @@ FACTS = {
         ("The famous polar research icebreaker Polarstern has its home port in Bremerhaven.", 'https://en.wikipedia.org/wiki/RV_Polarstern'),
         ("The Kaiserschleuse lock, rebuilt in 2011, lets big ships into Bremerhaven’s enclosed docks.", 'https://www.bremenports.de/en/company/remit/projects/kaiserschleuse-lock'),
         ("Bremerhaven’s fishing port, the Fischereihafen, has landed North Sea catches since the 1890s.", 'https://en.wikipedia.org/wiki/Bremerhaven'),
+        ("Elvis Presley arrived in Bremerhaven aboard the troopship General Randall on 1 October 1958.", 'https://www.bremerhaven.de/en/tourism/architecture-monuments/elvis-bronze-plaque.21405.html'),
     ],
     'felixstowe': [
         ("Felixstowe is Britain’s busiest container port.", 'https://en.wikipedia.org/wiki/Port_of_Felixstowe'),
@@ -112,6 +113,8 @@ FACTS = {
         ("Trinity House, which runs England’s lighthouses, has its operations base in Harwich.", 'https://en.wikipedia.org/wiki/Trinity_House'),
         ("A small foot ferry links Harwich, Shotley and Felixstowe across the harbour in summer.", 'https://en.wikipedia.org/wiki/Harwich_Harbour_Ferry'),
         ("Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.", 'https://lv18.org/timeline/'),
+        ("Felixstowe’s port began in 1875 as the Felixstowe Railway and Pier Company.", 'https://www.portoffelixstowe.co.uk/about/history/'),
+        ("Felixstowe introduced driverless tractors that move containers alongside human-driven trucks.", 'https://www.portoffelixstowe.co.uk/2022/12/13/port-of-felixstowe-deploys-first-autonomous-trucks/'),
     ],
     'southampton': [
         ("Titanic set sail from Southampton on 10 April 1912.", 'https://en.wikipedia.org/wiki/Titanic'),
@@ -124,6 +127,8 @@ FACTS = {
         ("SS Shieldhall, a 1955 steamship, still sails from Southampton as a working museum.", 'https://en.wikipedia.org/wiki/SS_Shieldhall'),
         ("Southampton is Cunard’s home port, where the Queen Mary 2 begins its transatlantic crossings.", 'https://en.wikipedia.org/wiki/Port_of_Southampton'),
         ("Southampton was a key embarkation port for the D-Day landings in 1944.", 'https://en.wikipedia.org/wiki/Port_of_Southampton'),
+        ("Queen Victoria opened Empress Dock in 1890 so deep-draft ships could berth at any stage of the tide.", 'https://www.southamptonvts.co.uk/media/remk2nzv/master-plan-2016-2035-consultation-document-oct-2016.pdf#page=8'),
+        ("Southampton’s Trafalgar Dry Dock opened in 1905 and was enlarged twice by 1922.", 'https://historicengland.org.uk/listing/the-list/list-entry/1340039'),
     ],
     'los-angeles-long-beach': [
         ("Together, Los Angeles and Long Beach are the busiest container port complex in the US.", 'https://en.wikipedia.org/wiki/San_Pedro_Bay_Port_Complex'),
@@ -162,6 +167,8 @@ FACTS = {
         ("The Savannah Harbor was deepened to 47 ft in 2022 for bigger container ships.", 'https://en.wikipedia.org/wiki/Port_of_Savannah'),
         ("In 1819 the SS Savannah left here on the first transatlantic voyage made partly by steam.", 'https://en.wikipedia.org/wiki/SS_Savannah'),
         ("Old Fort Jackson, begun in 1808, is the oldest standing brick fort in Georgia.", 'https://en.wikipedia.org/wiki/Fort_James_Jackson'),
+        ("Savannah’s River Street was laid out in 1834 and paved with stones once carried as ships’ ballast.", 'https://www.georgiahistory.com/ghmi_marker_updated/savannah-waterfront/'),
+        ("Savannah’s 1858 Old Harbor Light lined up with a beacon on Fig Island to guide ships upriver.", 'https://sah-archipedia.org/buildings/GA-02-1.9'),
     ],
     'houston': [
         ("The Port of Houston is a 50-mile-long string of terminals along the Houston Ship Channel.", 'https://en.wikipedia.org/wiki/Port_of_Houston'),

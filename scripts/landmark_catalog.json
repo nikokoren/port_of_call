@@ -692,6 +692,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Columbus Quay",
+      "qid": "Q1112828",
+      "facts": [
+        11
+      ],
+      "position": [
+        8.552778,
+        53.560278
+      ],
+      "decision": "added",
+      "reason": "The pin marks the cruise terminal by the quay where the plaque is displayed."
     }
   ],
   "felixstowe": [
@@ -818,6 +831,32 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Empress Dock",
+      "source_url": "https://mapcarta.com/35567606",
+      "facts": [
+        10
+      ],
+      "position": [
+        -1.39503,
+        50.89055
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Trafalgar Dry Dock",
+      "source_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
+      "facts": [
+        11
+      ],
+      "position": [
+        -1.401,
+        50.8939
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "los-angeles-long-beach": [
@@ -1095,7 +1134,8 @@
     {
       "name": "River Street",
       "facts": [
-        2
+        2,
+        8
       ],
       "qid": "Q85797367",
       "position": [
@@ -1117,6 +1157,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Old Harbor Light",
+      "source_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+      "facts": [
+        9
+      ],
+      "position": [
+        -81.08429,
+        32.07932
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "houston": [
