@@ -2,6 +2,8 @@
 
 All **169 port facts** were reviewed on 12 November 2026. The catalog grows from **30 to 97** sourced reference places: **67 additions** across the sixteen harbors. **89 facts** now have at least one associated POI. The complete [fact-by-fact review](port-fact-poi-review.json) retains the original fact, source, accepted places and reasons for exclusions. Coordinates come from verified Wikidata entities under CC0; no per-installation lookup or paid service is added.
 
+On 30 November 2026, 32 starred facts from three further reviews were added. The catalog now covers 119 places and 116 linked facts. The historical counts below describe the 12 November review.
+
 ## Show the place mentioned in the fact
 
 The backend orders the current fact's associated POIs first and marks them `fact_related`. When **Show port facts?** is enabled and the fact is actually visible in the layout, the client gives its POI first chance at label space before ordinary ship-name labels. The same association rotates with the fact, including multi-harbor rotations and Finnish snapshots forwarded through the world backend. Multiple facts can reference the same place: both Ballard Locks blurbs select Ballard Locks.
@@ -37,7 +39,7 @@ Museum names describe fixed display sites, never a real-time AIS fix. Ferry cros
 - The English Tuas Port title resolved to the entire Port of Singapore, not the actual Tuas site. That coordinate was rejected. The similarly ambiguous Port House and Marela searches were corrected to the Antwerp and Rauma entities before inclusion.
 - Operating ships such as Polarstern and Shieldhall do not become fixed map points. Historical voyages, people, operators, broad river routes and distant destinations are not pinned as local sites. Horsburgh Lighthouse is too far east for the curated Singapore view. Full per-fact reasons are retained in the review.
 
-The [source catalog](landmark-sources.json) retains coordinates, entity URLs and fact associations. [The refresh script](../scripts/build_landmarks.py) uses explicitly reviewed entity IDs, preferred Earth-coordinate claims and a harbor-vicinity check; it rejects ambiguity and only stages a review file. It does not silently overwrite the production catalog. [Its input](../scripts/landmark_catalog.json) includes the five withheld candidates.
+The [source catalog](landmark-sources.json) retains coordinates, entity URLs and fact associations. [The refresh script](../scripts/build_landmarks.py) uses explicitly reviewed entity IDs or sourced fixed coordinates, checks harbor vicinity, and stages an output for review. It rejects ambiguous Wikidata coordinates. It does not silently overwrite the production catalog. [Its input](../scripts/landmark_catalog.json) includes the five withheld candidates.
 
 ## Verification and preview provenance
 

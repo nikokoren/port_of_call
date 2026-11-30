@@ -1,4 +1,4 @@
-"""Refresh reviewed landmark candidates from CC0 Wikidata, without publishing them."""
+"""Refresh reviewed landmark candidates from Wikidata and reviewed coordinates, without publishing them."""
 import json
 import math
 from pathlib import Path
@@ -30,7 +30,7 @@ def main():
     # whole port, company headquarters or a different town with the same name.
     from port_of_call.model import HARBORS
     catalog = json.loads((ROOT/'scripts/landmark_catalog.json').read_text())
-    ids = sorted({r['qid'] for rows in catalog.values() for r in rows if r['decision'] == 'added'})
+    ids = sorted({r['qid'] for rows in catalog.values() for r in rows if r['decision'] == 'added' and 'qid' in r})
     entities = {}
     for offset in range(0, len(ids), 40):
         entities.update(get('https://www.wikidata.org/w/api.php', action='wbgetentities',
@@ -40,12 +40,20 @@ def main():
         result = []
         for row in rows:
             if row['decision'] != 'added': continue
-            point = coordinate(entities[row['qid']])
+            if 'qid' in row:
+                point = coordinate(entities[row['qid']])
+                source_url = 'https://www.wikidata.org/wiki/'+row['qid']
+            else:
+                point = row['position']
+                source_url = row['source_url']
+                lon, lat = point
+                if not (-180 <= lon <= 180 and -90 <= lat <= 90 and source_url.startswith('https://')):
+                    raise ValueError('Invalid reviewed location: '+row['name'])
             center = HARBORS[port].get('focus') or HARBORS[port]['center']
             distance = 111*math.hypot((point[0]-center[0])*math.cos(math.radians(center[1])), point[1]-center[1])
             if distance > 75: raise ValueError('Review coordinate outside harbor vicinity: '+port+' / '+row['name'])
             result.append(dict(name=row['name'], position=point,
-                source_url='https://www.wikidata.org/wiki/'+row['qid'],
+                source_url=source_url,
                 fact_ids=[f'{port}:{index}' for index in row['facts']]))
         landmarks[port] = result
     (ROOT/'var').mkdir(exist_ok=True)

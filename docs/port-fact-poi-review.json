@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-11-12",
+  "reviewed_on": "2026-11-30",
   "facts": [
     {
       "fact_id": "helsinki:0",
@@ -2203,6 +2203,549 @@
       "source_url": "https://en.wikipedia.org/wiki/Bumboat",
       "places": [],
       "review_note": "A long river and moving boats, without a specific fixed landing named."
+    },
+    {
+      "fact_id": "helsinki:11",
+      "text": "A cabin on Helsinki’s harbor Ferris wheel doubles as a sauna.",
+      "source_url": "https://skywheel.fi/en/experiences/",
+      "places": [
+        {
+          "name": "SkyWheel Helsinki",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q24866579",
+          "position": [
+            24.959778,
+            60.167167
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "rauma:11",
+      "text": "Kuuskajaskari, a former fortress island, lies about four kilometres west of Rauma’s port.",
+      "source_url": "https://itameri.fi/en/leisure/sights-at-sea/fortresses/kuuskajaskari-vacation-and-fortress-island-rauma/",
+      "places": [
+        {
+          "name": "Kuuskajaskari",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q11873838",
+          "position": [
+            21.366667,
+            61.136667
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "rotterdam:10",
+      "text": "Rotterdam opened a floating dairy farm in Merwehaven, one of its former cargo harbors.",
+      "source_url": "https://www.rotterdam.info/en/visit/finder-locations/floating-farm",
+      "places": [
+        {
+          "name": "Floating Farm",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q31836743",
+          "position": [
+            4.414561,
+            51.9128
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "felixstowe:10",
+      "text": "Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.",
+      "source_url": "https://lv18.org/timeline/",
+      "places": [
+        {
+          "name": "LV18 museum berth",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q102422914",
+          "position": [
+            1.286611,
+            51.9485
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:11",
+      "text": "In 2020, Long Beach opened a taller bridge to Terminal Island to let bigger ships into the harbor.",
+      "source_url": "https://www.transportation.gov/buildamerica/projects/gerald-desmond-bridge-replacement",
+      "places": [
+        {
+          "name": "Gateway Bridge",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q104864023",
+          "position": [
+            -118.2213,
+            33.76488
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:12",
+      "text": "Los Angeles built Warehouse No. 1 in 1917 in response to the opening of the Panama Canal.",
+      "source_url": "https://portoflosangeles.org/about/history/historical-port-landmarks",
+      "places": [
+        {
+          "name": "Warehouse No. 1",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
+          "position": [
+            -118.271389,
+            33.720833
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "new-york-new-jersey:10",
+      "text": "On Governors Island, young oysters grow in tanks of harbor water to help rebuild New York’s reefs.",
+      "source_url": "https://www.billionoysterproject.org/restoration",
+      "places": [
+        {
+          "name": "Governors Island Pier 101",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://dos.ny.gov/f-2023-0347#page=17",
+          "position": [
+            -74.012222,
+            40.691556
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "seattle:11",
+      "text": "Seattle’s 1909 fireboat Duwamish had a bow designed to ram burning wooden ships in shallow water.",
+      "source_url": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrptfireboatduwamish.pdf#page=2",
+      "places": [
+        {
+          "name": "Historic Ships Wharf",
+          "decision": "added",
+          "reason": "The pin marks the fireboat’s public museum berth.",
+          "reference_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
+          "position": [
+            -122.3353,
+            47.627778
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "savannah:8",
+      "text": "Savannah’s River Street was laid out in 1834 and paved with stones once carried as ships’ ballast.",
+      "source_url": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-waterfront/",
+      "places": [
+        {
+          "name": "River Street",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
+          "position": [
+            -81.09951,
+            32.085792
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "savannah:9",
+      "text": "Savannah’s 1858 Old Harbor Light lined up with a beacon on Fig Island to guide ships upriver.",
+      "source_url": "https://sah-archipedia.org/buildings/GA-02-1.9",
+      "places": [
+        {
+          "name": "Old Harbor Light",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+          "position": [
+            -81.08429,
+            32.07932
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "southampton:10",
+      "text": "Queen Victoria opened Empress Dock in 1890 so deep-draft ships could berth at any stage of the tide.",
+      "source_url": "https://www.southamptonvts.co.uk/media/remk2nzv/master-plan-2016-2035-consultation-document-oct-2016.pdf#page=8",
+      "places": [
+        {
+          "name": "Empress Dock",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/35567606",
+          "position": [
+            -1.39503,
+            50.89055
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "southampton:11",
+      "text": "Southampton’s Trafalgar Dry Dock opened in 1905 and was enlarged twice by 1922.",
+      "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1340039",
+      "places": [
+        {
+          "name": "Trafalgar Dry Dock",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
+          "position": [
+            -1.401,
+            50.8939
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "bremerhaven:11",
+      "text": "Elvis Presley arrived in Bremerhaven aboard the troopship General Randall on 1 October 1958.",
+      "source_url": "https://www.bremerhaven.de/en/tourism/architecture-monuments/elvis-bronze-plaque.21405.html",
+      "places": [
+        {
+          "name": "Columbus Quay",
+          "decision": "added",
+          "reason": "The pin marks the cruise terminal by the quay where the plaque is displayed.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1112828",
+          "position": [
+            8.552778,
+            53.560278
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "felixstowe:11",
+      "text": "Felixstowe’s port began in 1875 as the Felixstowe Railway and Pier Company.",
+      "source_url": "https://www.portoffelixstowe.co.uk/about/history/",
+      "places": [],
+      "review_note": "Starred in the maintainer’s second review. The fact is about the company’s founding, before the layout of the modern terminal."
+    },
+    {
+      "fact_id": "felixstowe:12",
+      "text": "Felixstowe introduced driverless tractors that move containers alongside human-driven trucks.",
+      "source_url": "https://www.portoffelixstowe.co.uk/2022/12/13/port-of-felixstowe-deploys-first-autonomous-trucks/",
+      "places": [],
+      "review_note": "Starred in the maintainer’s second review. The tractors move around the terminal. The source does not identify a fixed operating point."
+    },
+    {
+      "fact_id": "helsinki:12",
+      "text": "Finland’s oldest surviving lightship, Relandersgrund, serves coffee at Helsinki’s waterfront.",
+      "source_url": "https://www.myhelsinki.fi/places/lightship-relandersgrund/",
+      "places": [
+        {
+          "name": "Relandersgrund café berth",
+          "decision": "added",
+          "reason": "The pin marks the public berth at Meritullintori.",
+          "reference_url": "https://commons.wikimedia.org/wiki/File%3AFS_Relandersgrund_in_Helsinki-Norra_Hamnen.JPG",
+          "position": [
+            24.958886,
+            60.169389
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "helsinki:13",
+      "text": "Allas Pool pumps in water from farther out to sea for swims beside Helsinki’s Market Square.",
+      "source_url": "https://www.allaspool.fi/en/info/",
+      "places": [
+        {
+          "name": "Allas Pool",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/W443717282",
+          "position": [
+            24.95806,
+            60.16711
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "turku:11",
+      "text": "Turku’s official city animal is Posankka, a giant mash-up of a marzipan pig and a rubber duck.",
+      "source_url": "https://wam.fi/en/public-artworks/posankka-2/",
+      "places": [
+        {
+          "name": "Posankka",
+          "decision": "not_added",
+          "reason": "The verified place falls outside the estimated ship display for both approved harbor cameras.",
+          "reference_url": "https://mapcarta.com/N440199611",
+          "position": [
+            22.28957,
+            60.45859
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "rauma:12",
+      "text": "Rauma’s former nautical college now has a ship simulator called JENNY II, where visitors can steer.",
+      "source_url": "https://rmm.fi/en/vieraile/exhibitions/",
+      "places": [
+        {
+          "name": "Maritime Museum",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7296211",
+          "position": [
+            21.5,
+            61.133333
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "rotterdam:11",
+      "text": "Rotterdam planted a floating forest in Rijnhaven in 2016, using old sea buoys as tree planters.",
+      "source_url": "https://dobberendbos.nl/en/?p=1341",
+      "places": [
+        {
+          "name": "Rijnhaven",
+          "decision": "added",
+          "reason": "This is where the trees originally floated.",
+          "reference_url": "https://www.wikidata.org/wiki/Q2103005",
+          "position": [
+            4.491389,
+            51.904169
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "hamburg:12",
+      "text": "Hamburg’s floating church began as a Weser cargo barge in 1906 and was converted in 1952.",
+      "source_url": "https://www.flussschifferkirche.de/de/die-flusi-und-kirche-im-hafen/geschichte",
+      "places": [
+        {
+          "name": "Flussschifferkirche",
+          "decision": "added",
+          "reason": "The pin marks the public berth at Kajen.",
+          "reference_url": "https://mapcarta.com/W166390033",
+          "position": [
+            9.98526,
+            53.54459
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "hamburg:13",
+      "text": "At low tide, the stern of the freighter Uwe, wrecked in 1975, sticks out of the Elbe at Blankenese.",
+      "source_url": "https://www.hamburg-tourism.de/sehen-erleben/sehenswuerdigkeiten/die-schiffswracks-von-blankenese/",
+      "places": [
+        {
+          "name": "Uwe wreck",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://wie.de/poi/uwe.888150680658",
+          "position": [
+            9.78837,
+            53.559165
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "bremerhaven:12",
+      "text": "Bremerhaven’s RAU IX hunted whales for oil that went into margarine. Now it’s a museum ship.",
+      "source_url": "https://www.bremerhaven.de/en/events/sail-2025/ships/rau-ix-whaling-ship.159311.html",
+      "places": [],
+      "review_note": "Starred in the maintainer’s third review. The museum ship was moved to a different berth, so its former berth would be misleading."
+    },
+    {
+      "fact_id": "felixstowe:13",
+      "text": "Harwich’s 1911 Electric Palace still has its original silent film screen and projection room.",
+      "source_url": "https://ahfund.org.uk/anniversary/electric-palace-cinema",
+      "places": [
+        {
+          "name": "Electric Palace",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
+          "position": [
+            1.289,
+            51.9466
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:13",
+      "text": "San Pedro’s Cabrillo Beach was built up with sand dredged from Los Angeles Harbor.",
+      "source_url": "https://www.waterandpower.org/museum/Early_Views_of_San_Pedro_and_Wilmington.html",
+      "places": [
+        {
+          "name": "Cabrillo Beach",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/23010536",
+          "position": [
+            -118.28143,
+            33.71039
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:14",
+      "text": "Rainbow Harbor’s Lions Lighthouse was built to raise awareness of blindness, not guide ships.",
+      "source_url": "https://visitgaylongbeach.org/lions-lighthouse/",
+      "places": [
+        {
+          "name": "Lions Lighthouse",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q108292860",
+          "position": [
+            -118.194111,
+            33.76025
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "new-york-new-jersey:11",
+      "text": "Old tugs and other abandoned vessels rust in a boat graveyard on Staten Island’s Arthur Kill shore.",
+      "source_url": "https://www.baruch.cuny.edu/nycdata/hidden_gems/boat_graveyard.html",
+      "places": [
+        {
+          "name": "Staten Island Boat Graveyard",
+          "decision": "not_added",
+          "reason": "The verified place falls outside the estimated ship display for both approved harbor cameras.",
+          "reference_url": "https://mapcarta.com/N10289645209",
+          "position": [
+            -74.2161,
+            40.55715
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "savannah:10",
+      "text": "Savannah’s Georgia Queen used to be a floating casino on the Mississippi.",
+      "source_url": "https://www.wtoc.com/story/33715445/savannah-riverboat-cruises-welcomes-georgia-queen-on-river-st/",
+      "places": [
+        {
+          "name": "River Street",
+          "decision": "existing",
+          "reason": "The pin marks the waterfront the riverboat sails from.",
+          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
+          "position": [
+            -81.09951,
+            32.085792
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "seattle:12",
+      "text": "Seattle’s Great Wheel sticks out nearly 40 feet past the end of Pier 57, over Elliott Bay.",
+      "source_url": "https://seattlegreatwheel.com/faq",
+      "places": [
+        {
+          "name": "Seattle Great Wheel",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/Seattle_Great_Wheel",
+          "position": [
+            -122.3425,
+            47.6061
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "charleston:10",
+      "text": "Charleston’s Crab Bank seabird island was rebuilt with sediment dredged from the shipping channel.",
+      "source_url": "https://www.sac.usace.army.mil/Media/News-Stories/Article/2901290/crab-bank-seabird-sanctuary-a-landmark-legacy/",
+      "places": [
+        {
+          "name": "Crab Bank",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
+          "position": [
+            -79.884733,
+            32.77844
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "singapore:11",
+      "text": "Legend says Kusu Island was a giant tortoise that turned into land to save shipwrecked sailors.",
+      "source_url": "https://www.sla.gov.sg/articles/kusu-island/",
+      "places": [
+        {
+          "name": "Kusu Island",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.singaporecity360.com/attractions/kusu-island/",
+          "position": [
+            103.86052,
+            1.223
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "singapore:12",
+      "text": "Singapore’s Small Sister’s Island has a hatchery for sea turtle eggs.",
+      "source_url": "https://www.nparks.gov.sg/visit/parks/park-detail/sisters-islands-marine-park",
+      "places": [
+        {
+          "name": "Small Sister’s Island",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/16111250",
+          "position": [
+            103.83278,
+            1.21611
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
     }
   ]
 }

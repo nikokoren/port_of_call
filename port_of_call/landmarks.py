@@ -1,4 +1,4 @@
-"""Reviewed CC0 fixed-place references; never live vessel positions or camera targets."""
+"""Reviewed fixed-place references for harbor labels."""
 LANDMARKS = {
   "helsinki": [
     {
@@ -75,6 +75,39 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q541933",
       "fact_ids": [
         "helsinki:10"
+      ]
+    },
+    {
+      "name": "SkyWheel Helsinki",
+      "position": [
+        24.959778,
+        60.167167
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q24866579",
+      "fact_ids": [
+        "helsinki:11"
+      ]
+    },
+    {
+      "name": "Relandersgrund café berth",
+      "position": [
+        24.958886,
+        60.169389
+      ],
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFS_Relandersgrund_in_Helsinki-Norra_Hamnen.JPG",
+      "fact_ids": [
+        "helsinki:12"
+      ]
+    },
+    {
+      "name": "Allas Pool",
+      "position": [
+        24.95806,
+        60.16711
+      ],
+      "source_url": "https://mapcarta.com/W443717282",
+      "fact_ids": [
+        "helsinki:13"
       ]
     }
   ],
@@ -175,7 +208,9 @@ LANDMARKS = {
         61.136667
       ],
       "source_url": "https://www.wikidata.org/wiki/Q11873838",
-      "fact_ids": []
+      "fact_ids": [
+        "rauma:11"
+      ]
     },
     {
       "name": "Old Rauma",
@@ -208,7 +243,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q7296211",
       "fact_ids": [
-        "rauma:7"
+        "rauma:7",
+        "rauma:12"
       ]
     },
     {
@@ -308,6 +344,28 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q2755458",
       "fact_ids": [
         "rotterdam:8"
+      ]
+    },
+    {
+      "name": "Floating Farm",
+      "position": [
+        4.414561,
+        51.9128
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q31836743",
+      "fact_ids": [
+        "rotterdam:10"
+      ]
+    },
+    {
+      "name": "Rijnhaven",
+      "position": [
+        4.491389,
+        51.904169
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q2103005",
+      "fact_ids": [
+        "rotterdam:11"
       ]
     }
   ],
@@ -474,6 +532,28 @@ LANDMARKS = {
       "fact_ids": [
         "hamburg:11"
       ]
+    },
+    {
+      "name": "Flussschifferkirche",
+      "position": [
+        9.98526,
+        53.54459
+      ],
+      "source_url": "https://mapcarta.com/W166390033",
+      "fact_ids": [
+        "hamburg:12"
+      ]
+    },
+    {
+      "name": "Uwe wreck",
+      "position": [
+        9.78837,
+        53.559165
+      ],
+      "source_url": "https://wie.de/poi/uwe.888150680658",
+      "fact_ids": [
+        "hamburg:13"
+      ]
     }
   ],
   "bremerhaven": [
@@ -563,6 +643,17 @@ LANDMARKS = {
         "bremerhaven:2",
         "bremerhaven:4"
       ]
+    },
+    {
+      "name": "Columbus Quay",
+      "position": [
+        8.552778,
+        53.560278
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1112828",
+      "fact_ids": [
+        "bremerhaven:11"
+      ]
     }
   ],
   "felixstowe": [
@@ -607,6 +698,28 @@ LANDMARKS = {
       "fact_ids": [
         "felixstowe:5"
       ]
+    },
+    {
+      "name": "LV18 museum berth",
+      "position": [
+        1.286611,
+        51.9485
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q102422914",
+      "fact_ids": [
+        "felixstowe:10"
+      ]
+    },
+    {
+      "name": "Electric Palace",
+      "position": [
+        1.289,
+        51.9466
+      ],
+      "source_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
+      "fact_ids": [
+        "felixstowe:13"
+      ]
     }
   ],
   "southampton": [
@@ -642,6 +755,28 @@ LANDMARKS = {
       "fact_ids": [
         "southampton:4"
       ]
+    },
+    {
+      "name": "Empress Dock",
+      "position": [
+        -1.39503,
+        50.89055
+      ],
+      "source_url": "https://mapcarta.com/35567606",
+      "fact_ids": [
+        "southampton:10"
+      ]
+    },
+    {
+      "name": "Trafalgar Dry Dock",
+      "position": [
+        -1.401,
+        50.8939
+      ],
+      "source_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
+      "fact_ids": [
+        "southampton:11"
+      ]
     }
   ],
   "los-angeles-long-beach": [
@@ -663,7 +798,9 @@ LANDMARKS = {
         33.76488
       ],
       "source_url": "https://www.wikidata.org/wiki/Q104864023",
-      "fact_ids": []
+      "fact_ids": [
+        "los-angeles-long-beach:11"
+      ]
     },
     {
       "name": "Queen Mary museum",
@@ -729,6 +866,39 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q1059628",
       "fact_ids": [
         "los-angeles-long-beach:9"
+      ]
+    },
+    {
+      "name": "Warehouse No. 1",
+      "position": [
+        -118.271389,
+        33.720833
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
+      "fact_ids": [
+        "los-angeles-long-beach:12"
+      ]
+    },
+    {
+      "name": "Cabrillo Beach",
+      "position": [
+        -118.28143,
+        33.71039
+      ],
+      "source_url": "https://mapcarta.com/23010536",
+      "fact_ids": [
+        "los-angeles-long-beach:13"
+      ]
+    },
+    {
+      "name": "Lions Lighthouse",
+      "position": [
+        -118.194111,
+        33.76025
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q108292860",
+      "fact_ids": [
+        "los-angeles-long-beach:14"
       ]
     }
   ],
@@ -819,6 +989,17 @@ LANDMARKS = {
       "fact_ids": [
         "new-york-new-jersey:9"
       ]
+    },
+    {
+      "name": "Governors Island Pier 101",
+      "position": [
+        -74.012222,
+        40.691556
+      ],
+      "source_url": "https://dos.ny.gov/f-2023-0347#page=17",
+      "fact_ids": [
+        "new-york-new-jersey:10"
+      ]
     }
   ],
   "savannah": [
@@ -850,7 +1031,9 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q85797367",
       "fact_ids": [
-        "savannah:2"
+        "savannah:2",
+        "savannah:8",
+        "savannah:10"
       ]
     },
     {
@@ -862,6 +1045,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q7859692",
       "fact_ids": [
         "savannah:3"
+      ]
+    },
+    {
+      "name": "Old Harbor Light",
+      "position": [
+        -81.08429,
+        32.07932
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+      "fact_ids": [
+        "savannah:9"
       ]
     }
   ],
@@ -964,6 +1158,28 @@ LANDMARKS = {
       "fact_ids": [
         "seattle:7"
       ]
+    },
+    {
+      "name": "Historic Ships Wharf",
+      "position": [
+        -122.3353,
+        47.627778
+      ],
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
+      "fact_ids": [
+        "seattle:11"
+      ]
+    },
+    {
+      "name": "Seattle Great Wheel",
+      "position": [
+        -122.3425,
+        47.6061
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Seattle_Great_Wheel",
+      "fact_ids": [
+        "seattle:12"
+      ]
     }
   ],
   "charleston": [
@@ -1032,6 +1248,17 @@ LANDMARKS = {
       "fact_ids": [
         "charleston:9"
       ]
+    },
+    {
+      "name": "Crab Bank",
+      "position": [
+        -79.884733,
+        32.77844
+      ],
+      "source_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
+      "fact_ids": [
+        "charleston:10"
+      ]
     }
   ],
   "singapore": [
@@ -1075,6 +1302,28 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q2383204",
       "fact_ids": [
         "singapore:8"
+      ]
+    },
+    {
+      "name": "Kusu Island",
+      "position": [
+        103.86052,
+        1.223
+      ],
+      "source_url": "https://www.singaporecity360.com/attractions/kusu-island/",
+      "fact_ids": [
+        "singapore:11"
+      ]
+    },
+    {
+      "name": "Small Sister’s Island",
+      "position": [
+        103.83278,
+        1.21611
+      ],
+      "source_url": "https://mapcarta.com/16111250",
+      "fact_ids": [
+        "singapore:12"
       ]
     }
   ]
