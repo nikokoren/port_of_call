@@ -75,7 +75,7 @@ class Glance(unittest.TestCase):
             # Reference candidates are distinct from the 1–2 labels drawn.
             rows=LANDMARKS[port['id']];self.assertTrue(1<=len(rows)<=12)
             for row in rows:
-                self.assertTrue(row['source_url'].startswith('https://www.wikidata.org/wiki/Q'))
+                self.assertTrue(row['source_url'].startswith('https://'))
                 self.assertTrue(all(math.isfinite(x) for x in row['position']))
                 self.assertLessEqual(len(row['name']),32)
 

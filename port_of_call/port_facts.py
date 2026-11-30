@@ -1,8 +1,7 @@
 """Short, curated factual summaries; sources are retained, never fetched per user.
 
-These describe the port and its waters, not live vessel activity. Eight to
-twelve per port, from three review rounds in the fact review page: each kept by
-the maintainer, figures checked against the linked source. Review again when expanding the
+These describe the port and its waters, not live vessel activity. Every entry
+was approved by the maintainer, with factual claims checked against its source. Review again when expanding the
 catalog. Hourly selection is shared across installations and map modes.
 """
 
@@ -19,6 +18,7 @@ FACTS = {
         ("The ferry to the Suomenlinna sea fortress is part of Helsinki’s public transport and runs all year.", 'https://en.wikipedia.org/wiki/Suomenlinna'),
         ("Icebreakers keep Helsinki’s harbours open through winters when the sea freezes over.", 'https://en.wikipedia.org/wiki/Port_of_Helsinki'),
         ("Overnight ships to Stockholm leave from the South Harbour, right by Market Square.", 'https://en.wikipedia.org/wiki/Port_of_Helsinki'),
+        ("A cabin on Helsinki’s harbor Ferris wheel doubles as a sauna.", 'https://skywheel.fi/en/experiences/'),
     ],
     'turku': [
         ("Ferries from Turku thread through the Archipelago Sea and its tens of thousands of islands.", 'https://en.wikipedia.org/wiki/Archipelago_Sea'),
@@ -45,6 +45,7 @@ FACTS = {
         ("Kylmäpihlaja lighthouse, 10 km off Rauma, is now a hotel reached by boat in summer.", 'https://visitrauma.fi/en/destinations/kylmapihlaja-lighthouse-hotel'),
         ("Marela, a shipowner’s house in Old Rauma, shows how the town’s seafaring families lived.", 'https://www.visitrauma.fi/en/see-and-experience/unesco-world-heritage-sites/old-rauma/old-rauma-buildings'),
         ("Paper reels from Rauma’s mill roll straight to the port, Finland’s largest paper export hub.", 'https://en.wikipedia.org/wiki/Port_of_Rauma'),
+        ("Kuuskajaskari, a former fortress island, lies about four kilometres west of Rauma’s port.", 'https://itameri.fi/en/leisure/sights-at-sea/fortresses/kuuskajaskari-vacation-and-fortress-island-rauma/'),
     ],
     'rotterdam': [
         ("Rotterdam was the world’s busiest port from 1962 until 2004.", 'https://en.wikipedia.org/wiki/Port_of_Rotterdam'),
@@ -57,6 +58,7 @@ FACTS = {
         ("The Nieuwe Waterweg, opened in 1872, gave Rotterdam its own deep route to the North Sea.", 'https://en.wikipedia.org/wiki/Nieuwe_Waterweg'),
         ("Rotterdam’s Maritime Museum, founded in 1874, is the oldest in the Netherlands.", 'https://en.wikipedia.org/wiki/Maritime_Museum_Rotterdam'),
         ("Water taxis zip across the Maas, connecting Rotterdam’s waterfront neighbourhoods.", 'https://en.wikipedia.org/wiki/Transport_in_Rotterdam'),
+        ("Rotterdam opened a floating dairy farm in Merwehaven, one of its former cargo harbors.", 'https://www.rotterdam.info/en/visit/finder-locations/floating-farm'),
     ],
     'antwerp': [
         ("Antwerp-Bruges is Europe’s second-largest port, after Rotterdam.", 'https://en.wikipedia.org/wiki/Port_of_Antwerp-Bruges'),
@@ -109,6 +111,7 @@ FACTS = {
         ("The Harwich Redoubt, a circular fort, was built around 1808 against a Napoleonic invasion.", 'https://en.wikipedia.org/wiki/Harwich_Redoubt'),
         ("Trinity House, which runs England’s lighthouses, has its operations base in Harwich.", 'https://en.wikipedia.org/wiki/Trinity_House'),
         ("A small foot ferry links Harwich, Shotley and Felixstowe across the harbour in summer.", 'https://en.wikipedia.org/wiki/Harwich_Harbour_Ferry'),
+        ("Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.", 'https://lv18.org/timeline/'),
     ],
     'southampton': [
         ("Titanic set sail from Southampton on 10 April 1912.", 'https://en.wikipedia.org/wiki/Titanic'),
@@ -134,6 +137,8 @@ FACTS = {
         ("Ferries cross from San Pedro and Long Beach to Catalina Island, about 22 miles offshore.", 'https://en.wikipedia.org/wiki/Catalina_Express'),
         ("Terminal Island was once a centre of the US tuna-canning industry.", 'https://en.wikipedia.org/wiki/Terminal_Island'),
         ("The San Pedro breakwater, finished in 1912, shelters LA’s outer harbor.", 'https://en.wikipedia.org/wiki/Port_of_Los_Angeles'),
+        ("In 2020, Long Beach opened a taller bridge to Terminal Island to let bigger ships into the harbor.", 'https://www.transportation.gov/buildamerica/projects/gerald-desmond-bridge-replacement'),
+        ("Los Angeles built Warehouse No. 1 in 1917 in response to the opening of the Panama Canal.", 'https://portoflosangeles.org/about/history/historical-port-landmarks'),
     ],
     'new-york-new-jersey': [
         ("Container shipping began here: the Ideal X sailed from Port Newark in 1956.", 'https://en.wikipedia.org/wiki/SS_Ideal_X'),
@@ -146,6 +151,7 @@ FACTS = {
         ("The 1885 iron sailing ship Wavertree is moored at the South Street Seaport.", 'https://en.wikipedia.org/wiki/Wavertree_(ship)'),
         ("The lightship Ambrose, which once marked the harbor entrance, is now a museum ship.", 'https://en.wikipedia.org/wiki/Lightship_Ambrose'),
         ("The battleship Missouri, where Japan surrendered in 1945, was built at the Brooklyn Navy Yard.", 'https://en.wikipedia.org/wiki/USS_Missouri_(BB-63)'),
+        ("On Governors Island, young oysters grow in tanks of harbor water to help rebuild New York’s reefs.", 'https://www.billionoysterproject.org/restoration'),
     ],
     'savannah': [
         ("Garden City is the largest single-operator container terminal in North America.", 'https://en.wikipedia.org/wiki/Port_of_Savannah'),
@@ -182,6 +188,7 @@ FACTS = {
         ("The tug Arthur Foss, built in 1889, is one of the oldest wooden tugboats still afloat.", 'https://en.wikipedia.org/wiki/Arthur_Foss'),
         ("Seattle–Bainbridge Island is the busiest route of Washington State Ferries.", 'https://en.wikipedia.org/wiki/Washington_State_Ferries'),
         ("Every summer, thousands of salmon climb the fish ladder at the Ballard Locks on their way upstream.", 'https://en.wikipedia.org/wiki/Ballard_Locks'),
+        ("Seattle’s 1909 fireboat Duwamish had a bow designed to ram burning wooden ships in shallow water.", 'https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrptfireboatduwamish.pdf#page=2'),
     ],
     'charleston': [
         ("Fort Sumter, at the harbor entrance, saw the first shots of the US Civil War in 1861.", 'https://en.wikipedia.org/wiki/Fort_Sumter'),

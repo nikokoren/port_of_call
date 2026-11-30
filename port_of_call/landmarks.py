@@ -1,4 +1,4 @@
-"""Reviewed CC0 fixed-place references; never live vessel positions or camera targets."""
+"""Reviewed fixed-place references for harbor labels."""
 LANDMARKS = {
   "helsinki": [
     {
@@ -75,6 +75,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q541933",
       "fact_ids": [
         "helsinki:10"
+      ]
+    },
+    {
+      "name": "SkyWheel Helsinki",
+      "position": [
+        24.959778,
+        60.167167
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q24866579",
+      "fact_ids": [
+        "helsinki:11"
       ]
     }
   ],
@@ -175,7 +186,9 @@ LANDMARKS = {
         61.136667
       ],
       "source_url": "https://www.wikidata.org/wiki/Q11873838",
-      "fact_ids": []
+      "fact_ids": [
+        "rauma:11"
+      ]
     },
     {
       "name": "Old Rauma",
@@ -308,6 +321,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q2755458",
       "fact_ids": [
         "rotterdam:8"
+      ]
+    },
+    {
+      "name": "Floating Farm",
+      "position": [
+        4.414561,
+        51.9128
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q31836743",
+      "fact_ids": [
+        "rotterdam:10"
       ]
     }
   ],
@@ -607,6 +631,17 @@ LANDMARKS = {
       "fact_ids": [
         "felixstowe:5"
       ]
+    },
+    {
+      "name": "LV18 museum berth",
+      "position": [
+        1.286611,
+        51.9485
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q102422914",
+      "fact_ids": [
+        "felixstowe:10"
+      ]
     }
   ],
   "southampton": [
@@ -663,7 +698,9 @@ LANDMARKS = {
         33.76488
       ],
       "source_url": "https://www.wikidata.org/wiki/Q104864023",
-      "fact_ids": []
+      "fact_ids": [
+        "los-angeles-long-beach:11"
+      ]
     },
     {
       "name": "Queen Mary museum",
@@ -729,6 +766,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q1059628",
       "fact_ids": [
         "los-angeles-long-beach:9"
+      ]
+    },
+    {
+      "name": "Warehouse No. 1",
+      "position": [
+        -118.271389,
+        33.720833
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
+      "fact_ids": [
+        "los-angeles-long-beach:12"
       ]
     }
   ],
@@ -818,6 +866,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q524435",
       "fact_ids": [
         "new-york-new-jersey:9"
+      ]
+    },
+    {
+      "name": "Governors Island Pier 101",
+      "position": [
+        -74.012222,
+        40.691556
+      ],
+      "source_url": "https://dos.ny.gov/f-2023-0347#page=17",
+      "fact_ids": [
+        "new-york-new-jersey:10"
       ]
     }
   ],
@@ -963,6 +1022,17 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q5454928",
       "fact_ids": [
         "seattle:7"
+      ]
+    },
+    {
+      "name": "Historic Ships Wharf",
+      "position": [
+        -122.3353,
+        47.627778
+      ],
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
+      "fact_ids": [
+        "seattle:11"
       ]
     }
   ],

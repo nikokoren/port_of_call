@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-11-12",
+  "reviewed_on": "2026-11-30",
   "facts": [
     {
       "fact_id": "helsinki:0",
@@ -2203,6 +2203,150 @@
       "source_url": "https://en.wikipedia.org/wiki/Bumboat",
       "places": [],
       "review_note": "A long river and moving boats, without a specific fixed landing named."
+    },
+    {
+      "fact_id": "helsinki:11",
+      "text": "A cabin on Helsinki’s harbor Ferris wheel doubles as a sauna.",
+      "source_url": "https://skywheel.fi/en/experiences/",
+      "places": [
+        {
+          "name": "SkyWheel Helsinki",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q24866579",
+          "position": [
+            24.959778,
+            60.167167
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "rauma:11",
+      "text": "Kuuskajaskari, a former fortress island, lies about four kilometres west of Rauma’s port.",
+      "source_url": "https://itameri.fi/en/leisure/sights-at-sea/fortresses/kuuskajaskari-vacation-and-fortress-island-rauma/",
+      "places": [
+        {
+          "name": "Kuuskajaskari",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q11873838",
+          "position": [
+            21.366667,
+            61.136667
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "rotterdam:10",
+      "text": "Rotterdam opened a floating dairy farm in Merwehaven, one of its former cargo harbors.",
+      "source_url": "https://www.rotterdam.info/en/visit/finder-locations/floating-farm",
+      "places": [
+        {
+          "name": "Floating Farm",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q31836743",
+          "position": [
+            4.414561,
+            51.9128
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "felixstowe:10",
+      "text": "Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.",
+      "source_url": "https://lv18.org/timeline/",
+      "places": [
+        {
+          "name": "LV18 museum berth",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q102422914",
+          "position": [
+            1.286611,
+            51.9485
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:11",
+      "text": "In 2020, Long Beach opened a taller bridge to Terminal Island to let bigger ships into the harbor.",
+      "source_url": "https://www.transportation.gov/buildamerica/projects/gerald-desmond-bridge-replacement",
+      "places": [
+        {
+          "name": "Gateway Bridge",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q104864023",
+          "position": [
+            -118.2213,
+            33.76488
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:12",
+      "text": "Los Angeles built Warehouse No. 1 in 1917 in response to the opening of the Panama Canal.",
+      "source_url": "https://portoflosangeles.org/about/history/historical-port-landmarks",
+      "places": [
+        {
+          "name": "Warehouse No. 1",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
+          "position": [
+            -118.271389,
+            33.720833
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "new-york-new-jersey:10",
+      "text": "On Governors Island, young oysters grow in tanks of harbor water to help rebuild New York’s reefs.",
+      "source_url": "https://www.billionoysterproject.org/restoration",
+      "places": [
+        {
+          "name": "Governors Island Pier 101",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://dos.ny.gov/f-2023-0347#page=17",
+          "position": [
+            -74.012222,
+            40.691556
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "seattle:11",
+      "text": "Seattle’s 1909 fireboat Duwamish had a bow designed to ram burning wooden ships in shallow water.",
+      "source_url": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrptfireboatduwamish.pdf#page=2",
+      "places": [
+        {
+          "name": "Historic Ships Wharf",
+          "decision": "added",
+          "reason": "The pin marks the fireboat’s public museum berth.",
+          "reference_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
+          "position": [
+            -122.3353,
+            47.627778
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
     }
   ]
 }

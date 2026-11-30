@@ -89,6 +89,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "SkyWheel Helsinki",
+      "qid": "Q24866579",
+      "facts": [
+        11
+      ],
+      "position": [
+        24.959778,
+        60.167167
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "turku": [
@@ -200,7 +213,9 @@
     {
       "name": "Kuuskajaskari",
       "qid": "Q11873838",
-      "facts": [],
+      "facts": [
+        11
+      ],
       "position": [
         21.366667,
         61.136667
@@ -364,6 +379,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Floating Farm",
+      "qid": "Q31836743",
+      "facts": [
+        10
+      ],
+      "position": [
+        4.414561,
+        51.9128
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "antwerp": [
@@ -736,6 +764,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "LV18 museum berth",
+      "qid": "Q102422914",
+      "facts": [
+        10
+      ],
+      "position": [
+        1.286611,
+        51.9485
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "southampton": [
@@ -796,7 +837,9 @@
     {
       "name": "Gateway Bridge",
       "qid": "Q104864023",
-      "facts": [],
+      "facts": [
+        11
+      ],
       "position": [
         -118.2213,
         33.76488
@@ -881,6 +924,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Warehouse No. 1",
+      "source_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
+      "facts": [
+        12
+      ],
+      "position": [
+        -118.271389,
+        33.720833
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "new-york-new-jersey": [
@@ -986,6 +1042,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Governors Island Pier 101",
+      "source_url": "https://dos.ny.gov/f-2023-0347#page=17",
+      "facts": [
+        10
+      ],
+      "position": [
+        -74.012222,
+        40.691556
+      ],
+      "decision": "added",
+      "reason": "Fixed place checked against the coordinate source."
     }
   ],
   "savannah": [
@@ -1167,6 +1236,19 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Historic Ships Wharf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
+      "facts": [
+        11
+      ],
+      "position": [
+        -122.3353,
+        47.627778
+      ],
+      "decision": "added",
+      "reason": "The pin marks the fireboat’s public museum berth."
     }
   ],
   "charleston": [
