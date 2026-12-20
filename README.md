@@ -1,3 +1,5 @@
+**[Open Waters beta installation guide](docs/openwaters-beta.md)** · Use the separate beta package for testing.
+
 # Port of Call
 
 **Harbor Arrivals & Departures · See who's coming and going.**

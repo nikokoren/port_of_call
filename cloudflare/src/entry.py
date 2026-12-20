@@ -13,7 +13,7 @@ from port_of_call.catalog import FORWARDED, verified_harbors, stream_harbors, su
 from port_of_call.enrichment import Enricher, HEADERS
 from port_of_call.memory_store import MemoryStore
 from port_of_call.model import DEFAULT_SCALE, contains
-from port_of_call.rotation import parse_selection, rotate
+from port_of_call.rotation import available_selection, parse_selection, rotate
 from port_of_call.snapshot import snapshot
 from port_of_call.payload import encode_snapshot
 from transport import FetchSession
@@ -63,7 +63,7 @@ class Harbor(DurableObject):
         partner = FORWARDED.get(self.provider)
         self.partner = getattr(env, 'FINLAND', None) if partner else None
         self.forwarded = verified_harbors(partner) if partner and self.partner is not None else {}
-        self.allowed = bool(self.active) and (self.provider == 'digitraffic' or (
+        self.allowed = bool(self.active) and (self.provider in ('digitraffic', 'openwaters') or (
             str(env.AISSTREAM_RIGHTS_CONFIRMED) == 'true' and bool(getattr(env, 'AISSTREAM_API_KEY', ''))))
         self.sql = self.ctx.storage.sql
         self.sql.exec('CREATE TABLE IF NOT EXISTS checkpoint(provider TEXT, part INTEGER, payload TEXT, PRIMARY KEY(provider, part))')
@@ -118,6 +118,14 @@ class Harbor(DurableObject):
             raw = event.data if isinstance(event.data, str) else str(TextDecoder.new().decode(event.data))
             if len(raw) > 256_000: raise ValueError('Oversized AIS frame')
             data = json.loads(raw)
+            if self.provider == 'openwaters':
+                if data.get('type') == 'error':
+                    self.last_feed_error = 'subscription_rejected'
+                    self.disconnect()
+                    return
+                loc, static = providers.openwaters(data, self.last_message)
+                if loc or static: self.ingest(loc, static)
+                return
             if data.get('error'):
                 # Only publish fixed categories, never upstream text or keys.
                 error = str(data['error']).lower()
@@ -150,13 +158,19 @@ class Harbor(DurableObject):
         try:
             for callback in self.proxies: callback.destroy()
             self.proxies = []
-            result = await asyncio.wait_for(fetch('https://stream.aisstream.io/v0/stream',
-                headers={'Upgrade': 'websocket', 'Sec-WebSocket-Extensions': 'permessage-deflate'}), timeout=20)
+            volunteer = self.provider == 'openwaters'
+            url = 'https://ais.openwaters.io/v1/stream' if volunteer else 'https://stream.aisstream.io/v0/stream'
+            headers = {'Upgrade': 'websocket', 'Sec-WebSocket-Extensions': 'permessage-deflate'}
+            if volunteer:
+                headers['User-Agent'] = 'PortOfCall/0.1 (https://github.com/nikokoren/port_of_call)'
+            result = await asyncio.wait_for(fetch(url, headers=headers), timeout=20)
+            if volunteer and result.status == 429:
+                self.retry_delay = max(60, int(result.headers.get('Retry-After') or 60))
             socket = result.js_object.webSocket
             if not socket: raise ValueError('AISStream upgrade rejected')
             self.socket = socket
             stage = 'compression'
-            if 'permessage-deflate' not in (result.headers.get('Sec-WebSocket-Extensions') or ''):
+            if not volunteer and 'permessage-deflate' not in (result.headers.get('Sec-WebSocket-Extensions') or ''):
                 raise ValueError('AISStream compression was not negotiated')
             stage = 'subscribe'
             self.proxies = [create_proxy(self.receive), create_proxy(self.disconnect), create_proxy(self.disconnect)]
@@ -166,12 +180,16 @@ class Harbor(DurableObject):
             socket.binaryType = 'arraybuffer'
             socket.accept()
             # No await between accepting and sending the subscription.
-            socket.send(json.dumps(subscription(str(self.env.AISSTREAM_API_KEY), stream_harbors())))
+            if volunteer:
+                boxes = [[s, w, n, e] for w, s, e, n in (h['bbox'] for h in self.active.values())]
+                socket.send(json.dumps({'type': 'subscribe', 'bbox': boxes}))
+            else:
+                socket.send(json.dumps(subscription(str(self.env.AISSTREAM_API_KEY), stream_harbors())))
             self.connected, self.last_message, self.retry_delay = True, time.time(), 1
         except Exception as exc:
             self.disconnect()
             self.last_feed_error = stage+':'+type(exc).__name__
-            print('aisstream_connect_failed', stage, type(exc).__name__)
+            print(self.provider, 'connect_failed', stage, type(exc).__name__)
         finally: self.connecting = False
 
     async def poll(self, now):
@@ -210,7 +228,7 @@ class Harbor(DurableObject):
                 return
             now = time.time()
             await self.ctx.storage.setAlarm(int((now+60)*1000))
-            if self.provider == 'aisstream':
+            if self.provider in ('aisstream', 'openwaters'):
                 if self.socket and now-self.last_message > 120: self.disconnect()
                 await self.connect()
             else: await self.poll(now)
@@ -278,6 +296,8 @@ class Harbor(DurableObject):
         if path == '/api/v1/vessels':
             # Recipe endpoint: zero, one or several harbors; several rotate per refresh.
             chosen = parse_selection(query.get('harbors', [''])[0], {**self.active, **self.forwarded})
+            last = float(self.store.state('last_success') or 0)
+            chosen = available_selection(chosen, self.forwarded, bool(last and now-last < TTL))
             harbor = rotate(chosen, now)
             scale = DEFAULT_SCALE
         elif len(parts) == 5 and parts[:3] == ['api', 'v1', 'harbors'] and parts[4] == 'vessels' and (parts[3] in self.active or parts[3] in self.forwarded):

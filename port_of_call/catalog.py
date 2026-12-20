@@ -5,14 +5,21 @@ MESSAGE_TYPES = ['PositionReport', 'StandardClassBPositionReport',
                  'ExtendedClassBPositionReport', 'ShipStaticData', 'StaticDataReport']
 
 
+# Separate opt-in list based on docs/openwaters-coverage.json.
+OPENWATERS = ('rotterdam', 'antwerp', 'hamburg', 'southampton', 'seattle', 'singapore')
+
+
 def verified_harbors(provider, registry=None):
     registry = HARBORS if registry is None else registry
+    if provider == 'openwaters':
+        return {k: dict(registry[k], provider=provider) for k in OPENWATERS
+                if k in registry and registry[k].get('verified') is True}
     return {k: h for k, h in registry.items() if h['provider']==provider and h.get('verified') is True}
 
 
 # The world backend also serves the Finnish ports, fetched from the Finnish
 # backend (official Digitraffic feed) over a Cloudflare service binding.
-FORWARDED = {'aisstream': 'digitraffic'}
+FORWARDED = {'aisstream': 'digitraffic', 'openwaters': 'digitraffic'}
 
 
 def served_harbors(provider, registry=None):

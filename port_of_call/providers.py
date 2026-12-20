@@ -50,3 +50,30 @@ def aisstream(message, now, ttl=3600):
                    heading=data.get('TrueHeading'), course=data.get('Cog'), speed=data.get('Sog'))
     loc['navigation_status'] = integer(data.get('NavigationalStatus'), 0, 14)
     return loc, static
+
+
+def openwaters(event, now, ttl=3600):
+    """Only native v1 volunteer events. Never infer a position from envelope lat/lon."""
+    if event.get('type') != 'event':
+        return None, None
+    source = event.get('source')
+    if not isinstance(source, str) or not source.startswith(('station:', 'udp:', 'peer:', 'mmsi:')):
+        return None, None
+    kind = event['msg_type']
+    message = event['message']
+    if not source.split(':', 1)[1]: return None, None
+    if str(message.get('UserID')) != str(event['mmsi']):
+        raise ValueError('Missing source or inconsistent vessel identity')
+    # Both APIs use go-ais payloads. No external lookup or merged snapshot metadata.
+    loc, static = aisstream({
+        'MessageType': kind, 'Message': {kind: message},
+        'MetaData': {'MMSI': event['mmsi'], 'time_utc': event['time']}
+    }, now, ttl)
+    if loc:
+        loc['receiver'] = source
+        # The envelope has no name. Avoid renewing metadata on every position.
+        if kind != 'ExtendedClassBPositionReport':
+            static = None
+    if static:
+        static.update(facts_source='Open Waters volunteers', receiver=source)
+    return loc, static

@@ -1,0 +1,38 @@
+{
+  "name": "port-of-call-beta",
+  "main": "src/entry.py",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": [
+    "python_workers"
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "PROVIDER": "openwaters"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "HARBOR",
+        "class_name": "Harbor"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Harbor"
+      ]
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "services": [
+    {
+      "binding": "FINLAND",
+      "service": "port-of-call"
+    }
+  ]
+}

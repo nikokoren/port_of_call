@@ -1,0 +1,116 @@
+{
+  "started": "2026-12-20T16:42:30Z",
+  "areas": {
+    "rotterdam": {
+      "total": 1204,
+      "by_source": {
+        "aisstream": 705,
+        "aishub": 372,
+        "station": 127
+      },
+      "rejected": 4
+    },
+    "antwerp": {
+      "total": 602,
+      "by_source": {
+        "aishub": 146,
+        "udp": 354,
+        "aisstream": 67,
+        "station": 35
+      },
+      "rejected": 2
+    },
+    "hamburg": {
+      "total": 368,
+      "by_source": {
+        "aisstream": 277,
+        "station": 33,
+        "aishub": 58
+      },
+      "rejected": 0
+    },
+    "bremerhaven": {
+      "total": 118,
+      "by_source": {
+        "aishub": 49,
+        "aisstream": 69
+      },
+      "rejected": 0
+    },
+    "felixstowe": {
+      "total": 37,
+      "by_source": {
+        "aisstream": 23,
+        "aishub": 14
+      },
+      "rejected": 0
+    },
+    "southampton": {
+      "total": 178,
+      "by_source": {
+        "station": 75,
+        "aishub": 42,
+        "aisstream": 61
+      },
+      "rejected": 1
+    },
+    "los-angeles-long-beach": {
+      "total": 261,
+      "by_source": {
+        "aishub": 109,
+        "aisstream": 152
+      },
+      "rejected": 0
+    },
+    "new-york-new-jersey": {
+      "total": 211,
+      "by_source": {
+        "aishub": 119,
+        "aisstream": 92
+      },
+      "rejected": 0
+    },
+    "savannah": {
+      "total": 55,
+      "by_source": {
+        "aishub": 24,
+        "aisstream": 31
+      },
+      "rejected": 0
+    },
+    "houston": {
+      "total": 317,
+      "by_source": {
+        "aishub": 202,
+        "aisstream": 115
+      },
+      "rejected": 0
+    },
+    "seattle": {
+      "total": 470,
+      "by_source": {
+        "aisstream": 301,
+        "station": 104,
+        "aishub": 65
+      },
+      "rejected": 1
+    },
+    "charleston": {
+      "total": 134,
+      "by_source": {
+        "aisstream": 94,
+        "aishub": 40
+      },
+      "rejected": 0
+    },
+    "singapore": {
+      "total": 999,
+      "by_source": {
+        "udp": 554,
+        "aishub": 374,
+        "aisstream": 71
+      },
+      "rejected": 1
+    }
+  }
+}

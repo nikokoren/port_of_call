@@ -25,3 +25,13 @@ def parse_selection(raw, active):
 def rotate(chosen, now, period=ROTATION_SECONDS):
     if not chosen: raise ValueError('No harbors to rotate')
     return chosen[int(now // period) % len(chosen)]
+
+
+def available_selection(chosen, forwarded, local_ready):
+    """During a local outage keep only selected partner ports, if any.
+
+    A local-only selection still gets its own warming/unavailable snapshot.
+    """
+    if local_ready:
+        return chosen
+    return [port for port in chosen if port in forwarded] or chosen

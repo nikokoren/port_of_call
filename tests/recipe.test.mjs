@@ -228,3 +228,15 @@ test('all four layouts expose the X camera and retain the legacy OG fallback',as
   const legacy=await render(layout,{...fixture,camera:profiles.og});assert.ok(legacy.includes('data-zoom-x=""'));
  }
 });
+
+test('all beta layouts credit the volunteer database independently of Finland',async()=>{
+ const data=structuredClone(fixture);
+ data.port.provider='openwaters';
+ data.attribution={url:'https://openwaters.io/ais/',license:'https://opendatacommons.org/licenses/odbl/1-0/'};
+ for(const layout of layouts){
+  const html=await render(layout,data,{});
+  assert.match(html,/Open Waters AIS volunteers/);
+  assert.match(html,/ODbL 1.0/);
+  assert.doesNotMatch(html,/Fintraffic/);
+ }
+});

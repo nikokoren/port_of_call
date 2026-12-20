@@ -101,6 +101,7 @@ def snapshot(store, port, now, fresh=1800, ttl=3600, scale=DEFAULT_SCALE, demo=F
         voyage = focus.get('destination') or focus.get('eta')
         focus['voyage_age_minutes'] = int((now-epoch(voyage['reported_at']))//60) if voyage else None
     source = 'AISStream' if port['provider'] == 'aisstream' else 'Fintraffic / Digitraffic'
+    if port['provider'] == 'openwaters': source = 'Open Waters AIS volunteers'
     if demo: source = 'Synthetic fixture — DEMO'
     # Fixed-zoom framing tells the map its zoom and centre; other scales fit the box.
     camera = harbor_camera(port) if scale == 'harbor' else None
@@ -110,7 +111,10 @@ def snapshot(store, port, now, fresh=1800, ttl=3600, scale=DEFAULT_SCALE, demo=F
     return dict(schema_version=1, display_mode='map', port=public_port, port_fact=fact, landmarks=landmarks_for(port['id'],fact['id'] if fact else None), viewport=box, camera=camera, source=source,
                 attribution={'label': 'Fintraffic / digitraffic.fi · CC BY 4.0 · filtered AIS',
                     'url': 'https://www.digitraffic.fi/en/marine-traffic/',
-                    'license': 'https://creativecommons.org/licenses/by/4.0/'} if port['provider']=='digitraffic' else None,
+                    'license': 'https://creativecommons.org/licenses/by/4.0/'} if port['provider']=='digitraffic' else
+                    {'label': 'Contains information from the Open Waters AIS volunteer database, available under ODbL 1.0',
+                     'url': 'https://openwaters.io/ais/', 'license': 'https://opendatacommons.org/licenses/odbl/1-0/',
+                     'changes': 'Filtered, normalized and selected for display'} if port['provider']=='openwaters' else None,
                 snapshot_at=iso(now), fetched_at=iso(fetched) if fetched else None,
                 latest_report_at=iso(latest) if latest else None,
                 fetched_local=local(fetched), latest_report_local=local(latest),

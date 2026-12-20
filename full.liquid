@@ -26,7 +26,7 @@
       </aside>
       <div class="text--right">
       {% endif %}
-      <span class="map__attribution poc__attribution inline">{% if demo %}DEMO · synthetic data{% elsif attribution %}<a href="{{ attribution.url | escape }}">Fintraffic / digitraffic.fi</a> · <a href="{{ attribution.license | escape }}">CC BY 4.0</a>{% else %}{{ source | default: 'Source unavailable' | escape }}{% endif %}</span>
+      <span class="map__attribution poc__attribution inline">{% if demo %}DEMO · synthetic data{% elsif port.provider == 'openwaters' %}<a href="{{ attribution.url | escape }}">Open Waters AIS volunteers</a> · <a href="{{ attribution.license | escape }}">ODbL 1.0</a>{% elsif attribution %}<a href="{{ attribution.url | escape }}">Fintraffic / digitraffic.fi</a> · <a href="{{ attribution.license | escape }}">CC BY 4.0</a>{% else %}{{ source | default: 'Source unavailable' | escape }}{% endif %}</span>
       <span class="map__attribution poc__attribution inline"><a href="https://www.openstreetmap.org/copyright">©&nbsp;OpenStreetMap contributors</a></span>
       {% if show_legend %}</div></div>{% endif %}
     </div>

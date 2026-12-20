@@ -11,9 +11,11 @@ from port_of_call.recipe import release_settings
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--provider',choices=['digitraffic','aisstream'],default='aisstream')
+    parser.add_argument('--provider',choices=['digitraffic','aisstream','openwaters'],default='aisstream')
     parser.add_argument('--origin',help='Deployed HTTPS backend origin (default: the profile release record)')
     args=parser.parse_args()
+    if args.provider == 'openwaters':
+        args.origin = args.origin or 'https://port-of-call-beta.5g5wqr7kzx-466.workers.dev'
     if not args.origin:
         record=Path('deploy')/('world-release.json' if args.provider=='aisstream' else 'finland-release.json')
         args.origin=json.loads(record.read_text()).get('origin') if record.exists() else None
@@ -21,6 +23,11 @@ def main():
     except ValueError as exc: parser.error(str(exc))
     Path('dist').mkdir(exist_ok=True)
     name='port-of-call'+('-aisstream' if args.provider=='aisstream' else '')+'.zip'
+    if args.provider == 'openwaters':
+        name='port-of-call-beta.zip'
+        Path('dist/beta-settings.yml').write_text(settings)
+        fields=settings.split('custom_fields:\n',1)[1]
+        Path('dist/beta-fields.yml').write_text(''.join(line.removeprefix('  ') for line in fields.splitlines(True)))
     with ZipFile(Path('dist')/name,'w',ZIP_DEFLATED) as z:
         z.writestr('settings.yml',settings)
         for name in ['shared.liquid','full.liquid','half_horizontal.liquid','half_vertical.liquid','quadrant.liquid']:
