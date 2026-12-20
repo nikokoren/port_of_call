@@ -66,7 +66,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q7088980",
       "fact_ids": [
-        "helsinki:7"
+        "helsinki:7",
+        "helsinki:27"
       ]
     },
     {
@@ -77,7 +78,9 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q541933",
       "fact_ids": [
-        "helsinki:10"
+        "helsinki:10",
+        "helsinki:20",
+        "helsinki:21"
       ]
     },
     {
@@ -110,7 +113,8 @@ LANDMARKS = {
       ],
       "source_url": "https://mapcarta.com/W443717282",
       "fact_ids": [
-        "helsinki:13"
+        "helsinki:13",
+        "helsinki:29"
       ]
     }
   ],
@@ -123,7 +127,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q136893",
       "fact_ids": [
-        "turku:1"
+        "turku:1",
+        "turku:18"
       ]
     },
     {
@@ -165,7 +170,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q1480060",
       "fact_ids": [
-        "turku:7"
+        "turku:7",
+        "turku:17"
       ]
     },
     {
@@ -224,7 +230,9 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q828417",
       "fact_ids": [
         "rauma:0",
-        "rauma:2"
+        "rauma:2",
+        "rauma:20",
+        "rauma:24"
       ]
     },
     {
@@ -235,7 +243,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q17334709",
       "fact_ids": [
-        "rauma:6"
+        "rauma:6",
+        "rauma:21"
       ]
     },
     {
@@ -464,7 +473,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q458970",
       "fact_ids": [
-        "hamburg:6"
+        "hamburg:6",
+        "hamburg:20"
       ]
     },
     {
@@ -498,7 +508,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q673223",
       "fact_ids": [
-        "hamburg:2"
+        "hamburg:2",
+        "hamburg:27"
       ]
     },
     {
@@ -785,7 +796,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q502233",
       "fact_ids": [
-        "southampton:2"
+        "southampton:2",
+        "southampton:14"
       ]
     },
     {
@@ -1203,7 +1215,8 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q5147721",
       "fact_ids": [
         "seattle:0",
-        "seattle:9"
+        "seattle:9",
+        "seattle:20"
       ]
     },
     {
@@ -1252,7 +1265,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q5454928",
       "fact_ids": [
-        "seattle:7"
+        "seattle:7",
+        "seattle:33"
       ]
     },
     {
@@ -1424,7 +1438,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q3652320",
       "fact_ids": [
-        "singapore:3"
+        "singapore:3",
+        "singapore:21"
       ]
     },
     {
@@ -1479,6 +1494,7 @@ LANDMARKS = {
       ],
       "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
       "fact_ids": [
+        "singapore:9",
         "singapore:19",
         "singapore:20"
       ]

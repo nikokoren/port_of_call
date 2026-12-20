@@ -69,3 +69,25 @@ test('compact extended label can share a view with the independent harbor key',(
  const o={x:280,y:110,icon:[268,95,292,125],width:171,height:84,W:380,H:220,fixed:[[8,116,182,212],[190,200,380,220]],ships:[],scale:1};
  const p=labels.spotlight(o);assert.ok(p?.line);assert.ok(!o.fixed.some(b=>labels.overlaps(p.rect,b)));
 });
+
+test('Spotlight yields its nearest position to the fact pin and label',()=>{
+ const o={x:360,y:215,icon:[350,205,370,225],width:170,height:95,W:720,H:430,scale:1};
+ const nearest=labels.spotlight(o);
+ const [x,y]=nearest.rect;
+ const fixed=[[x+8,y+8,x+22,y+26],[x+30,y+10,x+140,y+26]];
+ const moved=labels.spotlight({...o,fixed});
+ assert.ok(moved);
+ assert.notDeepEqual(moved.rect,nearest.rect);
+ assert.ok(fixed.every(b=>!labels.overlaps(moved.rect,b)));
+ assert.ok(!labels.lineHits(moved.line,fixed));
+});
+
+test('a ship label can reach beyond the normal range to clear reserved text',()=>{
+ const o=opts({W:300,H:200});
+ // Leave a narrow opening to the right for the leader but no space for text.
+ o.boxes.push([0,104,150,200],[0,0,150,96],[0,96,88,104]);
+ assert.equal(labels.plan(o),null);
+ const p=labels.plan({...o,extend:true});
+ assert.ok(p);
+ assert.ok(!o.boxes.some(b=>labels.overlaps(p.rect,b)));
+});

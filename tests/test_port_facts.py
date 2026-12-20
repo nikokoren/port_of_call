@@ -43,3 +43,12 @@ class PortFacts(unittest.TestCase):
         result=json.loads(encode_snapshot(data))
         self.assertNotIn('port_fact',result)
         self.assertEqual(result['vessels'],data['vessels'])
+
+    def test_related_place_survives_before_ship_voyage_detail(self):
+        pin = dict(name='Market Square', fact_related=True)
+        data = dict(port_fact=dict(text='Market Square'), landmarks=[pin, dict(name='Other')],
+                    vessels=[dict(mmsi='230000001', voyage='x'*15000)], shown=1,total=1,omitted=0)
+        result = json.loads(encode_snapshot(data))
+        self.assertEqual(result['landmarks'], [pin])
+        self.assertEqual(result['port_fact']['text'], pin['name'])
+        self.assertEqual(result['vessels'], [dict(mmsi='230000001')])

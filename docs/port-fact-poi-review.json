@@ -277,15 +277,37 @@
       "fact_id": "helsinki:20",
       "text": "About 20 metres of old harbour railway track are still set into the Market Square cobbles.",
       "source_url": "https://worldcitytrail.com/2024/12/14/market-square-in-helsinki/",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Market Square",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q541933",
+          "position": [
+            24.955,
+            60.167
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "helsinki:21",
       "text": "Two hundred years ago, the Market Square was a muddy bay where fishermen sold their catch.",
       "source_url": "https://worldcitytrail.com/2024/12/14/market-square-in-helsinki/",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Market Square",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q541933",
+          "position": [
+            24.955,
+            60.167
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "helsinki:22",
@@ -337,8 +359,19 @@
       "fact_id": "helsinki:27",
       "text": "The Olympia Terminal, built for the 1952 Olympics, is now a listed heritage site.",
       "source_url": "https://www.cruisemapper.com/ports/helsinki-port-49?tab=hotels",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Olympia Terminal",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7088980",
+          "position": [
+            24.958886,
+            60.160757
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "helsinki:28",
@@ -351,8 +384,19 @@
       "fact_id": "helsinki:29",
       "text": "In January 2022, a Viking Line ferry crashed into the dock beside Allas Sea Pool.",
       "source_url": "https://yle.fi/a/74-20254663",
-      "places": [],
-      "review_note": "No fixed berth is established by the supplied location references."
+      "places": [
+        {
+          "name": "Allas Pool",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://mapcarta.com/W443717282",
+          "position": [
+            24.95806,
+            60.16711
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "turku:0",
@@ -554,15 +598,37 @@
       "fact_id": "turku:17",
       "text": "Föri, the little orange ferry, crosses the Aura in about a minute and a half.",
       "source_url": "https://www.freedomtravel.se/en/2023/07/gora-i-abo/",
-      "places": [],
-      "review_note": "The service or journey spans more than one location."
+      "places": [
+        {
+          "name": "Föri ferry crossing",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1480060",
+          "position": [
+            22.247833,
+            60.441167
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "turku:18",
       "text": "A fire in 1614 destroyed most of Turku Castle at the river mouth.",
       "source_url": "https://theculturetrip.com/europe/finland/articles/the-top-10-things-to-do-and-see-in-turku-finland",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Turku Castle",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q136893",
+          "position": [
+            22.227639,
+            60.435282
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "turku:19",
@@ -882,15 +948,37 @@
       "fact_id": "rauma:20",
       "text": "About 800 people live among the 600 or so buildings of Old Rauma.",
       "source_url": "https://www.visitrauma.fi/en/sustainability/sustainable-tourism/",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Old Rauma",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q828417",
+          "position": [
+            21.513215,
+            61.128269
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "rauma:21",
       "text": "Rauma's shipyard built the new Spirit of Tasmania ferries for TT-Line.",
       "source_url": "https://www.cruisemapper.com/ports/rauma-port-1984?tab=wiki",
-      "places": [],
-      "review_note": "The service or journey spans more than one location."
+      "places": [
+        {
+          "name": "Rauma shipyard",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q17334709",
+          "position": [
+            21.4616,
+            61.1235
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "rauma:22",
@@ -910,8 +998,19 @@
       "fact_id": "rauma:24",
       "text": "Rauma has two UNESCO sites, Old Rauma and Sammallahdenmäki.",
       "source_url": "https://www.visitrauma.fi/en/sustainability/sustainable-tourism/",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Old Rauma",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q828417",
+          "position": [
+            21.513215,
+            61.128269
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "rauma:25",
@@ -1756,8 +1855,19 @@
       "fact_id": "hamburg:20",
       "text": "The Landungsbrücken, the port's largest landing site, is made of ten floating pontoons.",
       "source_url": "https://en.wikipedia.org/wiki/St._Pauli_Piers",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Landungsbrücken",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q458970",
+          "position": [
+            9.966667,
+            53.546111
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "hamburg:21",
@@ -1838,8 +1948,19 @@
       "fact_id": "hamburg:27",
       "text": "The Elbphilharmonie opened in January 2017 on top of the old Kaispeicher A warehouse.",
       "source_url": "https://en.wikipedia.org/wiki/Elbphilharmonie",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Elbphilharmonie",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q673223",
+          "position": [
+            9.984194,
+            53.541417
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "bremerhaven:0",
@@ -2716,8 +2837,19 @@
       "fact_id": "southampton:14",
       "text": "Flying boats once took off from Southampton Water, a base for long-distance flights.",
       "source_url": "https://francisfrith.com/southampton/history",
-      "places": [],
-      "review_note": "No fixed berth is established by the supplied location references."
+      "places": [
+        {
+          "name": "Southampton Water",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q502233",
+          "position": [
+            -1.3475,
+            50.856111
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "southampton:15",
@@ -4081,8 +4213,19 @@
       "fact_id": "seattle:20",
       "text": "Colman Dock dates from 1882 and burned in the Great Seattle Fire of 1889.",
       "source_url": "https://en.wikipedia.org/wiki/Central_Waterfront,_Seattle",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Colman Dock",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5147721",
+          "position": [
+            -122.339,
+            47.6027
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "seattle:21",
@@ -4216,8 +4359,19 @@
       "fact_id": "seattle:33",
       "text": "Fishermen's Terminal's first facilities date from 1909.",
       "source_url": "https://www.kuow.org/news/2017-07-03/how-seattles-big-ditch-got-built-100-years-ago",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Fishermen’s Terminal",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5454928",
+          "position": [
+            -122.379,
+            47.6591
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "seattle:34",
@@ -4708,8 +4862,19 @@
       "fact_id": "singapore:9",
       "text": "Horsburgh Lighthouse, lit in 1851, marks the eastern entrance to the Singapore Strait.",
       "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
-      "places": [],
-      "review_note": "Horsburgh Lighthouse is far east of the curated Singapore harbor view; do not move the map for it."
+      "places": [
+        {
+          "name": "Horsburgh Lighthouse",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+          "position": [
+            104.40565,
+            1.33032
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "singapore:10",
@@ -4836,8 +5001,19 @@
       "fact_id": "singapore:21",
       "text": "Raffles Lighthouse stands on Pulau Satumu, which means One Tree Island.",
       "source_url": "https://thesmartlocal.com/read/lighthouses-singapore/",
-      "places": [],
-      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+      "places": [
+        {
+          "name": "Raffles Lighthouse",
+          "decision": "existing",
+          "reason": "The fact names this mapped location.",
+          "reference_url": "https://www.wikidata.org/wiki/Q3652320",
+          "position": [
+            103.740083,
+            1.1601
+          ]
+        }
+      ],
+      "review_note": "Reused the reviewed map location."
     },
     {
       "fact_id": "singapore:22",

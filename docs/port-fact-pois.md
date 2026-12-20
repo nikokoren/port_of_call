@@ -4,11 +4,11 @@ All **169 port facts** were reviewed on 12 November 2026. The catalog grows from
 
 On 30 November 2026, 32 starred facts from three further reviews were added. The catalog then covered 119 places and 116 linked facts. The historical counts below describe the 12 November review.
 
-The [20 December beta update](facts-december-2026.md) brings the catalog to 425 facts and 130 places. Of those facts, 163 point to one or more places.
+The [20 December beta update](facts-december-2026.md) brings the catalog to 425 facts and 130 places. The beta links another 16 facts to existing locations, bringing the number of mapped facts to 179.
 
 ## Show the place mentioned in the fact
 
-The backend orders the current fact's associated POIs first and marks them `fact_related`. When **Show port facts?** is enabled and the fact is actually visible in the layout, the client gives its POI first chance at label space before ordinary ship-name labels. The same association rotates with the fact, including multi-harbor rotations and Finnish snapshots forwarded through the world backend. Multiple facts can reference the same place: both Ballard Locks blurbs select Ballard Locks.
+The backend orders the current fact's associated POIs first and marks them `fact_related`. When **Show port facts?** is enabled and the fact is actually visible in the layout, the client gives its POI first chance at label space before ordinary ship-name labels. The same association rotates with the fact, including multi-harbor rotations and Finnish snapshots forwarded through the world backend. Multiple facts can reference the same place: the Ballard Locks blurbs select Ballard Locks.
 
 Vessel hulls, Spotlight, the port card and credits remain protected. The map keeps its fixed camera. A related POI can still be omitted if its coordinate is outside the screen, its pin overlaps a hull, or no clear label fits. Other POIs fill available space after ship labels. If facts are disabled or hidden by a small layout, no special label space is reserved. Harbor POIs remain built in, with no additional setting. The existing limit of **one or two visible POIs** remains; up to eight source candidates are supplied, not 97 labels on a screen.
 

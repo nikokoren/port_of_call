@@ -70,7 +70,8 @@
     {
       "name": "Olympia Terminal",
       "facts": [
-        7
+        7,
+        27
       ],
       "qid": "Q7088980",
       "position": [
@@ -83,7 +84,9 @@
     {
       "name": "Market Square",
       "facts": [
-        10
+        10,
+        20,
+        21
       ],
       "qid": "Q541933",
       "position": [
@@ -123,7 +126,8 @@
       "name": "Allas Pool",
       "source_url": "https://mapcarta.com/W443717282",
       "facts": [
-        13
+        13,
+        29
       ],
       "position": [
         24.95806,
@@ -138,7 +142,8 @@
       "name": "Turku Castle",
       "qid": "Q136893",
       "facts": [
-        1
+        1,
+        18
       ],
       "position": [
         22.227639,
@@ -187,7 +192,8 @@
     {
       "name": "Föri ferry crossing",
       "facts": [
-        7
+        7,
+        17
       ],
       "qid": "Q1480060",
       "position": [
@@ -256,7 +262,9 @@
       "name": "Old Rauma",
       "facts": [
         0,
-        2
+        2,
+        20,
+        24
       ],
       "qid": "Q828417",
       "position": [
@@ -269,7 +277,8 @@
     {
       "name": "Rauma shipyard",
       "facts": [
-        6
+        6,
+        21
       ],
       "qid": "Q17334709",
       "position": [
@@ -539,7 +548,8 @@
       "name": "Landungsbrücken",
       "qid": "Q458970",
       "facts": [
-        6
+        6,
+        20
       ],
       "position": [
         9.966667,
@@ -578,7 +588,8 @@
     {
       "name": "Elbphilharmonie",
       "facts": [
-        2
+        2,
+        27
       ],
       "qid": "Q673223",
       "position": [
@@ -936,7 +947,8 @@
       "name": "Southampton Water",
       "qid": "Q502233",
       "facts": [
-        2
+        2,
+        14
       ],
       "position": [
         -1.3475,
@@ -1436,7 +1448,8 @@
       "qid": "Q5147721",
       "facts": [
         0,
-        9
+        9,
+        20
       ],
       "position": [
         -122.339,
@@ -1492,7 +1505,8 @@
     {
       "name": "Fishermen’s Terminal",
       "facts": [
-        7
+        7,
+        33
       ],
       "qid": "Q5454928",
       "position": [
@@ -1714,7 +1728,8 @@
     {
       "name": "Raffles Lighthouse",
       "facts": [
-        3
+        3,
+        21
       ],
       "qid": "Q3652320",
       "position": [
@@ -1780,6 +1795,7 @@
       "name": "Horsburgh Lighthouse",
       "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
       "facts": [
+        9,
         19,
         20
       ],

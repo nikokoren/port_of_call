@@ -108,6 +108,8 @@
       if(fits(r)&&!lineHits(leader,own))return {rect:r,line:leader};
     }
     var steps=[.015,.025,.035,.05,.065,.08,.10];
+    // Try farther candidates only when the fact competes for space.
+    if(o.extend)steps.push(.13,.16,.20,.24);
     for(var si=0;si<steps.length;si++)for(var ai=0;ai<ANGLES.length;ai++) {
       var rad=ANGLES[ai]*Math.PI/180,dx=Math.cos(rad),dy=Math.sin(rad);
       var tx=Math.abs(dx)>1e-9?((dx>0?ib[2]:ib[0])-x)/dx:Infinity;
@@ -242,7 +244,7 @@
       }
       function drawLandmarks(map,ships,fixed,boxes,lines,relatedOnly){
         var result={boxes:[],lines:[]};
-        if(el.clientWidth<300||el.clientHeight<260)return result;
+        if(!relatedOnly&&(el.clientWidth<300||el.clientHeight<260))return result;
         var unit=scale(),W=el.clientWidth,H=el.clientHeight;
         var existing=Array.from(el.querySelectorAll('.poc__landmark')).map(function(n){return n.textContent;}),placed=existing.length;
         var obstacles=ships.map(function(s){return s.box;}).concat(fixed,boxes||[]),leaders=lines||[];
@@ -253,11 +255,21 @@
           if(ib[0]<8||ib[1]<8||ib[2]>W-8||ib[3]>H-8||obstacles.some(function(b){return PortOfCallLabels.overlaps(ib,b);}))return;
           var node=document.createElement('span');node.className='poc__landmark bg--canvas label label--small';node.textContent=n.dataset.name;
           node.setAttribute('aria-label',n.dataset.name+' landmark');node.dataset.lon=coord[0];node.dataset.lat=coord[1];el.appendChild(node);
-          var plan=PortOfCallLabels.plan({x:p.x,y:p.y-8*unit,icon:ib,width:node.offsetWidth+4,height:node.offsetHeight+2,W:W,H:H,boxes:obstacles.concat([ib]),lines:leaders,scale:unit});
-          if(!plan||Math.hypot(plan.line[2]-plan.line[0],plan.line[3]-plan.line[1])>48*unit){node.remove();return;}
+          var plan=PortOfCallLabels.plan({x:p.x,y:p.y-8*unit,icon:ib,width:node.offsetWidth+4,height:node.offsetHeight+2,W:W,H:H,boxes:obstacles.concat([ib]),lines:leaders,scale:unit,extend:relatedOnly});
+          if(!plan||Math.hypot(plan.line[2]-plan.line[0],plan.line[3]-plan.line[1])>(relatedOnly?96:48)*unit){node.remove();return;}
           node.style.left=(plan.rect[0]+2)+'px';node.style.top=(plan.rect[1]+1)+'px';
           obstacles.push(ib,plan.rect);leaders.push(plan.line);placed++;
           result.boxes.push(ib,plan.rect);result.lines.push(plan.line);
+          if(relatedOnly){
+            // Short rectangles follow the leader so ship lines cannot cross
+            // it, without blocking the whole diagonal between pin and text.
+            var l=plan.line,dx=l[2]-l[0],dy=l[3]-l[1],steps=Math.ceil(Math.hypot(dx,dy)/(6*unit));
+            for(var i=0;i<steps;i++){
+              var x=l[0]+dx*(i+.5)/steps,y=l[1]+dy*(i+.5)/steps;
+              var corridor=[x-4*unit,y-4*unit,x+4*unit,y+4*unit];
+              result.boxes.push(corridor);obstacles.push(corridor);
+            }
+          }
           var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','poc__landmark-svg');svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('aria-hidden','true');svg.dataset.lon=coord[0];svg.dataset.lat=coord[1];
           // A hollow map pin distinguishes fixed landmarks from vessel hulls.
           // Its tip, rather than the centre of its bounding box, is the coordinate.
@@ -374,9 +386,15 @@
           glyph.querySelector('svg').style.transform='rotate('+heading+'deg)';
           el.appendChild(glyph);shown.push({x:pt.x,y:pt.y,box:ib,data:v.dataset,featured:featured});
         });
+        // Reserve the visible fact's pin, text and connector before positioning
+        // any ship name, including the movable Spotlight card.
+        var factNode=el.querySelector('[data-poc-port-fact]');
+        var priority=factNode&&factNode.offsetHeight?drawLandmarks(map,shown,reserved,[],[],true):{boxes:[],lines:[]};
         var annotation=null,featured=shown.find(function(s){return s.featured;});
         if(hl&&featured){
-          annotation=PortOfCallLabels.spotlight(spotlightOptions(featured,featured.box,shown.filter(function(s){return s!==featured;}).map(function(s){return s.box;})));
+          var options=spotlightOptions(featured,featured.box,shown.filter(function(s){return s!==featured;}).map(function(s){return s.box;}));
+          options.fixed=options.fixed.concat(priority.boxes);
+          annotation=PortOfCallLabels.spotlight(options);
           if(annotation){
             spotlight.style.left=annotation.rect[0]+'px';spotlight.style.top=annotation.rect[1]+'px';spotlight.classList.remove('poc__spotlight--pending');
             var connector=document.createElementNS('http://www.w3.org/2000/svg','svg');
@@ -402,7 +420,7 @@
             var trace=document.createElementNS('http://www.w3.org/2000/svg','svg');trace.setAttribute('class','poc__trail');trace.setAttribute('viewBox','0 0 '+W+' '+H);
             for(var ti=1;ti<fixes.length;ti++){
               var a=fixes[ti-1],b=fixes[ti],points=[a.p.x,a.p.y,b.p.x,b.p.y];
-              if(b.at-a.at>360000||b.at<=a.at||PortOfCallLabels.lineHits(points,reserved))continue;
+              if(b.at-a.at>360000||b.at<=a.at||PortOfCallLabels.lineHits(points,reserved.concat(priority.boxes)))continue;
               ['poc__trail-halo','poc__trail-ink'].forEach(function(cls){
                 var segment=document.createElementNS('http://www.w3.org/2000/svg','line');segment.setAttribute('class',cls);
                 ['x1','y1','x2','y2'].forEach(function(k,i){segment.setAttribute(k,points[i]);});trace.appendChild(segment);
@@ -412,12 +430,7 @@
             el.appendChild(trace);
           }
         }
-        // A visible port fact gives its related POI first chance at label space.
-        // Hulls and fixed overlays stay protected; ordinary landmarks still yield
-        // to ship labels. Hidden/disabled facts do not reserve any extra space.
-        var factNode=el.querySelector('[data-poc-port-fact]');
-        var priority=factNode&&factNode.offsetHeight?drawLandmarks(map,shown,reserved,[],annotation?[annotation.line]:[],true):{boxes:[],lines:[]};
-        if(el.dataset.labels!=='on'){drawLandmarks(map,shown,reserved,priority.boxes,priority.lines);return;}
+        if(el.dataset.labels!=='on'){drawLandmarks(map,shown,reserved,priority.boxes,priority.lines.concat(annotation?[annotation.line]:[]));return;}
         var boxes=shown.map(function(s){return s.box;}).concat(reserved,priority.boxes),lines=(annotation?[annotation.line]:[]).concat(priority.lines);
         var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
         svg.setAttribute('class','poc__lines');svg.setAttribute('viewBox','0 0 '+W+' '+H);el.appendChild(svg);
@@ -449,7 +462,7 @@
           }
           // Reserve the box, stroke and the existing native font-pass safety margin.
           var result=PortOfCallLabels.plan({x:s.x,y:s.y,icon:s.box,width:Math.ceil(label.offsetWidth*1.08)+4,
-            height:label.offsetHeight+4,W:W,H:H,boxes:boxes,lines:lines,scale:unit});
+            height:label.offsetHeight+4,W:W,H:H,boxes:boxes,lines:lines,scale:unit,extend:priority.boxes.length>0});
           if(!result){label.remove();return;}
           label.dataset.id=s.data.id;label.style.left=(result.rect[0]+2)+'px';label.style.top=(result.rect[1]+2)+'px';
           boxes.push(result.rect);placed++;
