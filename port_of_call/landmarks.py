@@ -19,7 +19,10 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q1292442",
       "fact_ids": [
         "helsinki:1",
-        "helsinki:8"
+        "helsinki:8",
+        "helsinki:18",
+        "helsinki:19",
+        "helsinki:25"
       ]
     },
     {
@@ -255,7 +258,10 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q11873937",
       "fact_ids": [
-        "rauma:8"
+        "rauma:8",
+        "rauma:15",
+        "rauma:16",
+        "rauma:26"
       ]
     },
     {
@@ -279,7 +285,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q1647536",
       "fact_ids": [
-        "rotterdam:5"
+        "rotterdam:4",
+        "rotterdam:20"
       ]
     },
     {
@@ -299,7 +306,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q2733197",
       "fact_ids": [
-        "rotterdam:2"
+        "rotterdam:1"
       ]
     },
     {
@@ -310,7 +317,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q1348188",
       "fact_ids": [
-        "rotterdam:3"
+        "rotterdam:2"
       ]
     },
     {
@@ -321,7 +328,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q166127",
       "fact_ids": [
-        "rotterdam:4"
+        "rotterdam:3"
       ]
     },
     {
@@ -332,7 +339,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q238672",
       "fact_ids": [
-        "rotterdam:6"
+        "rotterdam:5"
       ]
     },
     {
@@ -343,7 +350,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q2755458",
       "fact_ids": [
-        "rotterdam:8"
+        "rotterdam:7"
       ]
     },
     {
@@ -354,7 +361,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q31836743",
       "fact_ids": [
-        "rotterdam:10"
+        "rotterdam:9"
       ]
     },
     {
@@ -365,7 +372,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q2103005",
       "fact_ids": [
-        "rotterdam:11"
+        "rotterdam:10"
       ]
     }
   ],
@@ -433,6 +440,19 @@ LANDMARKS = {
       "fact_ids": [
         "antwerp:9"
       ]
+    },
+    {
+      "name": "Fort Lillo",
+      "position": [
+        4.28941,
+        51.304385
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+      "fact_ids": [
+        "antwerp:17",
+        "antwerp:18",
+        "antwerp:19"
+      ]
     }
   ],
   "hamburg": [
@@ -464,7 +484,10 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q661881",
       "fact_ids": [
-        "hamburg:1"
+        "hamburg:1",
+        "hamburg:24",
+        "hamburg:25",
+        "hamburg:26"
       ]
     },
     {
@@ -596,7 +619,11 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q455354",
       "fact_ids": [
-        "bremerhaven:5"
+        "bremerhaven:5",
+        "bremerhaven:25",
+        "bremerhaven:26",
+        "bremerhaven:27",
+        "bremerhaven:28"
       ]
     },
     {
@@ -675,7 +702,10 @@ LANDMARKS = {
         51.9445
       ],
       "source_url": "https://www.wikidata.org/wiki/Q17532999",
-      "fact_ids": []
+      "fact_ids": [
+        "felixstowe:14",
+        "felixstowe:17"
+      ]
     },
     {
       "name": "Harwich Redoubt",
@@ -719,6 +749,19 @@ LANDMARKS = {
       "source_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
       "fact_ids": [
         "felixstowe:13"
+      ]
+    },
+    {
+      "name": "Harwich Low Lighthouse",
+      "position": [
+        1.291,
+        51.9434
+      ],
+      "source_url": "https://britishlistedbuildings.co.uk/101298464-low-lighthouse-harwich",
+      "fact_ids": [
+        "felixstowe:14",
+        "felixstowe:15",
+        "felixstowe:17"
       ]
     }
   ],
@@ -787,9 +830,7 @@ LANDMARKS = {
         33.749444
       ],
       "source_url": "https://www.wikidata.org/wiki/Q496944",
-      "fact_ids": [
-        "los-angeles-long-beach:3"
-      ]
+      "fact_ids": []
     },
     {
       "name": "Gateway Bridge",
@@ -798,9 +839,7 @@ LANDMARKS = {
         33.76488
       ],
       "source_url": "https://www.wikidata.org/wiki/Q104864023",
-      "fact_ids": [
-        "los-angeles-long-beach:11"
-      ]
+      "fact_ids": []
     },
     {
       "name": "Queen Mary museum",
@@ -832,7 +871,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q15071923",
       "fact_ids": [
-        "los-angeles-long-beach:4"
+        "los-angeles-long-beach:3"
       ]
     },
     {
@@ -843,7 +882,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q7208023",
       "fact_ids": [
-        "los-angeles-long-beach:6"
+        "los-angeles-long-beach:5"
       ]
     },
     {
@@ -854,7 +893,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q2376481",
       "fact_ids": [
-        "los-angeles-long-beach:7"
+        "los-angeles-long-beach:6"
       ]
     },
     {
@@ -865,7 +904,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q1059628",
       "fact_ids": [
-        "los-angeles-long-beach:9"
+        "los-angeles-long-beach:8"
       ]
     },
     {
@@ -876,7 +915,7 @@ LANDMARKS = {
       ],
       "source_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
       "fact_ids": [
-        "los-angeles-long-beach:12"
+        "los-angeles-long-beach:10"
       ]
     },
     {
@@ -887,7 +926,7 @@ LANDMARKS = {
       ],
       "source_url": "https://mapcarta.com/23010536",
       "fact_ids": [
-        "los-angeles-long-beach:13"
+        "los-angeles-long-beach:11"
       ]
     },
     {
@@ -898,7 +937,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q108292860",
       "fact_ids": [
-        "los-angeles-long-beach:14"
+        "los-angeles-long-beach:12"
       ]
     }
   ],
@@ -942,7 +981,10 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q202175",
       "fact_ids": [
-        "new-york-new-jersey:2"
+        "new-york-new-jersey:2",
+        "new-york-new-jersey:20",
+        "new-york-new-jersey:21",
+        "new-york-new-jersey:24"
       ]
     },
     {
@@ -1000,6 +1042,18 @@ LANDMARKS = {
       "fact_ids": [
         "new-york-new-jersey:10"
       ]
+    },
+    {
+      "name": "Sandy Hook Light",
+      "position": [
+        -74.00194,
+        40.46167
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Sandy_Hook_Light",
+      "fact_ids": [
+        "new-york-new-jersey:12",
+        "new-york-new-jersey:13"
+      ]
     }
   ],
   "savannah": [
@@ -1020,7 +1074,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q1438578",
       "fact_ids": [
-        "savannah:7"
+        "savannah:5"
       ]
     },
     {
@@ -1031,7 +1085,8 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q85797367",
       "fact_ids": [
-        "savannah:2",
+        "savannah:1",
+        "savannah:6",
         "savannah:8",
         "savannah:10"
       ]
@@ -1044,7 +1099,9 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q7859692",
       "fact_ids": [
-        "savannah:3"
+        "savannah:17",
+        "savannah:18",
+        "savannah:19"
       ]
     },
     {
@@ -1054,6 +1111,17 @@ LANDMARKS = {
         32.07932
       ],
       "source_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+      "fact_ids": [
+        "savannah:7"
+      ]
+    },
+    {
+      "name": "Waving Girl statue",
+      "position": [
+        -81.08414,
+        32.08003
+      ],
+      "source_url": "https://www.hmdb.org/marker.asp?Result=1&marker=5049",
       "fact_ids": [
         "savannah:9"
       ]
@@ -1101,6 +1169,28 @@ LANDMARKS = {
       "fact_ids": [
         "houston:9"
       ]
+    },
+    {
+      "name": "Washburn Tunnel",
+      "position": [
+        -95.21194,
+        29.72639
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Washburn_Tunnel",
+      "fact_ids": [
+        "houston:11"
+      ]
+    },
+    {
+      "name": "Houston Turning Basin",
+      "position": [
+        -95.29,
+        29.75
+      ],
+      "source_url": "https://www.law.cornell.edu/cfr/text/33/161.35",
+      "fact_ids": [
+        "houston:15"
+      ]
     }
   ],
   "seattle": [
@@ -1134,7 +1224,13 @@ LANDMARKS = {
       "source_url": "https://www.wikidata.org/wiki/Q5769218",
       "fact_ids": [
         "seattle:5",
-        "seattle:10"
+        "seattle:10",
+        "seattle:28",
+        "seattle:29",
+        "seattle:30",
+        "seattle:31",
+        "seattle:34",
+        "seattle:35"
       ]
     },
     {
@@ -1180,6 +1276,18 @@ LANDMARKS = {
       "fact_ids": [
         "seattle:12"
       ]
+    },
+    {
+      "name": "Alki Point Light",
+      "position": [
+        -122.420242,
+        47.576054
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Alki_Point_Light",
+      "fact_ids": [
+        "seattle:14",
+        "seattle:19"
+      ]
     }
   ],
   "charleston": [
@@ -1191,7 +1299,12 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q737517",
       "fact_ids": [
-        "charleston:0"
+        "charleston:0",
+        "charleston:11",
+        "charleston:14",
+        "charleston:22",
+        "charleston:23",
+        "charleston:24"
       ]
     },
     {
@@ -1201,9 +1314,7 @@ LANDMARKS = {
         32.802778
       ],
       "source_url": "https://www.wikidata.org/wiki/Q4800088",
-      "fact_ids": [
-        "charleston:2"
-      ]
+      "fact_ids": []
     },
     {
       "name": "Patriots Point / Yorktown",
@@ -1213,7 +1324,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q3370061",
       "fact_ids": [
-        "charleston:5"
+        "charleston:4"
       ]
     },
     {
@@ -1224,7 +1335,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q7284703",
       "fact_ids": [
-        "charleston:7"
+        "charleston:5"
       ]
     },
     {
@@ -1235,7 +1346,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q6913753",
       "fact_ids": [
-        "charleston:8"
+        "charleston:6"
       ]
     },
     {
@@ -1246,7 +1357,7 @@ LANDMARKS = {
       ],
       "source_url": "https://www.wikidata.org/wiki/Q1066677",
       "fact_ids": [
-        "charleston:9"
+        "charleston:7"
       ]
     },
     {
@@ -1257,7 +1368,41 @@ LANDMARKS = {
       ],
       "source_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
       "fact_ids": [
+        "charleston:8"
+      ]
+    },
+    {
+      "name": "Charleston Light",
+      "position": [
+        -79.84325,
+        32.757917
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Charleston_Light",
+      "fact_ids": [
+        "charleston:9"
+      ]
+    },
+    {
+      "name": "Castle Pinckney",
+      "position": [
+        -79.91139,
+        32.77361
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Castle_Pinckney",
+      "fact_ids": [
         "charleston:10"
+      ]
+    },
+    {
+      "name": "Fort Moultrie",
+      "position": [
+        -79.8577917,
+        32.7593917
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Moultrie",
+      "fact_ids": [
+        "charleston:13",
+        "charleston:17"
       ]
     }
   ],
@@ -1324,6 +1469,18 @@ LANDMARKS = {
       "source_url": "https://mapcarta.com/16111250",
       "fact_ids": [
         "singapore:12"
+      ]
+    },
+    {
+      "name": "Horsburgh Lighthouse",
+      "position": [
+        104.40565,
+        1.33032
+      ],
+      "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+      "fact_ids": [
+        "singapore:19",
+        "singapore:20"
       ]
     }
   ]

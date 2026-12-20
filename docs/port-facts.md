@@ -2,13 +2,13 @@
 
 **Show port facts?** is off by default. When enabled, one short blurb appears below the vessel count. Selection uses shared hourly slots, lengthened to a complete harbor-rotation cycle when necessary so every fact gets a turn. A normal device refresh picks up the change. These are static geography/history/port facts, separate from live traffic.
 
-The collection covers every verified Finnish and AISStream harbor: eleven to fifteen facts per port and 201 in total, kept by the maintainer through successive review rounds. Later rounds favour what you see from the water: museum ships, ferries, locks and lights, firsts and seafaring history. Each figure was checked against the linked source; claims the sources did not support were reworded or replaced before review. All are original factual summaries. The [source module](../port_of_call/port_facts.py) retains a reference URL for every text. API `port_fact` contains `id`, `text` and `source_url`; no extra upstream requests are made for rotation. Adding facts means editing that reviewed collection, with its source, rather than accepting unverified generated claims.
+The catalog has 425 facts for 16 harbors. The nine beta harbors use 247 of them. The [December review](facts-december-2026.md) records the changes and remaining citation checks. The [source module](../port_of_call/port_facts.py) retains a reference URL for every text. The API returns one fact with its ID, text and source URL. Rotation requires no extra upstream requests.
 
 All four layouts use native labels and clamping. The smallest OG half-horizontal and quadrant layouts omit the blurb using native responsive visibility; larger X versions have room. The port card remains at the bottom-left. Under the shared 15 KB response budget, optional blurbs are removed before voyage labels or vessel positions.
 
 Examples: [overview](screenshots/facts-full.png), [dark Spotlight](screenshots/facts-full-dark.png), [half vertical](screenshots/facts-half-vertical.png), [X quadrant](screenshots/facts-x-quadrant.png). These are historical 5 November 2026 vessel captures with curated port facts, not current traffic.
 
-All 201 facts have also been reviewed for map POIs. The built-in catalog contains 119 sourced places, and 116 facts have an associated place. When a fact is visible, its POI gets first chance at label space while hulls and fixed overlays remain protected. A POI outside the view or without clear space stays hidden; the map does not move to find it. [Full review, associations, exclusions and previews](port-fact-pois.md).
+All 425 facts have a map review record. The built-in catalog contains 130 sourced places, and 163 facts have an associated place. When a fact is visible, its POI gets first chance at label space while hulls and fixed overlays remain protected. A POI outside the view or without clear space stays hidden; the map does not move to find it. [Full review, associations, exclusions and previews](port-fact-pois.md).
 
 ## Other destination and provenance copy
 

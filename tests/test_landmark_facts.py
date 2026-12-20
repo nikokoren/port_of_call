@@ -62,3 +62,29 @@ class LandmarkFacts(unittest.TestCase):
         self.assertEqual(coordinate(dict(claims={'P625':[claim(1),claim(1)]})),[1,50])
         for claims in [[],[claim(1),claim(2)],[claim(1,'deprecated')]]:
             with self.assertRaises(ValueError):coordinate(dict(claims={'P625':claims}))
+
+    def test_catalog_and_review_links_match_in_both_directions(self):
+        catalog=json.loads((ROOT/'scripts/landmark_catalog.json').read_text())
+        review=json.loads((ROOT/'docs/port-fact-poi-review.json').read_text())['facts']
+        self.assertEqual(len({r['text'] for r in review}),len(review))
+        for pid,rows in catalog.items():
+            approved=[r for r in rows if r['decision']=='added']
+            self.assertEqual(len(approved),len(LANDMARKS[pid]))
+            for row,point in zip(approved,LANDMARKS[pid]):
+                self.assertEqual(row['name'],point['name'])
+                self.assertEqual(row['position'],point['position'])
+                self.assertEqual([f'{pid}:{i}' for i in row['facts']],point['fact_ids'])
+        for fact in review:
+            fid=fact['fact_id']
+            for place in fact['places']:
+                if place['decision']=='not_added': continue
+                self.assertTrue(any(fid in p['fact_ids'] and p['position']==place['position']
+                    and p['source_url']==place['reference_url'] for p in LANDMARKS[fid.split(':')[0]]),fid)
+
+    def test_beta_rotation_selects_new_site_then_reused_site(self):
+        store=MemoryStore()
+        for index,name in [(19,'Alki Point Light'),(28,'Ballard Locks')]:
+            data=snapshot(store,HARBORS['seattle'],3600*index,map_mode=True)
+            self.assertEqual(data['port_fact']['text'],FACTS['seattle'][index][0])
+            self.assertEqual(data['landmarks'][0]['name'],name)
+            self.assertTrue(data['landmarks'][0]['fact_related'])

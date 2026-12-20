@@ -16,7 +16,10 @@
       "qid": "Q1292442",
       "facts": [
         1,
-        8
+        8,
+        18,
+        19,
+        25
       ],
       "position": [
         24.984444,
@@ -293,7 +296,10 @@
     {
       "name": "Kylmäpihlaja lighthouse",
       "facts": [
-        8
+        8,
+        15,
+        16,
+        26
       ],
       "qid": "Q11873937",
       "position": [
@@ -322,7 +328,8 @@
       "name": "Maeslantkering",
       "qid": "Q1647536",
       "facts": [
-        5
+        4,
+        20
       ],
       "position": [
         4.163786,
@@ -345,7 +352,7 @@
     {
       "name": "Maasvlakte 2",
       "facts": [
-        2
+        1
       ],
       "qid": "Q2733197",
       "position": [
@@ -358,7 +365,7 @@
     {
       "name": "Erasmus Bridge",
       "facts": [
-        3
+        2
       ],
       "qid": "Q1348188",
       "position": [
@@ -371,7 +378,7 @@
     {
       "name": "SS Rotterdam hotel",
       "facts": [
-        4
+        3
       ],
       "qid": "Q166127",
       "position": [
@@ -384,7 +391,7 @@
     {
       "name": "Maasvlakte",
       "facts": [
-        6
+        5
       ],
       "qid": "Q238672",
       "position": [
@@ -397,7 +404,7 @@
     {
       "name": "Maritime Museum",
       "facts": [
-        8
+        7
       ],
       "qid": "Q2755458",
       "position": [
@@ -411,7 +418,7 @@
       "name": "Floating Farm",
       "qid": "Q31836743",
       "facts": [
-        10
+        9
       ],
       "position": [
         4.414561,
@@ -424,7 +431,7 @@
       "name": "Rijnhaven",
       "qid": "Q2103005",
       "facts": [
-        11
+        10
       ],
       "position": [
         4.491389,
@@ -510,6 +517,21 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Fort Lillo",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+      "facts": [
+        17,
+        18,
+        19
+      ],
+      "position": [
+        4.28941,
+        51.304385
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "hamburg": [
@@ -540,7 +562,10 @@
     {
       "name": "Speicherstadt",
       "facts": [
-        1
+        1,
+        24,
+        25,
+        26
       ],
       "qid": "Q661881",
       "position": [
@@ -696,7 +721,11 @@
     {
       "name": "Maritime Museum",
       "facts": [
-        5
+        5,
+        25,
+        26,
+        27,
+        28
       ],
       "qid": "Q455354",
       "position": [
@@ -790,7 +819,10 @@
     {
       "name": "Harwich lighthouse",
       "qid": "Q17532999",
-      "facts": [],
+      "facts": [
+        14,
+        17
+      ],
       "position": [
         1.28858,
         51.9445
@@ -869,6 +901,21 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Harwich Low Lighthouse",
+      "source_url": "https://britishlistedbuildings.co.uk/101298464-low-lighthouse-harwich",
+      "facts": [
+        14,
+        15,
+        17
+      ],
+      "position": [
+        1.291,
+        51.9434
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "southampton": [
@@ -942,9 +989,7 @@
     {
       "name": "Vincent Thomas Bridge",
       "qid": "Q496944",
-      "facts": [
-        3
-      ],
+      "facts": [],
       "position": [
         -118.271667,
         33.749444
@@ -955,9 +1000,7 @@
     {
       "name": "Gateway Bridge",
       "qid": "Q104864023",
-      "facts": [
-        11
-      ],
+      "facts": [],
       "position": [
         -118.2213,
         33.76488
@@ -994,7 +1037,7 @@
     {
       "name": "USS Iowa museum",
       "facts": [
-        4
+        3
       ],
       "qid": "Q15071923",
       "position": [
@@ -1007,7 +1050,7 @@
     {
       "name": "Point Fermin Lighthouse",
       "facts": [
-        6
+        5
       ],
       "qid": "Q7208023",
       "position": [
@@ -1020,7 +1063,7 @@
     {
       "name": "Lane Victory museum",
       "facts": [
-        7
+        6
       ],
       "qid": "Q2376481",
       "position": [
@@ -1033,7 +1076,7 @@
     {
       "name": "Terminal Island",
       "facts": [
-        9
+        8
       ],
       "qid": "Q1059628",
       "position": [
@@ -1047,7 +1090,7 @@
       "name": "Warehouse No. 1",
       "source_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
       "facts": [
-        12
+        10
       ],
       "position": [
         -118.271389,
@@ -1060,7 +1103,7 @@
       "name": "Cabrillo Beach",
       "source_url": "https://mapcarta.com/23010536",
       "facts": [
-        13
+        11
       ],
       "position": [
         -118.28143,
@@ -1073,7 +1116,7 @@
       "name": "Lions Lighthouse",
       "qid": "Q108292860",
       "facts": [
-        14
+        12
       ],
       "position": [
         -118.194111,
@@ -1124,7 +1167,10 @@
     {
       "name": "Ellis Island",
       "facts": [
-        2
+        2,
+        20,
+        21,
+        24
       ],
       "qid": "Q202175",
       "position": [
@@ -1199,6 +1245,20 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Sandy Hook Light",
+      "source_url": "https://en.wikipedia.org/wiki/Sandy_Hook_Light",
+      "facts": [
+        12,
+        13
+      ],
+      "position": [
+        -74.00194,
+        40.46167
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "savannah": [
@@ -1217,7 +1277,7 @@
       "name": "Fort James Jackson",
       "qid": "Q1438578",
       "facts": [
-        7
+        5
       ],
       "position": [
         -81.036111,
@@ -1229,9 +1289,7 @@
     {
       "title": "Garden City Terminal",
       "name": "Garden City Terminal",
-      "facts": [
-        0
-      ],
+      "facts": [],
       "qid": null,
       "decision": "not_added",
       "reason": "No unique verified CC0 coordinate for this exact site."
@@ -1239,7 +1297,8 @@
     {
       "name": "River Street",
       "facts": [
-        2,
+        1,
+        6,
         8,
         10
       ],
@@ -1254,7 +1313,9 @@
     {
       "name": "Tybee Lighthouse",
       "facts": [
-        3
+        17,
+        18,
+        19
       ],
       "qid": "Q7859692",
       "position": [
@@ -1268,7 +1329,7 @@
       "name": "Old Harbor Light",
       "source_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
       "facts": [
-        9
+        7
       ],
       "position": [
         -81.08429,
@@ -1276,6 +1337,19 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Waving Girl statue",
+      "source_url": "https://www.hmdb.org/marker.asp?Result=1&marker=5049",
+      "facts": [
+        9
+      ],
+      "position": [
+        -81.08414,
+        32.08003
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "houston": [
@@ -1328,6 +1402,32 @@
       ],
       "decision": "added",
       "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Washburn Tunnel",
+      "source_url": "https://en.wikipedia.org/wiki/Washburn_Tunnel",
+      "facts": [
+        11
+      ],
+      "position": [
+        -95.21194,
+        29.72639
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
+    },
+    {
+      "name": "Houston Turning Basin",
+      "source_url": "https://www.law.cornell.edu/cfr/text/33/161.35",
+      "facts": [
+        15
+      ],
+      "position": [
+        -95.29,
+        29.75
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "seattle": [
@@ -1360,7 +1460,13 @@
       "name": "Ballard Locks",
       "facts": [
         5,
-        10
+        10,
+        28,
+        29,
+        30,
+        31,
+        34,
+        35
       ],
       "qid": "Q5769218",
       "position": [
@@ -1421,6 +1527,20 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Alki Point Light",
+      "source_url": "https://en.wikipedia.org/wiki/Alki_Point_Light",
+      "facts": [
+        14,
+        19
+      ],
+      "position": [
+        -122.420242,
+        47.576054
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "charleston": [
@@ -1428,7 +1548,12 @@
       "name": "Fort Sumter",
       "qid": "Q737517",
       "facts": [
-        0
+        0,
+        11,
+        14,
+        22,
+        23,
+        24
       ],
       "position": [
         -79.874444,
@@ -1440,9 +1565,7 @@
     {
       "name": "Ravenel Bridge",
       "qid": "Q4800088",
-      "facts": [
-        2
-      ],
+      "facts": [],
       "position": [
         -79.915,
         32.802778
@@ -1454,7 +1577,7 @@
       "title": "Wando Welch Terminal",
       "name": "Wando Welch Terminal",
       "facts": [
-        3
+        2
       ],
       "qid": null,
       "decision": "not_added",
@@ -1463,7 +1586,7 @@
     {
       "name": "Patriots Point / Yorktown",
       "facts": [
-        5
+        4
       ],
       "qid": "Q3370061",
       "position": [
@@ -1476,7 +1599,7 @@
     {
       "name": "Rainbow Row",
       "facts": [
-        7
+        5
       ],
       "qid": "Q7284703",
       "position": [
@@ -1489,7 +1612,7 @@
     {
       "name": "Morris Island Lighthouse",
       "facts": [
-        8
+        6
       ],
       "qid": "Q6913753",
       "position": [
@@ -1502,7 +1625,7 @@
     {
       "name": "Charleston Navy Yard",
       "facts": [
-        9
+        7
       ],
       "qid": "Q1066677",
       "position": [
@@ -1516,7 +1639,7 @@
       "name": "Crab Bank",
       "source_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
       "facts": [
-        10
+        8
       ],
       "position": [
         -79.884733,
@@ -1524,6 +1647,46 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Charleston Light",
+      "source_url": "https://en.wikipedia.org/wiki/Charleston_Light",
+      "facts": [
+        9
+      ],
+      "position": [
+        -79.84325,
+        32.757917
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
+    },
+    {
+      "name": "Castle Pinckney",
+      "source_url": "https://en.wikipedia.org/wiki/Castle_Pinckney",
+      "facts": [
+        10
+      ],
+      "position": [
+        -79.91139,
+        32.77361
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
+    },
+    {
+      "name": "Fort Moultrie",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Moultrie",
+      "facts": [
+        13,
+        17
+      ],
+      "position": [
+        -79.8577917,
+        32.7593917
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ],
   "singapore": [
@@ -1612,6 +1775,20 @@
       ],
       "decision": "added",
       "reason": "Fixed place checked against the coordinate source."
+    },
+    {
+      "name": "Horsburgh Lighthouse",
+      "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+      "facts": [
+        19,
+        20
+      ],
+      "position": [
+        104.40565,
+        1.33032
+      ],
+      "decision": "added",
+      "reason": "Location supplied with the December fact review."
     }
   ]
 }

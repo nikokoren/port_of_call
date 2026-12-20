@@ -2,7 +2,9 @@
 
 All **169 port facts** were reviewed on 12 November 2026. The catalog grows from **30 to 97** sourced reference places: **67 additions** across the sixteen harbors. **89 facts** now have at least one associated POI. The complete [fact-by-fact review](port-fact-poi-review.json) retains the original fact, source, accepted places and reasons for exclusions. Coordinates come from verified Wikidata entities under CC0; no per-installation lookup or paid service is added.
 
-On 30 November 2026, 32 starred facts from three further reviews were added. The catalog now covers 119 places and 116 linked facts. The historical counts below describe the 12 November review.
+On 30 November 2026, 32 starred facts from three further reviews were added. The catalog then covered 119 places and 116 linked facts. The historical counts below describe the 12 November review.
+
+The [20 December beta update](facts-december-2026.md) brings the catalog to 425 facts and 130 places. Of those facts, 163 point to one or more places.
 
 ## Show the place mentioned in the fact
 

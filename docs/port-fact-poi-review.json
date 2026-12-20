@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-11-30",
+  "reviewed_on": "2026-12-20",
   "facts": [
     {
       "fact_id": "helsinki:0",
@@ -156,6 +156,205 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
+      "fact_id": "helsinki:11",
+      "text": "A cabin on Helsinki’s harbor Ferris wheel doubles as a sauna.",
+      "source_url": "https://skywheel.fi/en/experiences/",
+      "places": [
+        {
+          "name": "SkyWheel Helsinki",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q24866579",
+          "position": [
+            24.959778,
+            60.167167
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "helsinki:12",
+      "text": "Finland’s oldest surviving lightship, Relandersgrund, serves coffee at Helsinki’s waterfront.",
+      "source_url": "https://www.myhelsinki.fi/places/lightship-relandersgrund/",
+      "places": [
+        {
+          "name": "Relandersgrund café berth",
+          "decision": "added",
+          "reason": "The pin marks the public berth at Meritullintori.",
+          "reference_url": "https://commons.wikimedia.org/wiki/File%3AFS_Relandersgrund_in_Helsinki-Norra_Hamnen.JPG",
+          "position": [
+            24.958886,
+            60.169389
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "helsinki:13",
+      "text": "Allas Pool pumps in water from farther out to sea for swims beside Helsinki’s Market Square.",
+      "source_url": "https://www.allaspool.fi/en/info/",
+      "places": [
+        {
+          "name": "Allas Pool",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/W443717282",
+          "position": [
+            24.95806,
+            60.16711
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "helsinki:14",
+      "text": "Since 1743, boats have come in from the islands for Helsinki's Baltic Herring Market.",
+      "source_url": "https://inyourpocket.com/finland/helsinki/articles/top-attractions-in-helsinki",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "helsinki:15",
+      "text": "In 1922 Helsinki got the icebreaker Hercules, so that ships could also call in winter.",
+      "source_url": "https://en.wikipedia.org/wiki/Etel%C3%A4satama",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "helsinki:16",
+      "text": "In 1952, Olympic sailing races were held around Harmaja lighthouse off Helsinki.",
+      "source_url": "https://en.wikipedia.org/wiki/Harmaja",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:17",
+      "text": "In 1967 the new Finlandia was the fastest and largest passenger ferry on the Baltic.",
+      "source_url": "https://historia.hel.fi/en/ilmiot/many-modes-of-transport/harbours-and-maritime-transport",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "helsinki:18",
+      "text": "The Suomenlinna ferry from the Market Square has run since 1952, the year of the Olympics.",
+      "source_url": "https://suomenlinnanliikenne.fi/history",
+      "places": [
+        {
+          "name": "Suomenlinna",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1292442",
+          "position": [
+            24.984444,
+            60.143611
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "helsinki:19",
+      "text": "Before ferries could cope with ice, people walked ice roads from Kaivopuisto to Suomenlinna.",
+      "source_url": "https://suomenlinnanliikenne.fi/history",
+      "places": [
+        {
+          "name": "Suomenlinna",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1292442",
+          "position": [
+            24.984444,
+            60.143611
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "helsinki:20",
+      "text": "About 20 metres of old harbour railway track are still set into the Market Square cobbles.",
+      "source_url": "https://worldcitytrail.com/2024/12/14/market-square-in-helsinki/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:21",
+      "text": "Two hundred years ago, the Market Square was a muddy bay where fishermen sold their catch.",
+      "source_url": "https://worldcitytrail.com/2024/12/14/market-square-in-helsinki/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:22",
+      "text": "Helsinki has more than 300 islands, from tiny islets to the Suomenlinna fortress.",
+      "source_url": "https://en.wikipedia.org/wiki/Helsinki",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "helsinki:23",
+      "text": "Vallisaari was once used only by the Finnish Defence Forces, and parts are still off limits.",
+      "source_url": "https://www.aalto.fi/en/news/top-5-islands-to-visit-in-helsinki-this-summer",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:24",
+      "text": "Lonna, a tiny island about 150 metres long, has a public sauna and a summer restaurant.",
+      "source_url": "https://en.wikipedia.org/wiki/Lonna",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:25",
+      "text": "Sweden began building the Suomenlinna sea fortress in 1748.",
+      "source_url": "https://www.inyourpocket.com/helsinki/top-attractions-in-helsinki_77029f",
+      "places": [
+        {
+          "name": "Suomenlinna",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1292442",
+          "position": [
+            24.984444,
+            60.143611
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "helsinki:26",
+      "text": "Uspenski Cathedral, consecrated in 1868, is Northern Europe's largest Orthodox church.",
+      "source_url": "https://en.wikipedia.org/wiki/Uspenski_Cathedral",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:27",
+      "text": "The Olympia Terminal, built for the 1952 Olympics, is now a listed heritage site.",
+      "source_url": "https://www.cruisemapper.com/ports/helsinki-port-49?tab=hotels",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "helsinki:28",
+      "text": "Silja Line's Skandia of 1961 was the first purpose-built car ferry in the northern Baltic.",
+      "source_url": "https://en.wikipedia.org/wiki/Silja_Line",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "helsinki:29",
+      "text": "In January 2022, a Viking Line ferry crashed into the dock beside Allas Sea Pool.",
+      "source_url": "https://yle.fi/a/74-20254663",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
       "fact_id": "turku:0",
       "text": "Ferries from Turku thread through the Archipelago Sea and its tens of thousands of islands.",
       "source_url": "https://en.wikipedia.org/wiki/Archipelago_Sea",
@@ -297,6 +496,115 @@
         }
       ],
       "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "turku:11",
+      "text": "Turku’s official city animal is Posankka, a giant mash-up of a marzipan pig and a rubber duck.",
+      "source_url": "https://wam.fi/en/public-artworks/posankka-2/",
+      "places": [
+        {
+          "name": "Posankka",
+          "decision": "not_added",
+          "reason": "The verified place falls outside the estimated ship display for both approved harbor cameras.",
+          "reference_url": "https://mapcarta.com/N440199611",
+          "position": [
+            22.28957,
+            60.45859
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "turku:12",
+      "text": "Iron Age traders on the River Aura shared no language, so some deals used hand signals.",
+      "source_url": "https://en.visitturku.fi/nine-fascinating-facts-about-turku--s-maritime-history",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "turku:13",
+      "text": "Turku's 1827 blaze is still the largest urban fire in Nordic history.",
+      "source_url": "https://en.wikivoyage.org/wiki/Turku",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "turku:14",
+      "text": "Turku's Bore was the last passenger steamship ever built in Scandinavia.",
+      "source_url": "https://en.wikipedia.org/wiki/MS_Bore",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "turku:15",
+      "text": "Medieval cargo ships called cogs were a familiar sight in Turku's river harbour.",
+      "source_url": "https://en.visitturku.fi/nine-fascinating-facts-about-turku--s-maritime-history",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "turku:16",
+      "text": "Turku's wooden Luostarinmäki quarter survived the Great Fire of 1827.",
+      "source_url": "https://sites.utu.fi/naas2025/?p=642",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "turku:17",
+      "text": "Föri, the little orange ferry, crosses the Aura in about a minute and a half.",
+      "source_url": "https://www.freedomtravel.se/en/2023/07/gora-i-abo/",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "turku:18",
+      "text": "A fire in 1614 destroyed most of Turku Castle at the river mouth.",
+      "source_url": "https://theculturetrip.com/europe/finland/articles/the-top-10-things-to-do-and-see-in-turku-finland",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "turku:19",
+      "text": "Turku's museum ships include the minelayer Keihässalmi and the corvette Karjala.",
+      "source_url": "https://www.portofturku.fi/wp-content/uploads/2021/05/Turku-Cruise-Port.pdf",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "turku:20",
+      "text": "Turku's shipbuilding history covers 300 years, from tall ships to giant cruise ships.",
+      "source_url": "https://ah.turku.fi/kh/2024/0620017p/Images/2313267.pdf",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "turku:21",
+      "text": "The River Aura takes its name from the Finnish word for a plough.",
+      "source_url": "https://ah.turku.fi/kh/2024/0620017p/Images/2313267.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "turku:22",
+      "text": "Turku handles a third of Helsinki Airport's passengers but thirty times as much freight.",
+      "source_url": "https://en.wikipedia.org/wiki/Port_of_Turku",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "turku:23",
+      "text": "From 1989 to 2011, SeaWind Line carried freight trains by ferry from Turku.",
+      "source_url": "https://en.wikipedia.org/wiki/Turku_Harbour_railway_station",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "turku:24",
+      "text": "The Aboa Vetus museum takes visitors underground into Turku's medieval streets.",
+      "source_url": "https://en.wikipedia.org/wiki/Aboa_Vetus_&_Ars_Nova",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
     },
     {
       "fact_id": "rauma:0",
@@ -464,6 +772,180 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
+      "fact_id": "rauma:11",
+      "text": "Kuuskajaskari, a former fortress island, lies about four kilometres west of Rauma’s port.",
+      "source_url": "https://itameri.fi/en/leisure/sights-at-sea/fortresses/kuuskajaskari-vacation-and-fortress-island-rauma/",
+      "places": [
+        {
+          "name": "Kuuskajaskari",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q11873838",
+          "position": [
+            21.366667,
+            61.136667
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "rauma:12",
+      "text": "Rauma’s former nautical college now has a ship simulator called JENNY II, where visitors can steer.",
+      "source_url": "https://rmm.fi/en/vieraile/exhibitions/",
+      "places": [
+        {
+          "name": "Maritime Museum",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7296211",
+          "position": [
+            21.5,
+            61.133333
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "rauma:13",
+      "text": "In the 1890s Rauma had Finland's largest sailing fleet, peaking at 57 ships.",
+      "source_url": "https://majakka.rmm.fi/en/maritime-town-rauma/",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "rauma:14",
+      "text": "In 1950 Rauma marked the end of sail by ceremonially burning and sinking the schooner Uljas.",
+      "source_url": "https://www.visitrauma.fi/en/news/the-new-exhibition-marine-town-rauma-at-the-rauma-maritime-museum-indulges-in-maritime-nostalgia/",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "rauma:15",
+      "text": "Kylmäpihlaja was Finland's last manned lighthouse and doubled as a pilot station.",
+      "source_url": "https://itameri.fi/en/leisure/sights-at-sea/lighthouses/kylmapihlaja-lighthouse-rauma",
+      "places": [
+        {
+          "name": "Kylmäpihlaja lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q11873937",
+          "position": [
+            21.30275,
+            61.144639
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "rauma:16",
+      "text": "Kylmäpihlaja rises 31 m above sea level. Its light reached up to 45 km out to sea.",
+      "source_url": "https://itameri.fi/en/leisure/sights-at-sea/lighthouses/kylmapihlaja-lighthouse-rauma",
+      "places": [
+        {
+          "name": "Kylmäpihlaja lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q11873937",
+          "position": [
+            21.30275,
+            61.144639
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "rauma:17",
+      "text": "Rauma is Finland's fifth largest port, handling almost six million tonnes a year.",
+      "source_url": "https://en.wikipedia.org/wiki/Rauma,_Finland",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "rauma:18",
+      "text": "Seafaring wealth paid for the Neo-Renaissance style of many houses in Rauma.",
+      "source_url": "https://en.wikipedia.org/wiki/Rauma,_Finland",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rauma:19",
+      "text": "After World War II, Rauma's yards built ships for the Soviet Union as war reparations.",
+      "source_url": "https://www.cruisemapper.com/ports/rauma-port-1984?tab=schedule",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "rauma:20",
+      "text": "About 800 people live among the 600 or so buildings of Old Rauma.",
+      "source_url": "https://www.visitrauma.fi/en/sustainability/sustainable-tourism/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rauma:21",
+      "text": "Rauma's shipyard built the new Spirit of Tasmania ferries for TT-Line.",
+      "source_url": "https://www.cruisemapper.com/ports/rauma-port-1984?tab=wiki",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "rauma:22",
+      "text": "Rauma's Lace Week ends with Black Lace Night, when people dress in black lace.",
+      "source_url": "https://en.wikipedia.org/wiki/Rauma,_Finland",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rauma:23",
+      "text": "Rauma is one of six medieval towns in Finland.",
+      "source_url": "https://en.wikivoyage.org/wiki/Rauma",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rauma:24",
+      "text": "Rauma has two UNESCO sites, Old Rauma and Sammallahdenmäki.",
+      "source_url": "https://www.visitrauma.fi/en/sustainability/sustainable-tourism/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rauma:25",
+      "text": "Land uplift keeps changing the islands of the Bothnian Sea off Rauma.",
+      "source_url": "https://www.visitrauma.fi/en/see-and-experience/archipelago-and-nature/the-bothnian-sea-national-park/",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "rauma:26",
+      "text": "Kylmäpihlaja's lighthouse island has three kinds of saunas, including a lighthouse sauna.",
+      "source_url": "https://www.visitrauma.fi/en/see-and-experience/archipelago-and-nature/kylmapihlaja",
+      "places": [
+        {
+          "name": "Kylmäpihlaja lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q11873937",
+          "position": [
+            21.30275,
+            61.144639
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "rauma:27",
+      "text": "Rauma's Finnyards yard built the icebreaker Botnica, ordered in 1997.",
+      "source_url": "https://en.wikipedia.org/wiki/MSV_Botnica",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
       "fact_id": "rotterdam:0",
       "text": "Rotterdam was the world’s busiest port from 1962 until 2004.",
       "source_url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
@@ -472,13 +954,6 @@
     },
     {
       "fact_id": "rotterdam:1",
-      "text": "Europe’s largest port stretches about 40 km from the city to the North Sea.",
-      "source_url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
-      "places": [],
-      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
-    },
-    {
-      "fact_id": "rotterdam:2",
       "text": "Maasvlakte 2, opened in 2013, was built on land reclaimed from the North Sea.",
       "source_url": "https://en.wikipedia.org/wiki/Maasvlakte_2",
       "places": [
@@ -496,7 +971,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "rotterdam:3",
+      "fact_id": "rotterdam:2",
       "text": "The Erasmus Bridge, nicknamed “the Swan”, spans the Nieuwe Maas in the city centre.",
       "source_url": "https://en.wikipedia.org/wiki/Erasmusbrug",
       "places": [
@@ -514,7 +989,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "rotterdam:4",
+      "fact_id": "rotterdam:3",
       "text": "The 1959 ocean liner SS Rotterdam is now a hotel at Katendrecht.",
       "source_url": "https://en.wikipedia.org/wiki/SS_Rotterdam",
       "places": [
@@ -532,7 +1007,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "rotterdam:5",
+      "fact_id": "rotterdam:4",
       "text": "The Maeslantkering storm barrier can close the port’s sea entrance against North Sea floods.",
       "source_url": "https://en.wikipedia.org/wiki/Maeslantkering",
       "places": [
@@ -550,7 +1025,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "rotterdam:6",
+      "fact_id": "rotterdam:5",
       "text": "The world’s first automated container terminal opened at Rotterdam’s Maasvlakte in 1993.",
       "source_url": "https://www.ect.nl/en/news/fast-forward/30-years-ago-ect-opened-very-first-automated-terminal-world",
       "places": [
@@ -568,14 +1043,14 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "rotterdam:7",
+      "fact_id": "rotterdam:6",
       "text": "The Nieuwe Waterweg, opened in 1872, gave Rotterdam its own deep route to the North Sea.",
       "source_url": "https://en.wikipedia.org/wiki/Nieuwe_Waterweg",
       "places": [],
       "review_note": "Nieuwe Waterweg is a long navigation channel; a single unlabeled midpoint would be misleading."
     },
     {
-      "fact_id": "rotterdam:8",
+      "fact_id": "rotterdam:7",
       "text": "Rotterdam’s Maritime Museum, founded in 1874, is the oldest in the Netherlands.",
       "source_url": "https://en.wikipedia.org/wiki/Maritime_Museum_Rotterdam",
       "places": [
@@ -593,11 +1068,142 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "rotterdam:9",
+      "fact_id": "rotterdam:8",
       "text": "Water taxis zip across the Maas, connecting Rotterdam’s waterfront neighbourhoods.",
       "source_url": "https://en.wikipedia.org/wiki/Transport_in_Rotterdam",
       "places": [],
       "review_note": "Water taxis are moving craft; no specific fixed landing is named."
+    },
+    {
+      "fact_id": "rotterdam:9",
+      "text": "Rotterdam opened a floating dairy farm in Merwehaven, one of its former cargo harbors.",
+      "source_url": "https://www.rotterdam.info/en/visit/finder-locations/floating-farm",
+      "places": [
+        {
+          "name": "Floating Farm",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q31836743",
+          "position": [
+            4.414561,
+            51.9128
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "rotterdam:10",
+      "text": "Rotterdam planted a floating forest in Rijnhaven in 2016, using old sea buoys as tree planters.",
+      "source_url": "https://dobberendbos.nl/en/?p=1341",
+      "places": [
+        {
+          "name": "Rijnhaven",
+          "decision": "added",
+          "reason": "This is where the trees originally floated.",
+          "reference_url": "https://www.wikidata.org/wiki/Q2103005",
+          "position": [
+            4.491389,
+            51.904169
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "rotterdam:11",
+      "text": "Wilhelmina Pier was nicknamed Handkerchief Pier for its many tearful farewells.",
+      "source_url": "https://www.theglobeandmail.com/life/travel/article-rotterdam-fenix-migration-museum",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:12",
+      "text": "The Witte Huis of 1898, an early European high-rise, stands on about a thousand piles.",
+      "source_url": "https://en.wikipedia.org/wiki/Witte_Huis",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:13",
+      "text": "About 30,000 seagoing ships a year pass through the entrance to Rotterdam's port.",
+      "source_url": "https://www.rotterdam.info/en/visit/guide/rotterdam-port-visit",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "rotterdam:14",
+      "text": "The Pilgrim Fathers left Delfshaven on 1 August 1620 aboard the Speedwell.",
+      "source_url": "https://en.wikipedia.org/wiki/Delfshaven",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:15",
+      "text": "De Hef, a former railway lift bridge, is preserved in its raised position as a national monument.",
+      "source_url": "https://en.wikipedia.org/wiki/Rotterdam",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:16",
+      "text": "The Oude Haven, Rotterdam's oldest harbour, was rebuilt after World War II.",
+      "source_url": "https://www.roughguides.com/netherlands/zuid-holland-utrecht/rotterdam/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:17",
+      "text": "Each September, Wereldhavendagen lets visitors tour port areas normally closed to the public.",
+      "source_url": "https://en.wikipedia.org/wiki/World_Port_Days",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:18",
+      "text": "Portlantis, a visitor centre on Maasvlakte 2, is built from stacked levels like containers.",
+      "source_url": "https://www.rotterdam.info/en/visit/guide/rotterdam-port-visit",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:19",
+      "text": "Rotterdam is named after the River Rotte and dates from 1270.",
+      "source_url": "https://issuu.com/uitgeverij11/docs/vr2025",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "rotterdam:20",
+      "text": "No other water barrier in the world has movable parts larger than the Maeslant Barrier's.",
+      "source_url": "https://watersnoodmuseum.nl/en/water-knowledge/learn-about-water-safety/articles/maeslant-storm-surge-barrier",
+      "places": [
+        {
+          "name": "Maeslantkering",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1647536",
+          "position": [
+            4.163786,
+            51.955272
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "rotterdam:21",
+      "text": "The first container ship called at Rotterdam in 1966.",
+      "source_url": "https://embed.maglr.com/4vj82kneza",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "rotterdam:22",
+      "text": "Seven radar stations along the Nieuwe Waterweg opened in 1956 to guide ships in fog.",
+      "source_url": "https://embed.maglr.com/4vj82kneza",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
     },
     {
       "fact_id": "antwerp:0",
@@ -658,7 +1264,7 @@
     },
     {
       "fact_id": "antwerp:5",
-      "text": "The Kieldrecht Lock, opened in 2016, is the largest lock in the world.",
+      "text": "The Kieldrecht Lock, opened in 2016, is one of the largest locks in the world.",
       "source_url": "https://en.wikipedia.org/wiki/Kieldrecht_Lock",
       "places": [
         {
@@ -730,6 +1336,172 @@
       "source_url": "https://en.wikipedia.org/wiki/Brabo_Fountain",
       "places": [],
       "review_note": "A legend does not identify a real fixed site; its linked fountain is not named in the text."
+    },
+    {
+      "fact_id": "antwerp:11",
+      "text": "Since 2017, DeWaterbus has carried commuters along the Scheldt between Antwerp and its port.",
+      "source_url": "https://portofantwerpbruges.com/en/our-port/port-environment/mobility/waterbus",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "antwerp:12",
+      "text": "A 17th-century windmill still stands on the Scheldt dyke at Doel, beside Antwerp's port.",
+      "source_url": "https://artsandculture.google.com/story/CwURKJDhoTwyIw",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:13",
+      "text": "The West-Hinder III, a lightship from 1950, is moored at Antwerp's old dry docks.",
+      "source_url": "https://visit.antwerpen.be/en/what-is-there-to-do-at-the-dry-docks-site",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "antwerp:14",
+      "text": "From the 1860s, many women worked on Antwerp's docks, mending sacks and cleaning hides.",
+      "source_url": "https://hughlane.ie/wp-content/uploads/2024/04/van-mieghem-labels-col-1-4.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:15",
+      "text": "At high tide, ships drawing up to 16 metres can sail up the Scheldt to Antwerp.",
+      "source_url": "https://www.portofantwerpbruges.com/en/our-port/world-port/history-port-antwerp",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "antwerp:16",
+      "text": "Mon Désir, a towing barge built in 1913, can be visited at Antwerp's old dry docks.",
+      "source_url": "https://visit.antwerpen.be/en/what-is-there-to-do-at-the-dry-docks-site",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "antwerp:17",
+      "text": "Fort Lillo, begun in 1579, now stands surrounded by Antwerp's industrial port.",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+      "places": [
+        {
+          "name": "Fort Lillo",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+          "position": [
+            4.28941,
+            51.304385
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "antwerp:18",
+      "text": "In 1958, two of Lillo's three villages were cleared to make room for the port.",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+      "places": [
+        {
+          "name": "Fort Lillo",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+          "position": [
+            4.28941,
+            51.304385
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "antwerp:19",
+      "text": "Fort Lillo and Fort Liefkenshoek once faced each other across the Scheldt, guarding Antwerp.",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+      "places": [
+        {
+          "name": "Fort Lillo",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Fort_Lillo",
+          "position": [
+            4.28941,
+            51.304385
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "antwerp:20",
+      "text": "A local saying goes that you only need to dip a hand in the Scheldt to touch the world.",
+      "source_url": "https://www.portofantwerpbruges.com/en/our-port/world-port/history-port-antwerp",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:21",
+      "text": "A 5.5 km rail tunnel under the Scheldt links the port's container terminals to the railways.",
+      "source_url": "https://www.eib.org/de/press/all/2008-104-belgium-infrabel?lang=en",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:22",
+      "text": "The MAS museum's spiral walkway leads to a rooftop view, usually without a museum ticket.",
+      "source_url": "https://worldcitytrail.com/2024/08/27/fun-facts-about-antwerp/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:23",
+      "text": "The Zandvliet Lock, finished in 1967, was then the largest lock in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Berendrecht_Lock",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:24",
+      "text": "The Deurganckdok, 4.5 km long, is the largest tidal dock in the world.",
+      "source_url": "https://www.portofantwerpbruges.com/en/our-port/world-port/history-port-antwerp",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:25",
+      "text": "The Scheldt's tides range 3.5 m near the northern port and 5.7 m near the city centre.",
+      "source_url": "https://porteconomicsmanagement.org/?p=6582",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "antwerp:26",
+      "text": "Beavers and seals feed in the Scheldt, right beside Antwerp's port.",
+      "source_url": "https://www.portofantwerpbruges.com/en/our-port/world-port/history-port-antwerp",
+      "places": [],
+      "review_note": "Wildlife moves through the area."
+    },
+    {
+      "fact_id": "antwerp:27",
+      "text": "Antwerp's port opened to Allied ships on 28 November 1944, after the Battle of the Scheldt.",
+      "source_url": "https://en.wikipedia.org/wiki/Port_of_Antwerp",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "antwerp:28",
+      "text": "Marshall Plan funds helped modernise and expand Antwerp's port after the war.",
+      "source_url": "https://www.portofantwerpbruges.com/en/our-port/world-port/history-port-antwerp",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "antwerp:29",
+      "text": "At Antwerp's tidal berths, ships rise and fall several metres while being loaded.",
+      "source_url": "https://porteconomicsmanagement.org/?p=6582",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
     },
     {
       "fact_id": "hamburg:0",
@@ -903,9 +1675,176 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
+      "fact_id": "hamburg:12",
+      "text": "Hamburg’s floating church began as a Weser cargo barge in 1906 and was converted in 1952.",
+      "source_url": "https://www.flussschifferkirche.de/de/die-flusi-und-kirche-im-hafen/geschichte",
+      "places": [
+        {
+          "name": "Flussschifferkirche",
+          "decision": "added",
+          "reason": "The pin marks the public berth at Kajen.",
+          "reference_url": "https://mapcarta.com/W166390033",
+          "position": [
+            9.98526,
+            53.54459
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "hamburg:13",
+      "text": "At low tide, the stern of the freighter Uwe, wrecked in 1975, sticks out of the Elbe at Blankenese.",
+      "source_url": "https://www.hamburg-tourism.de/sehen-erleben/sehenswuerdigkeiten/die-schiffswracks-von-blankenese/",
+      "places": [
+        {
+          "name": "Uwe wreck",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://wie.de/poi/uwe.888150680658",
+          "position": [
+            9.78837,
+            53.559165
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "hamburg:14",
+      "text": "The four-masted barque Peking, built here in 1911, came home from New York to be restored.",
+      "source_url": "https://hamburg-business.com/en/news/tall-ship-peking-returns-hamburg",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "hamburg:15",
+      "text": "The tall ship Peking rounded Cape Horn 34 times. She now rests in Hamburg.",
+      "source_url": "https://hamburg-business.com/en/news/tall-ship-peking-returns-hamburg",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "hamburg:16",
+      "text": "Hamburg's Elbe 17 dry dock is big enough for liners such as the Queen Elizabeth.",
+      "source_url": "https://en.wikipedia.org/wiki/Elbe_17",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "hamburg:17",
+      "text": "Ships to South America sailed from Hamburg's Bremerkai until the end of the 1960s.",
+      "source_url": "https://www.hamburg-travel.com/see-explore/culture-music/museums-galleries/german-harbour-museum-location-shed-50a-archived-3865/",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "hamburg:18",
+      "text": "The old sailing ship Peking crossed the Atlantic home riding aboard a dock ship.",
+      "source_url": "https://www.boote-magazin.de/en/boats/classics/museum-tall-ship-peking-one-letter-made-the-difference",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "hamburg:19",
+      "text": "Hamburg has around 2,500 bridges, far more than Venice or Amsterdam.",
+      "source_url": "https://worldcitytrail.com/2024/09/23/fun-facts-about-hamburg/",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "hamburg:20",
+      "text": "The Landungsbrücken, the port's largest landing site, is made of ten floating pontoons.",
+      "source_url": "https://en.wikipedia.org/wiki/St._Pauli_Piers",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "hamburg:21",
+      "text": "Hamburg's port covers more than 70 square kilometres, mostly on the south bank of the Elbe.",
+      "source_url": "https://www.barcelo.com/guia-turismo/en/germany/hamburgo/things-to-do/port-of-hamburg/",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "hamburg:22",
+      "text": "The Soviet submarine U-434 is a museum ship in Hamburg's port.",
+      "source_url": "https://www.barcelo.com/guia-turismo/en/germany/hamburgo/things-to-do/port-of-hamburg/",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "hamburg:23",
+      "text": "A weekday harbour ferry runs to the Airbus works at Hamburg-Finkenwerder.",
+      "source_url": "https://en.wikipedia.org/wiki/HADAG",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "hamburg:24",
+      "text": "The Speicherstadt stands on about 3.5 million oak piles driven up to 12 metres deep.",
+      "source_url": "https://marketing.hamburg.de/fact-sheet-unesco-world-heritage-speicherstadt-und-kontorhausdistrict-with-chilehaus.html",
+      "places": [
+        {
+          "name": "Speicherstadt",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q661881",
+          "position": [
+            9.991944,
+            53.543333
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "hamburg:25",
+      "text": "About 1,100 houses were torn down and 20,000 people moved to build the Speicherstadt.",
+      "source_url": "https://www.historyhit.com/guides/historic-sites-in-hamburg/",
+      "places": [
+        {
+          "name": "Speicherstadt",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q661881",
+          "position": [
+            9.991944,
+            53.543333
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "hamburg:26",
+      "text": "Hamburg's Speicherstadt, begun in 1883, became a UNESCO World Heritage Site in 2015.",
+      "source_url": "https://en.wikipedia.org/wiki/Speicherstadt",
+      "places": [
+        {
+          "name": "Speicherstadt",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q661881",
+          "position": [
+            9.991944,
+            53.543333
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "hamburg:27",
+      "text": "The Elbphilharmonie opened in January 2017 on top of the old Kaispeicher A warehouse.",
+      "source_url": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
       "fact_id": "bremerhaven:0",
-      "text": "Bremerhaven imports and exports more cars than any other port in Europe.",
-      "source_url": "https://en.wikipedia.org/wiki/Bremerhaven",
+      "text": "Bremerhaven is one of Europe's biggest ports for shipping cars.",
+      "source_url": "https://www.hellenicshippingnews.com/?p=1038064",
       "places": [],
       "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
     },
@@ -1068,6 +2007,187 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
+      "fact_id": "bremerhaven:11",
+      "text": "Elvis Presley arrived in Bremerhaven aboard the troopship General Randall on 1 October 1958.",
+      "source_url": "https://www.bremerhaven.de/en/tourism/architecture-monuments/elvis-bronze-plaque.21405.html",
+      "places": [
+        {
+          "name": "Columbus Quay",
+          "decision": "added",
+          "reason": "The pin marks the cruise terminal by the quay where the plaque is displayed.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1112828",
+          "position": [
+            8.552778,
+            53.560278
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "bremerhaven:12",
+      "text": "Bremerhaven’s RAU IX hunted whales for oil that went into margarine. Now it’s a museum ship.",
+      "source_url": "https://www.bremerhaven.de/en/events/sail-2025/ships/rau-ix-whaling-ship.159311.html",
+      "places": [],
+      "review_note": "Starred in the maintainer’s third review. The museum ship was moved to a different berth, so its former berth would be misleading."
+    },
+    {
+      "fact_id": "bremerhaven:13",
+      "text": "In 1847 the paddle steamers Washington and Hermann opened a service from here to New York.",
+      "source_url": "https://www.bremerhaven.de/en/construction-and-history-of-the-new-harbor.51245.html",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "bremerhaven:14",
+      "text": "Bremerhaven's oldest harbour basin is now home to a fleet of museum ships.",
+      "source_url": "https://www.Bremerhaven.de/en/tourism/ships-harbors/museum-harbor.21952.html",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "bremerhaven:15",
+      "text": "The New Harbour is about 850 m long, and its lock keeps it free of tides.",
+      "source_url": "https://www.boote-magazin.de/en/travel-and-charter/territories/bremerhaven-s-new-harbour/",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "bremerhaven:16",
+      "text": "The tide at Bremerhaven rises and falls by about 3.5 metres on average.",
+      "source_url": "https://www.boote-magazin.de/en/travel-and-charter/territories/bremerhaven-s-new-harbour/",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "bremerhaven:17",
+      "text": "Bremerhaven's Kaiserschleuse of 1897 was once the largest lock in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Bremerhaven",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "bremerhaven:18",
+      "text": "The SAIL City hotel tower is 140 m high and has a public lookout platform.",
+      "source_url": "https://umwelt.bremen.de/sixcms/media.php/13/13.18%20Beurteilung%20der%20Freiraumqualit%C3%B5t%20am%20Seedeich.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "bremerhaven:19",
+      "text": "Ferries to Heligoland leave from Bremerhaven's Seebäderkaje.",
+      "source_url": "https://umwelt.bremen.de/sixcms/media.php/13/13.18%20Beurteilung%20der%20Freiraumqualit%C3%B5t%20am%20Seedeich.pdf",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "bremerhaven:20",
+      "text": "Every five years, the Sail Bremerhaven festival draws tall ships from around the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Bremerhaven",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "bremerhaven:21",
+      "text": "A helicopter simulator at the Klimahaus flies visitors out to offshore wind farms.",
+      "source_url": "https://www.wirtschaft.bremen.de/sixcms/media.php/13/19_401_L-Vorlage%20Tourismuskonzept%202015_BV.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "bremerhaven:22",
+      "text": "The Brinkamahof lighthouse in the fishing port also houses Bremerhaven's smallest pub.",
+      "source_url": "https://www.germany.travel/en/cities-culture/bremerhaven.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "bremerhaven:23",
+      "text": "The saloon steamer Hansa and the museum trawler Gera lie in the old fishing harbour.",
+      "source_url": "https://bremerhaven.de/en/tourism/architecture-monuments/city-history/fishery-harbors/shop-window-fishery-harbor.59240.html",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "bremerhaven:24",
+      "text": "More than seven million people emigrated to the New World from Bremerhaven between 1830 and 1974.",
+      "source_url": "https://www.bremen.eu/tourism/culture-and-events/museums-and-science/deutsches-auswanderer-haus",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "bremerhaven:25",
+      "text": "The Bremen cog of 1380 was dug up near Bremen and rebuilt piece by piece in Bremerhaven.",
+      "source_url": "https://www.bremerhaven.de/en/tourism/architecture-monuments/city-history/old-harbor-new-harbor-city-center/german-maritime-museum.51856.html",
+      "places": [
+        {
+          "name": "Maritime Museum",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q455354",
+          "position": [
+            8.577,
+            53.5401
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "bremerhaven:26",
+      "text": "Hans Scharoun, born in Bremerhaven, designed the German Maritime Museum's main building.",
+      "source_url": "https://www.bremerhaven.de/en/tourism/architecture-monuments/city-history/old-harbor-new-harbor-city-center/german-maritime-museum.51856.html",
+      "places": [
+        {
+          "name": "Maritime Museum",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q455354",
+          "position": [
+            8.577,
+            53.5401
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "bremerhaven:27",
+      "text": "The German Maritime Museum was founded in 1971 to replace one lost in World War II.",
+      "source_url": "https://en.wikipedia.org/wiki/German_Maritime_Museum",
+      "places": [
+        {
+          "name": "Maritime Museum",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q455354",
+          "position": [
+            8.577,
+            53.5401
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "bremerhaven:28",
+      "text": "Since 2005, the Maritime Museum's buildings and eight ships have been a protected ensemble.",
+      "source_url": "https://en.wikipedia.org/wiki/German_Maritime_Museum",
+      "places": [
+        {
+          "name": "Maritime Museum",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q455354",
+          "position": [
+            8.577,
+            53.5401
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
       "fact_id": "felixstowe:0",
       "text": "Felixstowe is Britain’s busiest container port.",
       "source_url": "https://en.wikipedia.org/wiki/Port_of_Felixstowe",
@@ -1183,6 +2303,263 @@
       "review_note": "A multi-stop ferry route; no specific landing is named."
     },
     {
+      "fact_id": "felixstowe:10",
+      "text": "Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.",
+      "source_url": "https://lv18.org/timeline/",
+      "places": [
+        {
+          "name": "LV18 museum berth",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q102422914",
+          "position": [
+            1.286611,
+            51.9485
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "felixstowe:11",
+      "text": "Felixstowe’s port began in 1875 as the Felixstowe Railway and Pier Company.",
+      "source_url": "https://www.portoffelixstowe.co.uk/about/history/",
+      "places": [],
+      "review_note": "Starred in the maintainer’s second review. The fact is about the company’s founding, before the layout of the modern terminal."
+    },
+    {
+      "fact_id": "felixstowe:12",
+      "text": "Felixstowe introduced driverless tractors that move containers alongside human-driven trucks.",
+      "source_url": "https://www.portoffelixstowe.co.uk/2022/12/13/port-of-felixstowe-deploys-first-autonomous-trucks/",
+      "places": [],
+      "review_note": "Starred in the maintainer’s second review. The tractors move around the terminal. The source does not identify a fixed operating point."
+    },
+    {
+      "fact_id": "felixstowe:13",
+      "text": "Harwich’s 1911 Electric Palace still has its original silent film screen and projection room.",
+      "source_url": "https://ahfund.org.uk/anniversary/electric-palace-cinema",
+      "places": [
+        {
+          "name": "Electric Palace",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
+          "position": [
+            1.289,
+            51.9466
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "felixstowe:14",
+      "text": "Harwich's High and Low Lighthouses of 1818 lined up to guide ships into the harbour.",
+      "source_url": "https://en.wikipedia.org/wiki/Harwich_High_and_Low_Lighthouses",
+      "places": [
+        {
+          "name": "Harwich lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q17532999",
+          "position": [
+            1.28858,
+            51.9445
+          ]
+        },
+        {
+          "name": "Harwich Low Lighthouse",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://britishlistedbuildings.co.uk/101298464-low-lighthouse-harwich",
+          "position": [
+            1.291,
+            51.9434
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "felixstowe:15",
+      "text": "John Constable painted the lighthouse that stood in Harwich before today's Low Lighthouse.",
+      "source_url": "https://www.britainexpress.com/counties/essex/museums/harwich-maritime-museum.htm",
+      "places": [
+        {
+          "name": "Harwich Low Lighthouse",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://britishlistedbuildings.co.uk/101298464-low-lighthouse-harwich",
+          "position": [
+            1.291,
+            51.9434
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "felixstowe:16",
+      "text": "Look by the Ha'penny Pier for buoys: Trinity House, the lighthouse authority, stores them.",
+      "source_url": "https://lighthouseaccommodation.co.uk/visit-harwich/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:17",
+      "text": "Before 1818, the two lights that led ships into Harwich were fired by coal.",
+      "source_url": "https://www.harwich-society.co.uk/maritime-heritage-trail/the-low-lighthouse",
+      "places": [
+        {
+          "name": "Harwich lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q17532999",
+          "position": [
+            1.28858,
+            51.9445
+          ]
+        },
+        {
+          "name": "Harwich Low Lighthouse",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://britishlistedbuildings.co.uk/101298464-low-lighthouse-harwich",
+          "position": [
+            1.291,
+            51.9434
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "felixstowe:18",
+      "text": "Seal-watching trips sail from Harwich down the coast to Hamford Water.",
+      "source_url": "https://www.yahoo.com/lifestyle/maritime-madness-seal-watching-mayflower-161804140.html",
+      "places": [],
+      "review_note": "Wildlife moves through the area."
+    },
+    {
+      "fact_id": "felixstowe:19",
+      "text": "In September 1937, RAF Bawdsey, near Felixstowe, became the first operational radar station.",
+      "source_url": "https://suffolkher.esdm.co.uk/media/pdfs/ww2_guidebook3_orford_to_felixstoweweb.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:20",
+      "text": "In November 1918, the German U-boat fleet surrendered to the Royal Navy in Harwich harbour.",
+      "source_url": "https://en.wikipedia.org/wiki/Harwich",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "felixstowe:21",
+      "text": "In 1945, German naval commanders in Holland surrendered their E-boats at Felixstowe Dock.",
+      "source_url": "https://en.wikipedia.org/wiki/Felixstowe",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:22",
+      "text": "Samuel Pepys, the famous diarist, was Harwich's Member of Parliament.",
+      "source_url": "https://www.visitessex.com/explore/coastal-destinations/harwich-and-dovercourt?p=2",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:23",
+      "text": "Harwich Dockyard was established as a Royal Navy dockyard in 1652.",
+      "source_url": "https://en.wikipedia.org/wiki/Harwich",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:24",
+      "text": "A bird observatory has stood in old fort buildings at Landguard Point since 1983.",
+      "source_url": "https://landguard.com/category/landguard-fort/timeline-fort/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:25",
+      "text": "Dutch Admiral de Ruyter landed 2,000 men at Felixstowe to try to take Landguard Fort.",
+      "source_url": "https://greatbritishcoast.com/?p=5390",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:26",
+      "text": "Felixstowe became a seaplane station in 1913.",
+      "source_url": "https://suffolkher.esdm.co.uk/media/pdfs/ww2_guidebook3_orford_to_felixstoweweb.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:27",
+      "text": "In 1939, shell splashes from a Felixstowe battery showed up on radar screens.",
+      "source_url": "https://heritage.suffolk.gov.uk/Monument/MSF15390",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:28",
+      "text": "Felixstowe's first dock opened for trade on 7 April 1886, when the steamer Crathie arrived.",
+      "source_url": "https://shippingtandy.com/?p=20139",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "felixstowe:29",
+      "text": "Colonel George Tomline founded the Port of Felixstowe in 1875 as a railway and pier company.",
+      "source_url": "https://www.portoffelixstowe.co.uk/about/history/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:30",
+      "text": "The Felixstowe port company is one of the few UK limited companies without Limited in its name.",
+      "source_url": "https://en.wikipedia.org/wiki/Port_of_Felixstowe",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:31",
+      "text": "Felixstowe took off as a container port in 1967, when the Landguard terminal opened.",
+      "source_url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/felixstowe-docks",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:32",
+      "text": "Colonel Tomline's railway had its own station for his mansion, Orwell Park.",
+      "source_url": "https://ipswich-lettering.co.uk/felixstowebranch.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:33",
+      "text": "Christopher Jones, captain of the Mayflower, lived at 21 Kings Head Street in Harwich.",
+      "source_url": "https://en.wikipedia.org/wiki/Christopher_Jones_(Mayflower_captain)",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "felixstowe:34",
+      "text": "The Mayflower rail line to Harwich is named for the ship, believed to be built there.",
+      "source_url": "https://en.wikipedia.org/wiki/Mayflower_Line",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "felixstowe:35",
+      "text": "The Alma Inn in Harwich was once home to Mayflower captain Christopher Jones's first wife.",
+      "source_url": "https://issuu.com/coastal4/docs/coastal_guide_2020_final_issuu_5/s/10377979",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
       "fact_id": "southampton:0",
       "text": "Titanic set sail from Southampton on 10 April 1912.",
       "source_url": "https://en.wikipedia.org/wiki/Titanic",
@@ -1286,6 +2663,126 @@
       "review_note": "Historical embarkation activity over an area, not a named point."
     },
     {
+      "fact_id": "southampton:10",
+      "text": "Queen Victoria opened Empress Dock in 1890 so deep-draft ships could berth at any stage of the tide.",
+      "source_url": "https://www.southamptonvts.co.uk/media/remk2nzv/master-plan-2016-2035-consultation-document-oct-2016.pdf#page=8",
+      "places": [
+        {
+          "name": "Empress Dock",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/35567606",
+          "position": [
+            -1.39503,
+            50.89055
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "southampton:11",
+      "text": "Southampton’s Trafalgar Dry Dock opened in 1905 and was enlarged twice by 1922.",
+      "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1340039",
+      "places": [
+        {
+          "name": "Trafalgar Dry Dock",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
+          "position": [
+            -1.401,
+            50.8939
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "southampton:12",
+      "text": "The Spitfire fighter plane was designed and developed in Southampton.",
+      "source_url": "https://www.visitsouthampton.co.uk/blog/post/gateway-to-the-world-a-potted-history-of-southampton/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "southampton:13",
+      "text": "Henry VIII had Calshot Castle built to guard the mouth of Southampton Water.",
+      "source_url": "https://en.wikipedia.org/wiki/Calshot_Spit",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "southampton:14",
+      "text": "Flying boats once took off from Southampton Water, a base for long-distance flights.",
+      "source_url": "https://francisfrith.com/southampton/history",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "southampton:15",
+      "text": "Southampton's art deco Ocean Terminal opened in 1950 to serve the great Atlantic liners.",
+      "source_url": "https://en.wikipedia.org/wiki/History_of_the_Port_of_Southampton",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "southampton:16",
+      "text": "The term “air port” is thought to have been first used for Southampton's flying boats.",
+      "source_url": "https://visitsouthampton.co.uk/southampton-city-history",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "southampton:17",
+      "text": "Titanic was towed to Berth 44 in Southampton to take on passengers before her maiden voyage.",
+      "source_url": "https://en.wikipedia.org/wiki/Titanic",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "southampton:18",
+      "text": "About 500 Southampton households lost a family member in the Titanic disaster.",
+      "source_url": "https://www.aol.com/2-000-old-gateway-world-121217094.html",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "southampton:19",
+      "text": "Southampton once had ferries to Lisbon, Tangier and Casablanca.",
+      "source_url": "https://theyachtmarket.com/en/articles/general/southampton-city-of-the-sea",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "southampton:20",
+      "text": "The Speedwell sailed from Holland to meet the Mayflower at Southampton in 1620.",
+      "source_url": "https://en.wikipedia.org/wiki/History_of_the_Port_of_Southampton",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "southampton:21",
+      "text": "The Queen Mary's 1936 maiden voyage drew some 7,000 people on special trains.",
+      "source_url": "https://www.aol.com/2-000-old-gateway-world-121217094.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "southampton:22",
+      "text": "A 13 ton anchor from the liner Queen Elizabeth 2 stands outside a church in Southampton.",
+      "source_url": "https://all.accor.com/a/en/limitless/thematics/beach/southampton-waterfront.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "southampton:23",
+      "text": "The railway to London opened in 1840 and gave Southampton's port a boost.",
+      "source_url": "https://en.wikipedia.org/wiki/History_of_the_Port_of_Southampton",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
       "fact_id": "los-angeles-long-beach:0",
       "text": "Together, Los Angeles and Long Beach are the busiest container port complex in the US.",
       "source_url": "https://en.wikipedia.org/wiki/San_Pedro_Bay_Port_Complex",
@@ -1330,24 +2827,6 @@
     },
     {
       "fact_id": "los-angeles-long-beach:3",
-      "text": "The Vincent Thomas Bridge, opened in 1963, links San Pedro with Terminal Island.",
-      "source_url": "https://en.wikipedia.org/wiki/Vincent_Thomas_Bridge",
-      "places": [
-        {
-          "name": "Vincent Thomas Bridge",
-          "decision": "existing",
-          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
-          "reference_url": "https://www.wikidata.org/wiki/Q496944",
-          "position": [
-            -118.271667,
-            33.749444
-          ]
-        }
-      ],
-      "review_note": "Matched to the named fixed place(s)."
-    },
-    {
-      "fact_id": "los-angeles-long-beach:4",
       "text": "The battleship USS Iowa is a museum ship in San Pedro.",
       "source_url": "https://en.wikipedia.org/wiki/USS_Iowa_(BB-61)",
       "places": [
@@ -1365,14 +2844,14 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "los-angeles-long-beach:5",
+      "fact_id": "los-angeles-long-beach:4",
       "text": "The Port of Los Angeles was founded in 1907.",
       "source_url": "https://en.wikipedia.org/wiki/Port_of_Los_Angeles",
       "places": [],
       "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
     },
     {
-      "fact_id": "los-angeles-long-beach:6",
+      "fact_id": "los-angeles-long-beach:5",
       "text": "Point Fermin Lighthouse in San Pedro was first lit in 1874.",
       "source_url": "https://en.wikipedia.org/wiki/Point_Fermin_Light",
       "places": [
@@ -1390,7 +2869,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "los-angeles-long-beach:7",
+      "fact_id": "los-angeles-long-beach:6",
       "text": "SS Lane Victory, a 1945 cargo ship, is a museum ship in San Pedro.",
       "source_url": "https://en.wikipedia.org/wiki/SS_Lane_Victory",
       "places": [
@@ -1408,14 +2887,14 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "los-angeles-long-beach:8",
+      "fact_id": "los-angeles-long-beach:7",
       "text": "Ferries cross from San Pedro and Long Beach to Catalina Island, about 22 miles offshore.",
       "source_url": "https://en.wikipedia.org/wiki/Catalina_Express",
       "places": [],
       "review_note": "Catalina Island is outside this harbor view and the ferries move."
     },
     {
-      "fact_id": "los-angeles-long-beach:9",
+      "fact_id": "los-angeles-long-beach:8",
       "text": "Terminal Island was once a centre of the US tuna-canning industry.",
       "source_url": "https://en.wikipedia.org/wiki/Terminal_Island",
       "places": [
@@ -1433,11 +2912,135 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "los-angeles-long-beach:10",
+      "fact_id": "los-angeles-long-beach:9",
       "text": "The San Pedro breakwater, finished in 1912, shelters LA’s outer harbor.",
       "source_url": "https://en.wikipedia.org/wiki/Port_of_Los_Angeles",
       "places": [],
       "review_note": "The breakwater is a linear structure; no separately verified point is selected."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:10",
+      "text": "Los Angeles built Warehouse No. 1 in 1917 in response to the opening of the Panama Canal.",
+      "source_url": "https://portoflosangeles.org/about/history/historical-port-landmarks",
+      "places": [
+        {
+          "name": "Warehouse No. 1",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
+          "position": [
+            -118.271389,
+            33.720833
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:11",
+      "text": "San Pedro’s Cabrillo Beach was built up with sand dredged from Los Angeles Harbor.",
+      "source_url": "https://www.waterandpower.org/museum/Early_Views_of_San_Pedro_and_Wilmington.html",
+      "places": [
+        {
+          "name": "Cabrillo Beach",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://mapcarta.com/23010536",
+          "position": [
+            -118.28143,
+            33.71039
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:12",
+      "text": "Rainbow Harbor’s Lions Lighthouse was built to raise awareness of blindness, not guide ships.",
+      "source_url": "https://visitgaylongbeach.org/lions-lighthouse/",
+      "places": [
+        {
+          "name": "Lions Lighthouse",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q108292860",
+          "position": [
+            -118.194111,
+            33.76025
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:13",
+      "text": "Four artificial oil islands off Long Beach are named for astronauts who lost their lives.",
+      "source_url": "https://en.wikipedia.org/wiki/San_Pedro_Bay_(California)",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:14",
+      "text": "Angels Gate is the only lighthouse on the US West Coast that shines a green light.",
+      "source_url": "https://portoflosangeles.org/about/history/historical-port-landmarks",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:15",
+      "text": "South Korea's huge bronze Friendship Bell, a gift from 1976, sits in San Pedro.",
+      "source_url": "https://en.wikipedia.org/wiki/San_Pedro,_Los_Angeles",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:16",
+      "text": "Each spring, grunion come ashore at Cabrillo Beach at high tide to lay their eggs.",
+      "source_url": "https://ww2.aaa.com/tripcanvas/attraction/cabrillo-marine-aquarium-VA16504",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:17",
+      "text": "Battleship USS Iowa, commissioned in 1943, is now a museum ship at Berth 87 in San Pedro.",
+      "source_url": "https://portoflosangeles.org/about/history/historical-port-landmarks",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:18",
+      "text": "From 1941 to 1963, a ferry ran from San Pedro to Terminal Island until the bridge opened.",
+      "source_url": "https://www.laconservancy.org/node/1078",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:19",
+      "text": "Point Fermin Lighthouse, built in 1874, was the first light guiding ships into San Pedro Bay.",
+      "source_url": "https://www.discoverlosangeles.com/things-to-do/discover-san-pedro-and-the-los-angeles-waterfront",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:20",
+      "text": "Fort MacArthur guarded Los Angeles harbor from 1914 to 1974.",
+      "source_url": "https://www.lawaterfront.org/visit/historical-landmarks-museums",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:21",
+      "text": "Mary Smith and her sister Ella were the first keepers at Point Fermin Lighthouse.",
+      "source_url": "https://lapl.org/collections-resources/blogs/lapl/dig-los-angeles-san-pedro-regional-branch",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "los-angeles-long-beach:22",
+      "text": "The West Coast tuna industry began in San Pedro.",
+      "source_url": "https://lapl.org/collections-resources/blogs/lapl/dig-los-angeles-san-pedro-regional-branch",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
     },
     {
       "fact_id": "new-york-new-jersey:0",
@@ -1598,27 +3201,196 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "savannah:0",
-      "text": "Garden City is the largest single-operator container terminal in North America.",
-      "source_url": "https://en.wikipedia.org/wiki/Port_of_Savannah",
+      "fact_id": "new-york-new-jersey:10",
+      "text": "On Governors Island, young oysters grow in tanks of harbor water to help rebuild New York’s reefs.",
+      "source_url": "https://www.billionoysterproject.org/restoration",
       "places": [
         {
-          "name": "Garden City Terminal",
-          "decision": "not_added",
-          "reason": "No unique verified CC0 coordinate for this exact site."
+          "name": "Governors Island Pier 101",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://dos.ny.gov/f-2023-0347#page=17",
+          "position": [
+            -74.012222,
+            40.691556
+          ]
         }
       ],
-      "review_note": "Named site withheld until a suitable coordinate is verified."
+      "review_note": "Starred in the maintainer’s fact review."
     },
     {
-      "fact_id": "savannah:1",
+      "fact_id": "new-york-new-jersey:11",
+      "text": "Old tugs and other abandoned vessels rust in a boat graveyard on Staten Island’s Arthur Kill shore.",
+      "source_url": "https://www.baruch.cuny.edu/nycdata/hidden_gems/boat_graveyard.html",
+      "places": [
+        {
+          "name": "Staten Island Boat Graveyard",
+          "decision": "not_added",
+          "reason": "The verified place falls outside the estimated ship display for both approved harbor cameras.",
+          "reference_url": "https://mapcarta.com/N10289645209",
+          "position": [
+            -74.2161,
+            40.55715
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "new-york-new-jersey:12",
+      "text": "Sandy Hook Light, first lit in 1764, is the oldest working lighthouse in the US.",
+      "source_url": "https://www.smithsonianmag.com/history/countrys-oldest-operating-lightouse-predates-american-revolution-still-shines-new-york-harbor-after-260-years-180989832/",
+      "places": [
+        {
+          "name": "Sandy Hook Light",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Sandy_Hook_Light",
+          "position": [
+            -74.00194,
+            40.46167
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "new-york-new-jersey:13",
+      "text": "Sandy Hook Light stood 500 ft from the point in 1764. Now the tip is 1.5 miles away.",
+      "source_url": "https://www.nps.gov/gate/learn/historyculture/sandy-hook-lighthouse.htm",
+      "places": [
+        {
+          "name": "Sandy Hook Light",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Sandy_Hook_Light",
+          "position": [
+            -74.00194,
+            40.46167
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "new-york-new-jersey:14",
+      "text": "Keeper Kate Walker tended Robbins Reef Light for decades and rowed her children ashore.",
+      "source_url": "https://www.silive.com/seen/2016/11/beacons_of_the_harbor_10_light.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "new-york-new-jersey:15",
+      "text": "Lighthouse keeper Kate Walker stood just 4 ft 10, yet ran Robbins Reef Light for years.",
+      "source_url": "https://www.oldsaltblog.com/?p=61438",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "new-york-new-jersey:16",
+      "text": "After 9/11, the retired fireboat John J. Harvey pumped water for firefighters for 80 hours.",
+      "source_url": "https://fireandsafetyjournalamericas.com/fireboat-john-harvey/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "new-york-new-jersey:17",
+      "text": "The Lenape called Governors Island Paggank, meaning Nut Island, after its trees.",
+      "source_url": "https://www.govisland.com/history",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "new-york-new-jersey:18",
+      "text": "The Brooklyn Navy Yard employed over 70,000 people at its peak in World War II.",
+      "source_url": "https://en.wikipedia.org/wiki/Brooklyn_Navy_Yard",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "new-york-new-jersey:19",
+      "text": "The Waterfront Museum, a 1914 railroad barge, floats in Red Hook, Brooklyn.",
+      "source_url": "https://untappedcities.com/the-top-10-abandoned-and-retired-boats-in-nyc-and-one-in-new-jersey",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "new-york-new-jersey:20",
+      "text": "Ellis Island processed about 12 million arrivals between 1892 and 1954.",
+      "source_url": "https://en.wikipedia.org/wiki/New_York_Harbor",
+      "places": [
+        {
+          "name": "Ellis Island",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q202175",
+          "position": [
+            -74.039722,
+            40.699444
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "new-york-new-jersey:21",
+      "text": "Local tribes called Ellis Island Kioshk, meaning Gull Island.",
+      "source_url": "https://www.nps.gov/npnh/learn/news/fact-sheet-elis.htm",
+      "places": [
+        {
+          "name": "Ellis Island",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q202175",
+          "position": [
+            -74.039722,
+            40.699444
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "new-york-new-jersey:22",
+      "text": "The Staten Island Ferry began in 1817 as a steamboat service of the Richmond Turnpike Company.",
+      "source_url": "https://en.wikipedia.org/wiki/Staten_Island_Ferry",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "new-york-new-jersey:23",
+      "text": "The Staten Island Ferry covers 5.2 miles of New York Harbor in about 25 minutes.",
+      "source_url": "https://en.wikipedia.org/wiki/Staten_Island_Ferry",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "new-york-new-jersey:24",
+      "text": "About 10.5 million Ellis Island immigrants passed through New Jersey's waterfront rail terminal.",
+      "source_url": "https://en.wikipedia.org/wiki/Central_Railroad_of_New_Jersey_Terminal",
+      "places": [
+        {
+          "name": "Ellis Island",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q202175",
+          "position": [
+            -74.039722,
+            40.699444
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "savannah:0",
       "text": "Savannah’s terminals sit about 18 miles inland from the Atlantic, up the Savannah River.",
       "source_url": "https://en.wikipedia.org/wiki/Port_of_Savannah",
       "places": [],
       "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
     },
     {
-      "fact_id": "savannah:2",
+      "fact_id": "savannah:1",
       "text": "Old cotton warehouses line River Street on Savannah’s historic waterfront.",
       "source_url": "https://en.wikipedia.org/wiki/River_Street_(Savannah,_Georgia)",
       "places": [
@@ -1636,46 +3408,28 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "savannah:3",
-      "text": "A lighthouse has guided ships into the Savannah River from Tybee Island since 1736.",
-      "source_url": "https://en.wikipedia.org/wiki/Tybee_Island_Light_Station",
-      "places": [
-        {
-          "name": "Tybee Lighthouse",
-          "decision": "added",
-          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
-          "reference_url": "https://www.wikidata.org/wiki/Q7859692",
-          "position": [
-            -80.845639,
-            32.022222
-          ]
-        }
-      ],
-      "review_note": "Matched to the named fixed place(s)."
-    },
-    {
-      "fact_id": "savannah:4",
+      "fact_id": "savannah:2",
       "text": "Savannah was founded in 1733 by James Oglethorpe, on a bluff above the river.",
       "source_url": "https://en.wikipedia.org/wiki/Savannah,_Georgia",
       "places": [],
       "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
     },
     {
-      "fact_id": "savannah:5",
+      "fact_id": "savannah:3",
       "text": "The Savannah Harbor was deepened to 47 ft in 2022 for bigger container ships.",
       "source_url": "https://en.wikipedia.org/wiki/Port_of_Savannah",
       "places": [],
       "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
     },
     {
-      "fact_id": "savannah:6",
+      "fact_id": "savannah:4",
       "text": "In 1819 the SS Savannah left here on the first transatlantic voyage made partly by steam.",
       "source_url": "https://en.wikipedia.org/wiki/SS_Savannah",
       "places": [],
       "review_note": "A historical vessel/voyage, not a surviving fixed ship location."
     },
     {
-      "fact_id": "savannah:7",
+      "fact_id": "savannah:5",
       "text": "Old Fort Jackson, begun in 1808, is the oldest standing brick fort in Georgia.",
       "source_url": "https://en.wikipedia.org/wiki/Fort_James_Jackson",
       "places": [
@@ -1691,6 +3445,206 @@
         }
       ],
       "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "savannah:6",
+      "text": "Savannah’s River Street was laid out in 1834 and paved with stones once carried as ships’ ballast.",
+      "source_url": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-waterfront/",
+      "places": [
+        {
+          "name": "River Street",
+          "decision": "existing",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
+          "position": [
+            -81.09951,
+            32.085792
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "savannah:7",
+      "text": "Savannah’s 1858 Old Harbor Light lined up with a beacon on Fig Island to guide ships upriver.",
+      "source_url": "https://sah-archipedia.org/buildings/GA-02-1.9",
+      "places": [
+        {
+          "name": "Old Harbor Light",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
+          "position": [
+            -81.08429,
+            32.07932
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s second review."
+    },
+    {
+      "fact_id": "savannah:8",
+      "text": "Savannah’s Georgia Queen used to be a floating casino on the Mississippi.",
+      "source_url": "https://www.wtoc.com/story/33715445/savannah-riverboat-cruises-welcomes-georgia-queen-on-river-st/",
+      "places": [
+        {
+          "name": "River Street",
+          "decision": "existing",
+          "reason": "The pin marks the waterfront the riverboat sails from.",
+          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
+          "position": [
+            -81.09951,
+            32.085792
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "savannah:9",
+      "text": "From 1887 to 1931, Florence Martus waved to ships at Savannah. Her statue still does.",
+      "source_url": "https://en.wikipedia.org/wiki/Florence_Martus",
+      "places": [
+        {
+          "name": "Waving Girl statue",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.hmdb.org/marker.asp?Result=1&marker=5049",
+          "position": [
+            -81.08414,
+            32.08003
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "savannah:10",
+      "text": "Free ferries named for notable Savannah women cross the river to Hutchinson Island.",
+      "source_url": "https://www.catchacat.org/getting-around/savannah-belles-ferry/",
+      "places": [
+        {
+          "name": "River Street",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
+          "position": [
+            -81.09951,
+            32.085792
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "savannah:11",
+      "text": "Archaeologists have recovered parts of the Civil War ironclad CSS Georgia from this river.",
+      "source_url": "https://www.army.mil/article/154274/civil_war_ironclad_css_georgia_recovers_from_savannah_river",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "savannah:12",
+      "text": "Nineteen Revolutionary War cannons have been found at the bottom of the Savannah River.",
+      "source_url": "https://www.ajc.com/news/2026/06/revolutionary-war-cannons-found-in-river-tell-key-moment-in-georgia-history/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "savannah:13",
+      "text": "Bottlenose dolphins hunt far up the shallow creeks around Savannah.",
+      "source_url": "https://www.yachtingmagazine.com/?p=54025",
+      "places": [],
+      "review_note": "Wildlife moves through the area."
+    },
+    {
+      "fact_id": "savannah:14",
+      "text": "The old Cotton Exchange is said to be the first US building raised over a public street.",
+      "source_url": "https://csmonitor.com/1986/1212/tsava-f.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "savannah:15",
+      "text": "The Cockspur Island Lighthouse, Georgia's smallest, stands on oyster shells and marsh grass.",
+      "source_url": "https://visittybee.com/node/4796",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "savannah:16",
+      "text": "A hurricane destroyed the Cockspur Island lighthouse in 1854, and it was rebuilt.",
+      "source_url": "https://visittybee.com/node/4796",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "savannah:17",
+      "text": "Tybee Island Light, Georgia's oldest and tallest lighthouse, stands 145 feet high.",
+      "source_url": "https://www.dvidshub.net/news/351340/legacy-light-tallest-georgia-lighthouse-marks-tybee-island",
+      "places": [
+        {
+          "name": "Tybee Lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7859692",
+          "position": [
+            -80.845639,
+            32.022222
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "savannah:18",
+      "text": "It takes 178 steps to climb to the top of the Tybee Island Lighthouse.",
+      "source_url": "https://www.tybeelighthouse.org/history-1-1",
+      "places": [
+        {
+          "name": "Tybee Lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7859692",
+          "position": [
+            -80.845639,
+            32.022222
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "savannah:19",
+      "text": "Tybee Light shines a fixed white light that can be seen 16 nautical miles away.",
+      "source_url": "https://www.dvidshub.net/news/351340/legacy-light-tallest-georgia-lighthouse-marks-tybee-island",
+      "places": [
+        {
+          "name": "Tybee Lighthouse",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7859692",
+          "position": [
+            -80.845639,
+            32.022222
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "savannah:20",
+      "text": "Fort Screven on Tybee Island was built between 1885 and 1897 as coastal defense.",
+      "source_url": "https://www.georgiaencyclopedia.org/nge/Article.jsp?id=h-2967&sug=y",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "savannah:21",
+      "text": "The 2022 deepening of Savannah's channel to 47 feet took over 25 years from study to finish.",
+      "source_url": "https://www.ajc.com/news/2026/05/hurry-up-and-deepen-study-funded-to-fast-track-dredging-at-savannah-port/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
     },
     {
       "fact_id": "houston:0",
@@ -1801,6 +3755,77 @@
       "source_url": "https://en.wikipedia.org/wiki/Houston_Ship_Channel",
       "places": [],
       "review_note": "A long waterway, not a point marker."
+    },
+    {
+      "fact_id": "houston:11",
+      "text": "The Washburn Tunnel, opened in 1950, carries cars beneath the Houston Ship Channel.",
+      "source_url": "https://en.wikipedia.org/wiki/Washburn_Tunnel",
+      "places": [
+        {
+          "name": "Washburn Tunnel",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Washburn_Tunnel",
+          "position": [
+            -95.21194,
+            29.72639
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "houston:12",
+      "text": "Evia Island, a Galveston Bay bird haven, was built with material dredged from the ship channel.",
+      "source_url": "https://porthouston.com/?p=1486",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "houston:13",
+      "text": "In 1914 President Wilson marked the Ship Channel's opening by firing a cannon by remote.",
+      "source_url": "https://porthouston.com/?p=105",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "houston:14",
+      "text": "In 1837 a steamboat reversed over six miles down the bayou to find room to turn around.",
+      "source_url": "https://en.wikipedia.org/wiki/History_of_Houston",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "houston:15",
+      "text": "At the 1914 opening, the mayor's daughter scattered white roses on the Turning Basin.",
+      "source_url": "https://aoghs.org/tag/port-of-houston-history/",
+      "places": [
+        {
+          "name": "Houston Turning Basin",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.law.cornell.edu/cfr/text/33/161.35",
+          "position": [
+            -95.29,
+            29.75
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "houston:16",
+      "text": "After the 1900 Galveston hurricane, Houston's inland port began to look like a safer choice.",
+      "source_url": "https://en.wikipedia.org/wiki/Houston_Ship_Channel",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "houston:17",
+      "text": "The dredge Texas whistled the completion of the channel widening on 7 September 1914.",
+      "source_url": "https://porthouston.com/about/our-port/background-history/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
     },
     {
       "fact_id": "seattle:0",
@@ -1946,6 +3971,291 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
+      "fact_id": "seattle:11",
+      "text": "Seattle’s 1909 fireboat Duwamish had a bow designed to ram burning wooden ships in shallow water.",
+      "source_url": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrptfireboatduwamish.pdf#page=2",
+      "places": [
+        {
+          "name": "Historic Ships Wharf",
+          "decision": "added",
+          "reason": "The pin marks the fireboat’s public museum berth.",
+          "reference_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
+          "position": [
+            -122.3353,
+            47.627778
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s fact review."
+    },
+    {
+      "fact_id": "seattle:12",
+      "text": "Seattle’s Great Wheel sticks out nearly 40 feet past the end of Pier 57, over Elliott Bay.",
+      "source_url": "https://seattlegreatwheel.com/faq",
+      "places": [
+        {
+          "name": "Seattle Great Wheel",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://en.wikipedia.org/wiki/Seattle_Great_Wheel",
+          "position": [
+            -122.3425,
+            47.6061
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "seattle:13",
+      "text": "The giant Pacific octopus, the world's largest octopus, lives down in Elliott Bay.",
+      "source_url": "https://www.portseattle.org/blog/what-lies-beneath",
+      "places": [],
+      "review_note": "Wildlife moves through the area."
+    },
+    {
+      "fact_id": "seattle:14",
+      "text": "Alki Point Lighthouse has marked the southern entrance to Elliott Bay since 1913.",
+      "source_url": "https://historylink.org/File/4197",
+      "places": [
+        {
+          "name": "Alki Point Light",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Alki_Point_Light",
+          "position": [
+            -122.420242,
+            47.576054
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:15",
+      "text": "Seattle was home port to most of the Mosquito Fleet, Puget Sound's swarm of small steamers.",
+      "source_url": "https://dev.historylink.org/File/7085",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "seattle:16",
+      "text": "Seattle's founding settlers first landed at Alki, then moved across Elliott Bay.",
+      "source_url": "https://en.wikipedia.org/wiki/Seattle",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:17",
+      "text": "The steamer Virginia V is the last survivor of Puget Sound's Mosquito Fleet.",
+      "source_url": "https://pauldorpat.com/2010/09/04/seattle-now-then-colman-dock",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "seattle:18",
+      "text": "The Kalakala, a streamlined art deco ferry, once plied between Seattle and Bremerton.",
+      "source_url": "https://en.wikipedia.org/wiki/MV_Kalakala",
+      "places": [],
+      "review_note": "The service or journey spans more than one location."
+    },
+    {
+      "fact_id": "seattle:19",
+      "text": "Before the 1913 lighthouse, Alki Point's light was just a lantern on a post.",
+      "source_url": "https://en.wikipedia.org/wiki/Alki_Point",
+      "places": [
+        {
+          "name": "Alki Point Light",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Alki_Point_Light",
+          "position": [
+            -122.420242,
+            47.576054
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:20",
+      "text": "Colman Dock dates from 1882 and burned in the Great Seattle Fire of 1889.",
+      "source_url": "https://en.wikipedia.org/wiki/Central_Waterfront,_Seattle",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:21",
+      "text": "Ye Olde Curiosity Shop, founded in 1899, is one of Seattle's oldest waterfront businesses.",
+      "source_url": "https://en.wikipedia.org/wiki/Pier_54,_Seattle",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:22",
+      "text": "Pier 54 was first known as Pier 3, until it was renumbered during World War II.",
+      "source_url": "https://en.wikipedia.org/wiki/Pier_54,_Seattle",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:23",
+      "text": "The Alaskan Way Viaduct, added in the 1950s, cut the waterfront off from downtown.",
+      "source_url": "https://historylink.org/File/10666",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:24",
+      "text": "Seattle began building its waterfront seawall in 1911.",
+      "source_url": "https://en.wikipedia.org/wiki/Central_Waterfront,_Seattle",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:25",
+      "text": "Grain at Pier 86 passes over a waterfront trail on its way to the ships.",
+      "source_url": "https://en.wikipedia.org/wiki/Elliott_Bay",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "seattle:26",
+      "text": "Terminal 91 has stored imported cars and fish, and now hosts Alaska cruise ships.",
+      "source_url": "https://en.wikipedia.org/wiki/Elliott_Bay",
+      "places": [],
+      "review_note": "This fact covers a wider area or group, with no single representative point."
+    },
+    {
+      "fact_id": "seattle:27",
+      "text": "Habitat Beach near Colman Dock is a 200 foot shore shaped like a pre-industrial coastline.",
+      "source_url": "https://www.cascadiadaily.com/2025/apr/17/day-trip-diaries-seattle-waterfront/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:28",
+      "text": "The Ballard Locks carry more boat traffic than any other lock in the US.",
+      "source_url": "https://en.wikipedia.org/wiki/Ballard_Locks",
+      "places": [
+        {
+          "name": "Ballard Locks",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5769218",
+          "position": [
+            -122.396389,
+            47.665556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:29",
+      "text": "Building the Ship Canal lowered Lake Washington by about nine feet.",
+      "source_url": "https://www.historylink.org/File/1444",
+      "places": [
+        {
+          "name": "Ballard Locks",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5769218",
+          "position": [
+            -122.396389,
+            47.665556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:30",
+      "text": "On 4 July 1917, the SS Roosevelt led a boat parade to celebrate the Ship Canal's opening.",
+      "source_url": "https://www.historylink.org/File/1444",
+      "places": [
+        {
+          "name": "Ballard Locks",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5769218",
+          "position": [
+            -122.396389,
+            47.665556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:31",
+      "text": "Salmon Bay was a tidal inlet until the locks turned it into a freshwater bay.",
+      "source_url": "https://www.historylink.org/File/1444",
+      "places": [
+        {
+          "name": "Ballard Locks",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5769218",
+          "position": [
+            -122.396389,
+            47.665556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:32",
+      "text": "Before the canal, Lake Washington drained south through the Black River to the Duwamish.",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Washington_Ship_Canal",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:33",
+      "text": "Fishermen's Terminal's first facilities date from 1909.",
+      "source_url": "https://www.kuow.org/news/2017-07-03/how-seattles-big-ditch-got-built-100-years-ago",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "seattle:34",
+      "text": "The Ballard Locks have two lock chambers of different sizes, to save water.",
+      "source_url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/lake-washington-ship-canal-and-hiram-m-chittenden-locks",
+      "places": [
+        {
+          "name": "Ballard Locks",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5769218",
+          "position": [
+            -122.396389,
+            47.665556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "seattle:35",
+      "text": "A fish ladder built into the Ballard Locks lets migrating salmon pass.",
+      "source_url": "https://webarchive.library.unt.edu/web/20161019134808/http://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks",
+      "places": [
+        {
+          "name": "Ballard Locks",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q5769218",
+          "position": [
+            -122.396389,
+            47.665556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
       "fact_id": "charleston:0",
       "text": "Fort Sumter, at the harbor entrance, saw the first shots of the US Civil War in 1861.",
       "source_url": "https://en.wikipedia.org/wiki/Fort_Sumter",
@@ -1972,24 +4282,6 @@
     },
     {
       "fact_id": "charleston:2",
-      "text": "The Ravenel Bridge gives ships 186 ft of clearance on the Cooper River.",
-      "source_url": "https://en.wikipedia.org/wiki/Arthur_Ravenel_Jr._Bridge",
-      "places": [
-        {
-          "name": "Ravenel Bridge",
-          "decision": "existing",
-          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
-          "reference_url": "https://www.wikidata.org/wiki/Q4800088",
-          "position": [
-            -79.915,
-            32.802778
-          ]
-        }
-      ],
-      "review_note": "Matched to the named fixed place(s)."
-    },
-    {
-      "fact_id": "charleston:3",
       "text": "Wando Welch is South Carolina Ports’ largest container terminal.",
       "source_url": "https://scspa.com/facilities/wando-welch-terminal/",
       "places": [
@@ -2002,14 +4294,14 @@
       "review_note": "Named site withheld until a suitable coordinate is verified."
     },
     {
-      "fact_id": "charleston:4",
+      "fact_id": "charleston:3",
       "text": "In 1864 the submarine H. L. Hunley sank a warship off Charleston, a first in history.",
       "source_url": "https://en.wikipedia.org/wiki/H._L._Hunley",
       "places": [],
       "review_note": "A historical sinking; the text does not identify a current museum site."
     },
     {
-      "fact_id": "charleston:5",
+      "fact_id": "charleston:4",
       "text": "The aircraft carrier USS Yorktown is a museum ship at Patriots Point.",
       "source_url": "https://en.wikipedia.org/wiki/USS_Yorktown_(CV-10)",
       "places": [
@@ -2027,14 +4319,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "charleston:6",
-      "text": "Charleston was founded in 1670.",
-      "source_url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina",
-      "places": [],
-      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
-    },
-    {
-      "fact_id": "charleston:7",
+      "fact_id": "charleston:5",
       "text": "Rainbow Row’s pastel houses line East Bay Street, near the harbor.",
       "source_url": "https://en.wikipedia.org/wiki/Rainbow_Row",
       "places": [
@@ -2052,7 +4337,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "charleston:8",
+      "fact_id": "charleston:6",
       "text": "Morris Island Lighthouse, from 1876, now stands in the sea as the shore has washed away.",
       "source_url": "https://en.wikipedia.org/wiki/Morris_Island_Lighthouse",
       "places": [
@@ -2070,7 +4355,7 @@
       "review_note": "Matched to the named fixed place(s)."
     },
     {
-      "fact_id": "charleston:9",
+      "fact_id": "charleston:7",
       "text": "The Charleston Navy Yard built and repaired warships from 1901 until it closed in 1996.",
       "source_url": "https://en.wikipedia.org/wiki/Charleston_Naval_Shipyard",
       "places": [
@@ -2086,6 +4371,235 @@
         }
       ],
       "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "charleston:8",
+      "text": "Charleston’s Crab Bank seabird island was rebuilt with sediment dredged from the shipping channel.",
+      "source_url": "https://www.sac.usace.army.mil/Media/News-Stories/Article/2901290/crab-bank-seabird-sanctuary-a-landmark-legacy/",
+      "places": [
+        {
+          "name": "Crab Bank",
+          "decision": "added",
+          "reason": "Fixed place checked against the coordinate source.",
+          "reference_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
+          "position": [
+            -79.884733,
+            32.77844
+          ]
+        }
+      ],
+      "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "charleston:9",
+      "text": "The 1962 lighthouse on Sullivan's Island is triangular and has an elevator.",
+      "source_url": "https://www.nps.gov/fosu/learn/historyculture/charleston-light.htm",
+      "places": [
+        {
+          "name": "Charleston Light",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Charleston_Light",
+          "position": [
+            -79.84325,
+            32.757917
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:10",
+      "text": "Castle Pinckney, a small fort completed in 1810, sits on an island in Charleston Harbor.",
+      "source_url": "https://en.wikipedia.org/wiki/Castle_Pinckney",
+      "places": [
+        {
+          "name": "Castle Pinckney",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Castle_Pinckney",
+          "position": [
+            -79.91139,
+            32.77361
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:11",
+      "text": "Robert Smalls, an enslaved man, sailed a Confederate ship past Fort Sumter to freedom.",
+      "source_url": "https://www.nps.gov/people/robert-smalls.htm",
+      "places": [
+        {
+          "name": "Fort Sumter",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q737517",
+          "position": [
+            -79.874444,
+            32.7525
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:12",
+      "text": "Thousands of enslaved Africans came ashore at Gadsden's Wharf, now the site of a museum.",
+      "source_url": "https://en.wikipedia.org/wiki/Gadsden%27s_Wharf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "charleston:13",
+      "text": "Fort Moultrie on Sullivan's Island defended this harbor from 1776 to 1947.",
+      "source_url": "https://www.nps.gov/FoSu",
+      "places": [
+        {
+          "name": "Fort Moultrie",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Fort_Moultrie",
+          "position": [
+            -79.8577917,
+            32.7593917
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:14",
+      "text": "Major Anderson spiked Fort Moultrie's guns and slipped out across the harbor to Fort Sumter.",
+      "source_url": "https://battlefields.org/node/8448",
+      "places": [
+        {
+          "name": "Fort Sumter",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q737517",
+          "position": [
+            -79.874444,
+            32.7525
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:15",
+      "text": "Keep an eye out for dolphins, which often accompany boats around Charleston Harbor.",
+      "source_url": "https://www.aaa.com/tripcanvas/thing-to-do/charleston-harbor-tour-and-dolphin-watch-cruise-77336P1",
+      "places": [],
+      "review_note": "Wildlife moves through the area."
+    },
+    {
+      "fact_id": "charleston:16",
+      "text": "Sullivan's Island takes its name from Captain Florence O'Sullivan, who arrived in 1669.",
+      "source_url": "https://sullivansisland.sc.gov/sites/sullivansisland/files/Documents/Boards%20%26%20Commissions/HDG%20Chapters/Chapter%203-%20Historic%20and%20Architectural%20Development.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "charleston:17",
+      "text": "In 1776, defenders on Sullivan's Island forced a British fleet to retreat.",
+      "source_url": "https://charlestonmag.com/features/washed_by_history",
+      "places": [
+        {
+          "name": "Fort Moultrie",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Fort_Moultrie",
+          "position": [
+            -79.8577917,
+            32.7593917
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:18",
+      "text": "The destroyer USS Laffey, which supported the D-Day landings, is a museum ship at Patriots Point.",
+      "source_url": "https://en.wikipedia.org/wiki/USS_Laffey_(DD-724)",
+      "places": [],
+      "review_note": "No fixed berth is established by the supplied location references."
+    },
+    {
+      "fact_id": "charleston:19",
+      "text": "Shem Creek is a working shrimping creek, and dolphins follow the boats in each evening.",
+      "source_url": "https://charleston.com/charleston-insider/charleston-tourist-attractions-guide",
+      "places": [],
+      "review_note": "Wildlife moves through the area."
+    },
+    {
+      "fact_id": "charleston:20",
+      "text": "At the end of Haddrell Street on Shem Creek, you can buy shrimp right off the boat.",
+      "source_url": "https://www.postandcourier.com/mycharleston/mount-pleasant-shopping-brew-pubs-dining-views/article_ef57e820-0e1f-11ef-b470-ff69f79fe4aa.html",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "charleston:21",
+      "text": "Visitors cool off in the pineapple fountain at Charleston's Waterfront Park.",
+      "source_url": "https://issuu.com/traveler-comm/docs/tocsummer2020web/s/10708528",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "charleston:22",
+      "text": "Union guns bombarded Fort Sumter, on and off, for 587 days.",
+      "source_url": "https://battlefields.org/node/8451",
+      "places": [
+        {
+          "name": "Fort Sumter",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q737517",
+          "position": [
+            -79.874444,
+            32.7525
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:23",
+      "text": "Four years to the day after lowering it, Robert Anderson raised Fort Sumter's flag again.",
+      "source_url": "https://battlefields.org/node/8451",
+      "places": [
+        {
+          "name": "Fort Sumter",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q737517",
+          "position": [
+            -79.874444,
+            32.7525
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "charleston:24",
+      "text": "An accident cut Fort Sumter's planned 100-gun surrender salute short at 50 shots.",
+      "source_url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      "places": [
+        {
+          "name": "Fort Sumter",
+          "decision": "existing",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://www.wikidata.org/wiki/Q737517",
+          "position": [
+            -79.874444,
+            32.7525
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
     },
     {
       "fact_id": "singapore:0",
@@ -2205,513 +4719,6 @@
       "review_note": "A long river and moving boats, without a specific fixed landing named."
     },
     {
-      "fact_id": "helsinki:11",
-      "text": "A cabin on Helsinki’s harbor Ferris wheel doubles as a sauna.",
-      "source_url": "https://skywheel.fi/en/experiences/",
-      "places": [
-        {
-          "name": "SkyWheel Helsinki",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q24866579",
-          "position": [
-            24.959778,
-            60.167167
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "rauma:11",
-      "text": "Kuuskajaskari, a former fortress island, lies about four kilometres west of Rauma’s port.",
-      "source_url": "https://itameri.fi/en/leisure/sights-at-sea/fortresses/kuuskajaskari-vacation-and-fortress-island-rauma/",
-      "places": [
-        {
-          "name": "Kuuskajaskari",
-          "decision": "existing",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q11873838",
-          "position": [
-            21.366667,
-            61.136667
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "rotterdam:10",
-      "text": "Rotterdam opened a floating dairy farm in Merwehaven, one of its former cargo harbors.",
-      "source_url": "https://www.rotterdam.info/en/visit/finder-locations/floating-farm",
-      "places": [
-        {
-          "name": "Floating Farm",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q31836743",
-          "position": [
-            4.414561,
-            51.9128
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "felixstowe:10",
-      "text": "Harwich’s retired lightship LV18 traded its lighthouse duties for stints as a radio studio.",
-      "source_url": "https://lv18.org/timeline/",
-      "places": [
-        {
-          "name": "LV18 museum berth",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q102422914",
-          "position": [
-            1.286611,
-            51.9485
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "los-angeles-long-beach:11",
-      "text": "In 2020, Long Beach opened a taller bridge to Terminal Island to let bigger ships into the harbor.",
-      "source_url": "https://www.transportation.gov/buildamerica/projects/gerald-desmond-bridge-replacement",
-      "places": [
-        {
-          "name": "Gateway Bridge",
-          "decision": "existing",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q104864023",
-          "position": [
-            -118.2213,
-            33.76488
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "los-angeles-long-beach:12",
-      "text": "Los Angeles built Warehouse No. 1 in 1917 in response to the opening of the Panama Canal.",
-      "source_url": "https://portoflosangeles.org/about/history/historical-port-landmarks",
-      "places": [
-        {
-          "name": "Warehouse No. 1",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Los_Angeles",
-          "position": [
-            -118.271389,
-            33.720833
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "new-york-new-jersey:10",
-      "text": "On Governors Island, young oysters grow in tanks of harbor water to help rebuild New York’s reefs.",
-      "source_url": "https://www.billionoysterproject.org/restoration",
-      "places": [
-        {
-          "name": "Governors Island Pier 101",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://dos.ny.gov/f-2023-0347#page=17",
-          "position": [
-            -74.012222,
-            40.691556
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "seattle:11",
-      "text": "Seattle’s 1909 fireboat Duwamish had a bow designed to ram burning wooden ships in shallow water.",
-      "source_url": "https://www.seattle.gov/documents/departments/neighborhoods/historicpreservation/landmarks/relateddocuments/desrptfireboatduwamish.pdf#page=2",
-      "places": [
-        {
-          "name": "Historic Ships Wharf",
-          "decision": "added",
-          "reason": "The pin marks the fireboat’s public museum berth.",
-          "reference_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Port_series_no._36-_The_Ports_of_Seattle%2C_WA_-_USACE-p16021coll2-3228.pdf#page=37",
-          "position": [
-            -122.3353,
-            47.627778
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s fact review."
-    },
-    {
-      "fact_id": "savannah:8",
-      "text": "Savannah’s River Street was laid out in 1834 and paved with stones once carried as ships’ ballast.",
-      "source_url": "https://www.georgiahistory.com/ghmi_marker_updated/savannah-waterfront/",
-      "places": [
-        {
-          "name": "River Street",
-          "decision": "existing",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
-          "position": [
-            -81.09951,
-            32.085792
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s second review."
-    },
-    {
-      "fact_id": "savannah:9",
-      "text": "Savannah’s 1858 Old Harbor Light lined up with a beacon on Fig Island to guide ships upriver.",
-      "source_url": "https://sah-archipedia.org/buildings/GA-02-1.9",
-      "places": [
-        {
-          "name": "Old Harbor Light",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://en.wikipedia.org/wiki/Old_Harbor_Light_(Savannah,_Georgia)",
-          "position": [
-            -81.08429,
-            32.07932
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s second review."
-    },
-    {
-      "fact_id": "southampton:10",
-      "text": "Queen Victoria opened Empress Dock in 1890 so deep-draft ships could berth at any stage of the tide.",
-      "source_url": "https://www.southamptonvts.co.uk/media/remk2nzv/master-plan-2016-2035-consultation-document-oct-2016.pdf#page=8",
-      "places": [
-        {
-          "name": "Empress Dock",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://mapcarta.com/35567606",
-          "position": [
-            -1.39503,
-            50.89055
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s second review."
-    },
-    {
-      "fact_id": "southampton:11",
-      "text": "Southampton’s Trafalgar Dry Dock opened in 1905 and was enlarged twice by 1922.",
-      "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1340039",
-      "places": [
-        {
-          "name": "Trafalgar Dry Dock",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://britishlistedbuildings.co.uk/101340039-trafalgar-dry-dock-bargate-ward/maps",
-          "position": [
-            -1.401,
-            50.8939
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s second review."
-    },
-    {
-      "fact_id": "bremerhaven:11",
-      "text": "Elvis Presley arrived in Bremerhaven aboard the troopship General Randall on 1 October 1958.",
-      "source_url": "https://www.bremerhaven.de/en/tourism/architecture-monuments/elvis-bronze-plaque.21405.html",
-      "places": [
-        {
-          "name": "Columbus Quay",
-          "decision": "added",
-          "reason": "The pin marks the cruise terminal by the quay where the plaque is displayed.",
-          "reference_url": "https://www.wikidata.org/wiki/Q1112828",
-          "position": [
-            8.552778,
-            53.560278
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s second review."
-    },
-    {
-      "fact_id": "felixstowe:11",
-      "text": "Felixstowe’s port began in 1875 as the Felixstowe Railway and Pier Company.",
-      "source_url": "https://www.portoffelixstowe.co.uk/about/history/",
-      "places": [],
-      "review_note": "Starred in the maintainer’s second review. The fact is about the company’s founding, before the layout of the modern terminal."
-    },
-    {
-      "fact_id": "felixstowe:12",
-      "text": "Felixstowe introduced driverless tractors that move containers alongside human-driven trucks.",
-      "source_url": "https://www.portoffelixstowe.co.uk/2022/12/13/port-of-felixstowe-deploys-first-autonomous-trucks/",
-      "places": [],
-      "review_note": "Starred in the maintainer’s second review. The tractors move around the terminal. The source does not identify a fixed operating point."
-    },
-    {
-      "fact_id": "helsinki:12",
-      "text": "Finland’s oldest surviving lightship, Relandersgrund, serves coffee at Helsinki’s waterfront.",
-      "source_url": "https://www.myhelsinki.fi/places/lightship-relandersgrund/",
-      "places": [
-        {
-          "name": "Relandersgrund café berth",
-          "decision": "added",
-          "reason": "The pin marks the public berth at Meritullintori.",
-          "reference_url": "https://commons.wikimedia.org/wiki/File%3AFS_Relandersgrund_in_Helsinki-Norra_Hamnen.JPG",
-          "position": [
-            24.958886,
-            60.169389
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "helsinki:13",
-      "text": "Allas Pool pumps in water from farther out to sea for swims beside Helsinki’s Market Square.",
-      "source_url": "https://www.allaspool.fi/en/info/",
-      "places": [
-        {
-          "name": "Allas Pool",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://mapcarta.com/W443717282",
-          "position": [
-            24.95806,
-            60.16711
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "turku:11",
-      "text": "Turku’s official city animal is Posankka, a giant mash-up of a marzipan pig and a rubber duck.",
-      "source_url": "https://wam.fi/en/public-artworks/posankka-2/",
-      "places": [
-        {
-          "name": "Posankka",
-          "decision": "not_added",
-          "reason": "The verified place falls outside the estimated ship display for both approved harbor cameras.",
-          "reference_url": "https://mapcarta.com/N440199611",
-          "position": [
-            22.28957,
-            60.45859
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "rauma:12",
-      "text": "Rauma’s former nautical college now has a ship simulator called JENNY II, where visitors can steer.",
-      "source_url": "https://rmm.fi/en/vieraile/exhibitions/",
-      "places": [
-        {
-          "name": "Maritime Museum",
-          "decision": "existing",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q7296211",
-          "position": [
-            21.5,
-            61.133333
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "rotterdam:11",
-      "text": "Rotterdam planted a floating forest in Rijnhaven in 2016, using old sea buoys as tree planters.",
-      "source_url": "https://dobberendbos.nl/en/?p=1341",
-      "places": [
-        {
-          "name": "Rijnhaven",
-          "decision": "added",
-          "reason": "This is where the trees originally floated.",
-          "reference_url": "https://www.wikidata.org/wiki/Q2103005",
-          "position": [
-            4.491389,
-            51.904169
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "hamburg:12",
-      "text": "Hamburg’s floating church began as a Weser cargo barge in 1906 and was converted in 1952.",
-      "source_url": "https://www.flussschifferkirche.de/de/die-flusi-und-kirche-im-hafen/geschichte",
-      "places": [
-        {
-          "name": "Flussschifferkirche",
-          "decision": "added",
-          "reason": "The pin marks the public berth at Kajen.",
-          "reference_url": "https://mapcarta.com/W166390033",
-          "position": [
-            9.98526,
-            53.54459
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "hamburg:13",
-      "text": "At low tide, the stern of the freighter Uwe, wrecked in 1975, sticks out of the Elbe at Blankenese.",
-      "source_url": "https://www.hamburg-tourism.de/sehen-erleben/sehenswuerdigkeiten/die-schiffswracks-von-blankenese/",
-      "places": [
-        {
-          "name": "Uwe wreck",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://wie.de/poi/uwe.888150680658",
-          "position": [
-            9.78837,
-            53.559165
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "bremerhaven:12",
-      "text": "Bremerhaven’s RAU IX hunted whales for oil that went into margarine. Now it’s a museum ship.",
-      "source_url": "https://www.bremerhaven.de/en/events/sail-2025/ships/rau-ix-whaling-ship.159311.html",
-      "places": [],
-      "review_note": "Starred in the maintainer’s third review. The museum ship was moved to a different berth, so its former berth would be misleading."
-    },
-    {
-      "fact_id": "felixstowe:13",
-      "text": "Harwich’s 1911 Electric Palace still has its original silent film screen and projection room.",
-      "source_url": "https://ahfund.org.uk/anniversary/electric-palace-cinema",
-      "places": [
-        {
-          "name": "Electric Palace",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://gb.britishlistedbuildings.co.uk/101204934-electric-palace-cinema-harwich/maps",
-          "position": [
-            1.289,
-            51.9466
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "los-angeles-long-beach:13",
-      "text": "San Pedro’s Cabrillo Beach was built up with sand dredged from Los Angeles Harbor.",
-      "source_url": "https://www.waterandpower.org/museum/Early_Views_of_San_Pedro_and_Wilmington.html",
-      "places": [
-        {
-          "name": "Cabrillo Beach",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://mapcarta.com/23010536",
-          "position": [
-            -118.28143,
-            33.71039
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "los-angeles-long-beach:14",
-      "text": "Rainbow Harbor’s Lions Lighthouse was built to raise awareness of blindness, not guide ships.",
-      "source_url": "https://visitgaylongbeach.org/lions-lighthouse/",
-      "places": [
-        {
-          "name": "Lions Lighthouse",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.wikidata.org/wiki/Q108292860",
-          "position": [
-            -118.194111,
-            33.76025
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "new-york-new-jersey:11",
-      "text": "Old tugs and other abandoned vessels rust in a boat graveyard on Staten Island’s Arthur Kill shore.",
-      "source_url": "https://www.baruch.cuny.edu/nycdata/hidden_gems/boat_graveyard.html",
-      "places": [
-        {
-          "name": "Staten Island Boat Graveyard",
-          "decision": "not_added",
-          "reason": "The verified place falls outside the estimated ship display for both approved harbor cameras.",
-          "reference_url": "https://mapcarta.com/N10289645209",
-          "position": [
-            -74.2161,
-            40.55715
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "savannah:10",
-      "text": "Savannah’s Georgia Queen used to be a floating casino on the Mississippi.",
-      "source_url": "https://www.wtoc.com/story/33715445/savannah-riverboat-cruises-welcomes-georgia-queen-on-river-st/",
-      "places": [
-        {
-          "name": "River Street",
-          "decision": "existing",
-          "reason": "The pin marks the waterfront the riverboat sails from.",
-          "reference_url": "https://www.wikidata.org/wiki/Q85797367",
-          "position": [
-            -81.09951,
-            32.085792
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "seattle:12",
-      "text": "Seattle’s Great Wheel sticks out nearly 40 feet past the end of Pier 57, over Elliott Bay.",
-      "source_url": "https://seattlegreatwheel.com/faq",
-      "places": [
-        {
-          "name": "Seattle Great Wheel",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://en.wikipedia.org/wiki/Seattle_Great_Wheel",
-          "position": [
-            -122.3425,
-            47.6061
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
-      "fact_id": "charleston:10",
-      "text": "Charleston’s Crab Bank seabird island was rebuilt with sediment dredged from the shipping channel.",
-      "source_url": "https://www.sac.usace.army.mil/Media/News-Stories/Article/2901290/crab-bank-seabird-sanctuary-a-landmark-legacy/",
-      "places": [
-        {
-          "name": "Crab Bank",
-          "decision": "added",
-          "reason": "Fixed place checked against the coordinate source.",
-          "reference_url": "https://www.dnr.sc.gov/marine/paddle/edisto3.html",
-          "position": [
-            -79.884733,
-            32.77844
-          ]
-        }
-      ],
-      "review_note": "Starred in the maintainer’s third review."
-    },
-    {
       "fact_id": "singapore:11",
       "text": "Legend says Kusu Island was a giant tortoise that turned into land to save shipwrecked sailors.",
       "source_url": "https://www.sla.gov.sg/articles/kusu-island/",
@@ -2746,6 +4753,98 @@
         }
       ],
       "review_note": "Starred in the maintainer’s third review."
+    },
+    {
+      "fact_id": "singapore:13",
+      "text": "A rock called Dragon's Teeth Gate once guided sailors into what is now Keppel Harbour.",
+      "source_url": "https://www.navy.gov.sg/publications-stories/feature-stories/charting-singapore-s-maritime-history/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:14",
+      "text": "The Orang Laut, or sea people, lived on boats where Keppel Harbour is today.",
+      "source_url": "https://www.roots.gov.sg/en/stories-landing/stories/the-story-of-keppel-bay/story",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:15",
+      "text": "A time ball on Fort Canning Hill once dropped at 1 pm every day to give the exact time.",
+      "source_url": "https://www.nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/diy-walk/diy-walk-pdf-files/colonial-history-trail-at-fcp.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:16",
+      "text": "Fort Canning's lighthouse could be seen 30 km out, until tall buildings hid it.",
+      "source_url": "https://www.nparks.gov.sg/-/media/nparks-real-content/gardens-parks-and-nature/diy-walk/diy-walk-pdf-files/colonial-history-trail-at-fcp.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:17",
+      "text": "A reservoir built in 1905 for the dock company hid in Mount Faber's forest until 2014.",
+      "source_url": "https://roots.gov.sg/stories-landing/stories/telok-blangah-testament-to-singapores-history/story",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:18",
+      "text": "When Esplanade Bridge opened in 1997, it blocked the view of the Merlion from Marina Bay.",
+      "source_url": "https://en.wikipedia.org/wiki/Merlion",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:19",
+      "text": "Horsburgh Lighthouse, finished in 1851, is Singapore's oldest lighthouse.",
+      "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+      "places": [
+        {
+          "name": "Horsburgh Lighthouse",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+          "position": [
+            104.40565,
+            1.33032
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "singapore:20",
+      "text": "Horsburgh Lighthouse stands on Pedra Branca, 54 km east of Singapore.",
+      "source_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+      "places": [
+        {
+          "name": "Horsburgh Lighthouse",
+          "decision": "added",
+          "reason": "The fact identifies this fixed site.",
+          "reference_url": "https://en.wikipedia.org/wiki/Horsburgh_Lighthouse",
+          "position": [
+            104.40565,
+            1.33032
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed site."
+    },
+    {
+      "fact_id": "singapore:21",
+      "text": "Raffles Lighthouse stands on Pulau Satumu, which means One Tree Island.",
+      "source_url": "https://thesmartlocal.com/read/lighthouses-singapore/",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "singapore:22",
+      "text": "The Singapore Strait is 105 km long and 16 km wide.",
+      "source_url": "https://archive.org/download/biostor-251016/biostor-251016.pdf",
+      "places": [],
+      "review_note": "The supplied references do not establish a separate map coordinate for this fact."
     }
   ]
 }
