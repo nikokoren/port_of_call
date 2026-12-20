@@ -11,7 +11,7 @@ for(const h of harbors){
  const data={port:h,viewport:h.bbox,status:'unavailable',message:'Map extent review · no vessel data included',
              source:'Map-only preview · not current traffic',total:0,vessels:[]};
  let markup=(await render('full',data)).replaceAll('https://trmnl.com/js/maplibre-gl/5.24.0/','/assets/');
- markup=markup.replace('data-poc-total>0','data-poc-total>—').replace('vessel reports','no AIS data in preview')
+ markup=markup.replace('vessel reports','no AIS data in preview')
    .replace('No recent observation','Harbor extent preview').replace('Fetched —','Map framing preview only');
  pages.set('/'+h.id,`<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/assets/plugins.css"><script src="/assets/plugins.js"></script>
  <style>html,body{margin:0;padding:0}.screen{width:800px!important;height:480px!important;isolation:isolate}.view{position:absolute;inset:0;width:100%;height:100%}</style></head>

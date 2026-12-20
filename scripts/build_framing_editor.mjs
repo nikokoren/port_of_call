@@ -9,7 +9,7 @@ const facts=Object.fromEntries(harbors.map(p=>[p.id,review.filter(f=>f.fact_id.s
 const markup={};
 for(const port of harbors){
  const html=await render('full',{port,viewport:port.bbox,camera:{center:port.focus||port.center,zoom:port.zoom??11},status:'ok',message:'',total:0,vessels:[],landmarks:[],source:'Map preview',port_fact:{text:facts[port.id][0].text}},{port_facts:true});
- markup[port.id]=html.replaceAll('https://trmnl.com/js/maplibre-gl/5.24.0/','assets/').replace(/data-poc-count>[^<]*/,'data-editor-count>Map framing preview');
+ markup[port.id]=html.replaceAll('https://trmnl.com/js/maplibre-gl/5.24.0/','assets/').replace('</aside>','<span class="label label--small" data-editor-count>Map framing preview</span></aside>');
 }
 const dest='site/framing';await mkdir(dest+'/assets',{recursive:true});
 for(const name of ['index.html','editor.css','editor.mjs','bridge.mjs','draft.mjs'])await cp('editor/'+name,dest+'/'+name);

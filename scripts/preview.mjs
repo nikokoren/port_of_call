@@ -58,7 +58,7 @@ http.createServer(async(req,res)=>{
    data.viewport=[x-(e-w)*factor/2,y-(n-s)*factor/2,x+(e-w)*factor/2,y+(n-s)*factor/2];}
   let markup=(await render(layout,data,{ship_labels:u.searchParams.get('labels')==='on',port_facts:u.searchParams.get('facts')==='true',map_legend:u.searchParams.get('legend')==='true'}))
    .replaceAll('https://trmnl.com/js/maplibre-gl/5.24.0/','/assets/');
-  if(mapOnly)markup=markup.replace(/data-poc-count>[^<]*/,'data-editor-count>Map framing preview');
+  if(mapOnly)markup=markup.replace('</aside>','<span class="label label--small" data-editor-count>Map framing preview</span></aside>');
   let provenance='';
   if(mapOnly)provenance='<div class="description p--2">Approved framing review · no vessel data</div>';
   else if(!data.demo) {

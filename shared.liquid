@@ -21,6 +21,13 @@
   --title-large-font-size:var(--poc-title-xl);
   --title-xlarge-font-size:var(--title-xxlarge-font-size);
 }
+/* X map names use the next step. Voyage rows keep the small label size. */
+.poc[data-poc-x] :is(.poc__landmark,.poc__label > .font--bold) {
+  --label-small-font-size:var(--poc-label-large);
+  --label-small-line-height:var(--label-large-line-height);
+}
+/* Existing beta installs can update Shared without replacing layout tabs. */
+.poc [data-poc-count] { display:none !important; }
 .poc__corner { z-index:7; }
 .poc__box { flex-shrink:0; }
 .poc__credits { flex:1 1 0; min-width:min-content; }
@@ -75,7 +82,7 @@
 </style>
 <script data-poc-label-engine>
 (function () {
-  if (window.PortOfCallLabels&&window.PortOfCallLabels.countCopy) return;
+  if (window.PortOfCallLabels&&window.PortOfCallLabels.voyageChoices) return;
   // Adapted from nikokoren/hotspots HSMap.placeLabels: four adjacent placements,
   // then seven distances along sixteen directions. Only labels move, never ships.
   var ANGLES = [0,180,-45,-135,45,135,-90,90,-22.5,-157.5,22.5,157.5,-67.5,-112.5,67.5,112.5];
@@ -85,11 +92,6 @@
     var choices=[text,short];
     if(text.indexOf(' → ')>=0)choices.push('To '+text.split(' → ').slice(-1)[0]);
     return choices.filter(function(v,i,a){return a.indexOf(v)===i;});
-  }
-  function countCopy(total,visible) {
-    // One text run inside the native inline-flex label. Keep the suffix together
-    // while permitting a line break before its divider in narrow layouts.
-    return total+' vessels in area'+(visible<total?' ·\u00a0'+visible+'\u00a0on\u00a0map':'');
   }
   function lineHits(line, boxes) {
     // Exact segment/rectangle clipping also catches narrow obstacles between samples.
@@ -171,7 +173,7 @@
     });});
     return best;
   }
-  window.PortOfCallLabels={plan:plan,spotlight:spotlight,overlaps:overlaps,lineHits:lineHits,voyageChoices:voyageChoices,countCopy:countCopy};
+  window.PortOfCallLabels={plan:plan,spotlight:spotlight,overlaps:overlaps,lineHits:lineHits,voyageChoices:voyageChoices};
 })();
 
 </script>
@@ -424,14 +426,6 @@
         // the subject and its card, show the plain overview with no annotation.
         // Each draw retries, so final sizes can win.
         if(hl&&!annotation&&el.dataset.zoom)return draw(map,true);
-        var visible=shown.filter(function(s){return !annotation||!PortOfCallLabels.overlaps(s.box,annotation.rect);}).length;
-        var count=el.querySelector('[data-poc-count]'),total=Number(el.querySelector('[data-poc-total]').textContent)||0;
-        // Upgrade the previous nested count markup when Shared is pasted first.
-        if(!count){
-          var legacy=el.querySelector('[data-poc-limited]');
-          if(legacy&&!legacy.closest('[hidden]')){count=legacy.closest('.label');if(count)count.setAttribute('data-poc-count','');}
-        }
-        if(count)count.textContent=PortOfCallLabels.countCopy(total,visible);
         if(annotation){
           var fixes=Array.from(el.querySelectorAll('.poc__trail-data li')).map(function(n){return {at:Date.parse(n.dataset.at),p:map.project([Number(n.dataset.lon),Number(n.dataset.lat)])};});
           if(fixes.length>1){

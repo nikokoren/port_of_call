@@ -37,6 +37,12 @@ try{
   await page.waitForFunction(()=>document.querySelector('.poc')?.dataset.mapReady==='true'&&window.TRMNL_PLUGINS_READY===true,{timeout:40000});
   await page.evaluate(()=>document.fonts.ready);
   const g=await page.evaluate(geometry);
+  if(name==='seattle-spotlight'){
+   for(const [selector,size] of [['.poc__landmark','21px'],['.poc__label .font--bold','21px'],['.poc__label-route','16px']]){
+    const sizes=await page.locator(selector).evaluateAll(nodes=>nodes.map(n=>getComputedStyle(n).fontSize));
+    assert.deepEqual([...new Set(sizes)],[size],name+' '+selector);
+   }
+  }
   const state=await page.evaluate(()=>({fact:document.querySelector('[data-poc-port-fact]')?.textContent,
    factVisible:!!document.querySelector('[data-poc-port-fact]')?.offsetHeight,
    labelOrder:[...document.querySelectorAll('.poc__landmark,.poc__label')].map(n=>({type:n.classList.contains('poc__landmark')?'poi':'ship',name:n.textContent})),
@@ -66,7 +72,7 @@ try{
   }
   assert.deepEqual(errors,[]);
   if(expected)assert.ok(state.landmarks.includes(expected),name+': related POI missing; '+JSON.stringify(state));
-  for(const key of ['landmarksClear','landmarkPinsExact','mapCountMatches','countSuffixTogether','countDividerSpaced',
+  for(const key of ['landmarksClear','landmarkPinsExact','countAbsent',
    'cardAtCorner','cardInside','spotlightInside','spotlightClear','spotlightConnected','attributionClear','attributionInside','labelContentsValid'])
    assert.equal(g[key],true,name+' '+key);
   for(const key of ['labelCollisions','leaderCollisions','labelsOutside','hiddenShips','textOverflow'])assert.equal(g[key],0,name+' '+key);

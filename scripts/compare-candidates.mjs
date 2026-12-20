@@ -44,13 +44,12 @@ try {
    const state=await page.evaluate(()=>{
     const root=document.querySelector('.poc'),map=root.__portOfCallMap;
     return {camera:{center:map.getCenter().toArray(),zoom:map.getZoom()},
-     count:root.querySelector('[data-poc-count]').textContent,
      candidates:[...root.querySelectorAll('.poc__data li')].map(n=>({id:n.dataset.id,
       position:[Number(n.dataset.lon),Number(n.dataset.lat)],reported:Number(n.dataset.reported)})),
      visible:[...root.querySelectorAll('.poc__ship')].map(n=>n.dataset.id)};
    });
    assert.deepEqual(errors,[]);
-   for(const key of ['mapCountMatches','countSuffixTogether','countDividerSpaced','cardAtCorner','cardInside',
+   for(const key of ['countAbsent','cardAtCorner','cardInside',
     'landmarksClear','landmarkPinsExact','labelContentsValid','spotlightInside','spotlightClear',
     'spotlightConnected','spotlightInverted','spotlightTextConsistent','spotlightTextVisible',
     'attributionInside','attributionClear','attributionTight','legendInside','legendClear','legendCompact'])
@@ -75,7 +74,7 @@ try {
    assert.equal(pixels.height,Math.round(cssHeight*scale/(['half_horizontal','quadrant'].includes(layout)?2:1)));
    results.push({name:file,layout,device,spotlight:focus,dark,source:fixture,snapshot_at:source.snapshot_at,
     source_bytes:Buffer.byteLength(JSON.stringify(source)),limit:candidates,...state,geometry:g,pixels,errors});
-   console.log(file,state.count,g.labels+' labels');await page.close();
+   console.log(file,g.labels+' labels');await page.close();
   }
  }
  await writeFile('docs/screenshots/results-candidates.json',JSON.stringify(results,null,2)+'\n');

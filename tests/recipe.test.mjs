@@ -81,8 +81,6 @@ test('TRMNL review: contact, Spotlight clamp, no inline style or opacity, short 
   // A unit never wraps away from its number ("8\nm" on narrow cards).
   assert.ok(html.includes('205&nbsp;m'),layout+': measurement unit kept with value');
   assert.ok(html.includes('Seattle, USA'));assert.ok(!html.includes('Elliott Bay'));
-  // Larger count on large screens where the card has room; compact views keep it small.
- if(layout==='full'||layout==='half_vertical')assert.match(html,/label--small lg:label--large" data-poc-count>\d+ vessels/);
  }
  assert.doesNotMatch(await readFile('shared.liquid','utf8'),/opacity/);
 });
@@ -133,7 +131,7 @@ for(const layout of layouts)test(`${layout}: ordered ship copy and map-level sou
  const harbor=html.match(/<aside[^>]*data-poc-box[^>]*>([\s\S]*?)<\/aside>/)[1];
  const overlay=html.match(/<aside[^>]*data-poc-spotlight[^>]*>([\s\S]*?)<\/aside>/)[1];
  assert.ok(harbor.includes('Port of Call'));assert.ok(harbor.includes('Rauma, Finland'));
- assert.ok(harbor.includes('vessels in area'));
+ assert.doesNotMatch(harbor,/data-poc-(count|total)|vessels in area|on map/);
  if(layout!=='full')assert.ok(!harbor.includes('vessels seen'));
  for(const removed of ['Archive','Fetched','Updated','Report ','CC BY','Fintraffic'])assert.ok(!harbor.includes(removed));
  assert.ok(html.includes('map__attribution'));assert.ok(html.includes('data-poc-sources'));assert.ok(html.includes('CC BY 4.0'));assert.ok(html.includes('OpenStreetMap'));
@@ -166,14 +164,14 @@ for(const layout of layouts)test(`${layout}: absent measurements do not become e
  assert.ok(html.includes('0 knots'));assert.ok(!html.includes('data-poc-measurements'));
 });
 
-for(const layout of layouts)test(`${layout}: port facts are opt-in, escaped and below the count`,async()=>{
+for(const layout of layouts)test(`${layout}: port facts are opt-in, escaped and below the port title`,async()=>{
  const data=JSON.parse(await readFile('fixtures/rauma-spotlight.json','utf8'));
  data.port_fact={text:'<script>bad()</script>',source_url:'https://example.invalid'};
  const off=await render(layout,data,{port_facts:false});assert.doesNotMatch(off,/<span[^>]* data-poc-port-fact(?:\s|>)/);
  const on=await render(layout,data,{port_facts:true});
  const harbor=on.match(/<aside[^>]*data-poc-box[^>]*>([\s\S]*?)<\/aside>/)[1];
  assert.ok(harbor.includes('&lt;script&gt;bad()&lt;/script&gt;'));
- assert.ok(harbor.indexOf('data-poc-port-fact')>harbor.indexOf('vessels '));
+ assert.ok(harbor.indexOf('data-poc-port-fact')>harbor.indexOf('class="w--full title'));
  if(layout==='quadrant'||layout==='half_horizontal')assert.ok(harbor.includes('hidden lg:block'));
  assert.ok(!on.includes('source_url'));
  assert.ok((await render(layout,data,{port_facts:'true'})).includes('data-poc-port-fact'));
