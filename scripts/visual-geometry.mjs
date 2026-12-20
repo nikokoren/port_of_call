@@ -84,5 +84,5 @@ export function geometry(root=document.querySelector('.poc')) {
   labelContentsValid:[...root.querySelectorAll('.poc__label')].every(n=>{const v=[...root.querySelectorAll('.poc__data li')].find(v=>v.dataset.id===n.dataset.id);return v&&n.querySelector('.font--bold')?.textContent===v.dataset.name&&(!n.querySelector('.poc__label-route')||window.PortOfCallLabels.voyageChoices(v.dataset.voyage).includes(n.querySelector('.poc__label-route').textContent))&&getComputedStyle(n).backgroundColor===getComputedStyle(root.querySelector('[data-poc-box]')).backgroundColor;}),
   labelsOutside:labels.filter(b=>!inside(b)).length,labels:labels.length,
   leaders:root.querySelectorAll('.poc__leader').length,
-  textOverflow:[...root.querySelectorAll('[data-poc-box] > span,[data-poc-spotlight] > span,[data-poc-details] > span,[data-poc-highlights] > span,[data-poc-legend] > span,.poc__label-route')].filter(n=>n.offsetWidth&&n.scrollWidth>n.clientWidth+2).length};
+  textOverflow:[...root.querySelectorAll('[data-poc-box] > span,[data-poc-spotlight] > span,[data-poc-details] > span,[data-poc-highlights] > span,[data-poc-legend] > span,.poc__label .font--bold,.poc__label-route')].filter(n=>n.offsetWidth&&n.scrollWidth>n.clientWidth+2).length};
 }

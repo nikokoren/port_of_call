@@ -109,7 +109,7 @@ Code is MIT licensed. Data and third-party frameworks retain their own licenses;
 
 ## Compact ship labels
 
-Turn on **Show ship labels?** for outlined name/voyage badges in both harbor overview and Ship Spotlight. The name is bold above a divided voyage row, with native canvas/inverse theme behavior. Ordinary labels use country codes to stay compact; Spotlight retains full country names. A supported previous port and destination become `Hanko, FI → Tilbury, GB`; destination alone becomes `To Tilbury, GB`. Missing voyage data leaves a name-only badge. The current harbor is never assumed to be a ship's origin. Long lines truncate inside the badge, and the full label text stays in its tooltip/API.
+Turn on **Show ship labels?** for outlined name/voyage badges in both harbor overview and Ship Spotlight. The name is bold above a divided voyage row, with native canvas/inverse theme behavior. Ordinary labels use country codes to stay compact; Spotlight retains full country names. A supported previous port and destination become `Hanko, FI → Tilbury, GB`; destination alone becomes `To Tilbury, GB`. Missing voyage data leaves a name-only badge. The current harbor is never assumed to be a ship's origin. Badges expand to fit ship names and wrap them when space is tight. The full label text stays in the tooltip and API.
 
 [Overview preview](docs/screenshots/labels-overview.png) · [Spotlight with context labels](docs/screenshots/labels-spotlight.png) · [Dark preview](docs/screenshots/labels-spotlight-dark.png). These use genuine **archived** AIS from 5 November 2026, not current traffic.
 

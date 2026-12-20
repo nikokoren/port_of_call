@@ -38,6 +38,10 @@ try{
   await page.evaluate(()=>document.fonts.ready);
   const g=await page.evaluate(geometry);
   if(name==='seattle-spotlight'){
+   const spirit=page.locator('.poc__label .font--bold').filter({hasText:/^SPIRIT OF SEATTLE$/});
+   assert.equal(await spirit.count(),1);
+   assert.ok(await spirit.evaluate(n=>n.scrollWidth<=n.clientWidth&&n.scrollHeight<=n.clientHeight),
+    'Spirit of Seattle must fit without clipping');
    for(const [selector,size] of [['.poc__landmark','21px'],['.poc__label .font--bold','21px'],['.poc__label-route','16px']]){
     const sizes=await page.locator(selector).evaluateAll(nodes=>nodes.map(n=>getComputedStyle(n).fontSize));
     assert.deepEqual([...new Set(sizes)],[size],name+' '+selector);
