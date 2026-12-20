@@ -4,6 +4,23 @@
 /* Like Downstream, layout, typography and the inset card use native framework
    classes. Custom rules handle geographic overlays, leader lines and link inheritance. */
 .poc { --poc-paper:#fff; --poc-ink:#000; overflow:hidden; }
+/* One native type step on TRMNL X only. Capture original sizes on the
+   section so a small label never inherits a second increase from its parent. */
+:is(.screen--v2 .poc,.poc[data-poc-x]) {
+  --poc-label-base:var(--label-font-size);
+  --poc-label-large:var(--label-large-font-size);
+  --poc-title-xl:var(--title-xlarge-font-size);
+}
+:is(.screen--v2 .poc,.poc[data-poc-x]) :is(.label,.map__attribution,.description,.title) {
+  --label-small-font-size:var(--poc-label-base);
+  --label-small-line-height:var(--label-line-height);
+  --label-font-size:var(--poc-label-large);
+  --label-large-font-size:var(--label-xlarge-font-size);
+  --description-font-size:var(--description-large-font-size);
+  --description-line-height:var(--description-large-line-height);
+  --title-large-font-size:var(--poc-title-xl);
+  --title-xlarge-font-size:var(--title-xxlarge-font-size);
+}
 .poc__corner { z-index:7; }
 .poc__box { flex-shrink:0; }
 .poc__credits { flex:1 1 0; min-width:min-content; }
@@ -163,6 +180,9 @@
   function boot() {
     document.querySelectorAll('.poc:not([data-started])').forEach(function (el) {
       el.dataset.started='true';
+      var screen=el.closest('.screen'),name=screen?getComputedStyle(screen).getPropertyValue('--device-name').replace(/["'\s]/g,'').toLowerCase():'';
+      var large=name==='v2'||name==='x'||name==='trmnl_x'||(screen&&screen.classList.contains('screen--v2'));
+      if(large)el.dataset.pocX='true';
       var notice=el.querySelector('.poc__notice'),box=el.querySelector('[data-poc-box]'),spotlight=el.querySelector('[data-poc-spotlight]');
       var done=false,deadline;
       function failure(text) {
@@ -290,8 +310,6 @@
         });
       }
       function viewCamera() {
-        var screen=el.closest('.screen'),name=screen?getComputedStyle(screen).getPropertyValue('--device-name').replace(/["'\s]/g,'').toLowerCase():'';
-        var large=name==='v2'||name==='x'||name==='trmnl_x'||(screen&&screen.classList.contains('screen--v2'));
         var x=(el.dataset.centerX||'').split(',').map(Number);
         var useX=large&&el.dataset.zoomX&&Number.isFinite(Number(el.dataset.zoomX))&&x.length===2&&x.every(Number.isFinite);
         el.dataset.cameraDevice=useX?'x':'og';
