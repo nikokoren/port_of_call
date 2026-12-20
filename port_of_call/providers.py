@@ -54,7 +54,9 @@ def aisstream(message, now, ttl=3600):
 
 def openwaters(event, now, ttl=3600):
     """Only native v1 volunteer events. Never infer a position from envelope lat/lon."""
-    if event.get('type') != 'event':
+    if event.get('type') != 'event' or event.get('synthesized'):
+        # The snapshot can reconstruct a message from merged cache fields.
+        # Only pass on original volunteer transmissions.
         return None, None
     source = event.get('source')
     if not isinstance(source, str) or not source.startswith(('station:', 'udp:', 'peer:', 'mmsi:')):

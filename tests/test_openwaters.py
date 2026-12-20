@@ -27,6 +27,7 @@ class OpenWatersBeta(unittest.TestCase):
         from port_of_call.providers import openwaters
         from port_of_call.model import epoch
         now = epoch(self.event()['time'])
+        self.assertEqual(openwaters(dict(self.event(), synthesized=True), now), (None, None))
         for source in ['aishub', 'aisstream', 'unknown', '', None, 'station:']:
             self.assertEqual(openwaters(self.event(source), now), (None, None))
         for source in ['station:test', 'udp:test', 'peer:test', 'mmsi:123456789']:

@@ -1,6 +1,7 @@
 """One shared collector; in-memory ingestion and bounded SQLite checkpoints."""
 import asyncio
 import hashlib
+import heapq
 import json
 import time
 from collections import OrderedDict
@@ -12,7 +13,7 @@ from port_of_call import providers
 from port_of_call.catalog import FORWARDED, verified_harbors, stream_harbors, subscription
 from port_of_call.enrichment import Enricher, HEADERS
 from port_of_call.memory_store import MemoryStore
-from port_of_call.model import DEFAULT_SCALE, contains
+from port_of_call.model import DEFAULT_SCALE, contains, epoch
 from port_of_call.rotation import available_selection, parse_selection, rotate
 from port_of_call.snapshot import snapshot
 from port_of_call.payload import encode_snapshot
@@ -88,6 +89,9 @@ class Harbor(DurableObject):
         self.lock = asyncio.Lock()
         self.cache = {}
         self.clients = OrderedDict()
+        self.pending = []
+        self.deferred = 0
+        self.invalid = {}
         self.started = False
 
     def checkpoint(self, now):
@@ -111,6 +115,20 @@ class Harbor(DurableObject):
             self.accepted += 1
             self.last_feed_error = None
 
+    def ingest_volunteer(self, data, now):
+        try:
+            loc, static = providers.openwaters(data, now)
+            if loc or static: self.ingest(loc, static)
+        except (ValueError, KeyError, TypeError) as exc:
+            self.rejected += 1
+            # Fixed categories only. Never expose the event or raw error.
+            reason = {'Invalid message timestamp': 'timestamp',
+                      'Invalid MMSI': 'mmsi',
+                      'Invalid, expired or future position': 'position',
+                      'Provider marked invalid': 'invalid_flag',
+                      'Missing source or inconsistent vessel identity': 'identity'}.get(str(exc), 'other')
+            self.invalid[reason] = self.invalid.get(reason, 0) + 1
+
     def receive(self, event):
         self.last_message = time.time()
         self.received += 1
@@ -123,8 +141,18 @@ class Harbor(DurableObject):
                     self.last_feed_error = 'subscription_rejected'
                     self.disconnect()
                     return
-                loc, static = providers.openwaters(data, self.last_message)
-                if loc or static: self.ingest(loc, static)
+                # Volunteer clocks may lead the collector by up to 30s.
+                # Wait until report time, without changing its timestamp.
+                while self.pending and self.pending[0][0] <= self.last_message:
+                    self.ingest_volunteer(heapq.heappop(self.pending)[2], self.last_message)
+                if data.get('type') != 'event' or data.get('source') in ('aisstream', 'aishub'):
+                    return
+                ts = epoch(data.get('time'))
+                if self.last_message < ts <= self.last_message + 30 and len(self.pending) < 640 and len(raw) < 8192:
+                    heapq.heappush(self.pending, (ts, self.received, data))
+                    self.deferred += 1
+                else:
+                    self.ingest_volunteer(data, self.last_message)
                 return
             if data.get('error'):
                 # Only publish fixed categories, never upstream text or keys.
@@ -167,7 +195,7 @@ class Harbor(DurableObject):
             if volunteer and result.status == 429:
                 self.retry_delay = max(60, int(result.headers.get('Retry-After') or 60))
             socket = result.js_object.webSocket
-            if not socket: raise ValueError('AISStream upgrade rejected')
+            if not socket: raise ValueError('WebSocket upgrade rejected')
             self.socket = socket
             stage = 'compression'
             if not volunteer and 'permessage-deflate' not in (result.headers.get('Sec-WebSocket-Extensions') or ''):
@@ -182,7 +210,7 @@ class Harbor(DurableObject):
             # No await between accepting and sending the subscription.
             if volunteer:
                 boxes = [[s, w, n, e] for w, s, e, n in (h['bbox'] for h in self.active.values())]
-                socket.send(json.dumps({'type': 'subscribe', 'bbox': boxes}))
+                socket.send(json.dumps({'type': 'subscribe', 'bbox': boxes, 'snapshot': True}))
             else:
                 socket.send(json.dumps(subscription(str(self.env.AISSTREAM_API_KEY), stream_harbors())))
             self.connected, self.last_message, self.retry_delay = True, time.time(), 1
@@ -281,6 +309,8 @@ class Harbor(DurableObject):
             return response(dict(status='ready' if ready else 'degraded', provider=self.provider,
                 feed_connected=self.connected, last_success_age_seconds=int(now-last) if last else None,
                 accepted=self.accepted, rejected=self.rejected, received=self.received,
+                **(dict(deferred=self.deferred, pending=len(self.pending), invalid=self.invalid)
+                   if self.provider == 'openwaters' else {}),
                 last_message_age_seconds=int(now-self.last_message) if self.last_message else None,
                 last_feed_error=self.last_feed_error, close_code=self.close_code,
                 checkpoint_age_seconds=int(now-self.last_checkpoint) if self.last_checkpoint else None),
