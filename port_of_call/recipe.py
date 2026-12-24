@@ -6,8 +6,9 @@ from .catalog import served_harbors, verified_harbors
 
 
 FACTS = 'Optional vessel reference facts from <a href="https://www.wikidata.org/">Wikidata</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Not for navigation.'
+WORLD_UPDATE = "<br><br><strong>What's new in v1.1</strong><br>Our previous AIS data provider is shutting down, so Port of Call has switched to Open Waters. As a result, nine ports are currently available. We hope to bring more ports back as coverage improves.<br><br>If your selected port is no longer available, please choose another in the settings."
 BIOS = {
-    'openwaters': 'Contains information from the <a href="https://openwaters.io/ais/">Open Waters AIS volunteer database</a>, available under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Positions filtered and normalized. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. '+FACTS,
+    'openwaters': 'Contains information from the <a href="https://openwaters.io/ais/">Open Waters AIS volunteer database</a>, available under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Positions filtered and normalized. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. '+FACTS+WORLD_UPDATE,
     'aisstream': "See who's coming and going. Observed AIS positions from AISStream; coverage varies. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. See the maintainer's source and license notes. "+FACTS,
     'digitraffic': "See who's coming and going. Observed AIS positions, not port schedules. Source Fintraffic / digitraffic.fi, CC BY 4.0; filtered and normalized. "+FACTS,
 }
