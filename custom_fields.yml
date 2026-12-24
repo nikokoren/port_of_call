@@ -37,5 +37,5 @@
 - keyname: port_facts
   field_type: boolean
   name: Show port facts?
-  description: Show a rotating short port fact beneath the vessel count. Omitted in the smallest half and quadrant views.
+  description: Show a rotating short port fact beneath the port name. Omitted in the smallest half and quadrant views.
   default: false

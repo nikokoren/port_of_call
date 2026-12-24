@@ -1,3 +1,5 @@
+> **Live deployment** · The world service now uses [Open Waters and Digitraffic](openwaters.md). Earlier AISStream checks below are historical. See [production verification](../deploy/world-release.json).
+
 # Release gates
 
 ## Implemented and locally verified

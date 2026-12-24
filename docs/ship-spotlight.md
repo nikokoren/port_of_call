@@ -93,7 +93,7 @@ Overview markers may remain visible for up to 60 minutes, while Spotlight requir
 
 ## Glanceability improvements · 11 November 2026
 
-The port card now reads **N vessels in area · M on map** when decluttering, framing or overlays hide some markers. M is calculated after map projection and Spotlight placement; it counts visible hulls, not the number of labels or the API's forty-marker cap. The fixed harbor camera and heading behavior are preserved, including the existing decorative resting angle when bearing is unavailable.
+The December world release removes the vessel count from the port card. The API retains observation totals.
 
 A Spotlight ship can show a short observed trail. Both storage adapters retain at most twelve real fixes per vessel over thirty minutes, sampled no more often than every two minutes after at least 0.025 nautical miles of movement. Speeds below one knot do not add samples. Gaps over six minutes and jumps beyond a conservative 65-knot envelope reset the trail. No position is interpolated, extrapolated, or presented as an actual previous port. At most 600 recent vessel tracks survive maintenance/checkpointing; history yields to current data under the existing eight-megabyte checkpoint budget. Only the selected ship's small trail enters a display response. Cold starts or insufficient observations simply omit it.
 
@@ -108,4 +108,4 @@ Built-in harbor landmarks use the [reviewed CC0 catalog](landmark-sources.json) 
 A bounded review queue records unresolved destination strings from candidate map markers, grouped by harbor. It keeps thirty-two terms per harbor for seven days, with up to sixty-four distinct vessel identifiers retained internally per term and half-hour deduplication of request frequency. **GET /api/v1/destination-review** exposes only terms and aggregate counts, not identifiers or tracks. Run `python scripts/review_destinations.py` to rank both deployed profiles without an AIS credential. The collector is not self-learning: reviewed additions remain explicit in the dictionary. Local Shift/Local Shifts now read **Activity: Harbor movements**; other reviewed working notes are normalized too.
 
 
-Count labels use one text run so native flex label behavior cannot split the total and visible-count suffix into competing flex items. The divider has an explicit preceding space and the “N on map” suffix stays together on narrow screens. Landmarks use hollow map pins, with each tip anchored to the reviewed coordinate; vessel hull shapes and headings are unchanged.
+Landmarks use hollow map pins, with each tip anchored to the reviewed coordinate; vessel hull shapes and headings are unchanged.

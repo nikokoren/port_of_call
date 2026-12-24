@@ -1,8 +1,8 @@
 # Optional rotating port facts
 
-**Show port facts?** is off by default. When enabled, one short blurb appears below the vessel count. Selection uses shared hourly slots, lengthened to a complete harbor-rotation cycle when necessary so every fact gets a turn. A normal device refresh picks up the change. These are static geography/history/port facts, separate from live traffic.
+**Show port facts?** is off by default. When enabled, one short blurb appears below the port name. Selection uses shared hourly slots, lengthened to a complete harbor-rotation cycle when necessary so every fact gets a turn. A normal device refresh picks up the change. These are static geography/history/port facts, separate from live traffic.
 
-The catalog has 425 facts for 16 harbors. The nine beta harbors use 247 of them. The [December review](facts-december-2026.md) records the changes and remaining citation checks. The [source module](../port_of_call/port_facts.py) retains a reference URL for every text. The API returns one fact with its ID, text and source URL. Rotation requires no extra upstream requests.
+The catalog has 425 facts for 16 harbors. The nine live harbors use 247 of them. The [December review](facts-december-2026.md) records the changes and remaining citation checks. The [source module](../port_of_call/port_facts.py) retains a reference URL for every text. The API returns one fact with its ID, text and source URL. Rotation requires no extra upstream requests.
 
 All four layouts use native labels and clamping. The smallest OG half-horizontal and quadrant layouts omit the blurb using native responsive visibility; larger X versions have room. The port card remains at the bottom-left. Measurements in port facts are plain text. The display preserves the units in the wording regardless of device location. Ship Spotlight separately shows dimensions in metres and speed in knots.
 
