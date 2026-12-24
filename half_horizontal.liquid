@@ -11,7 +11,7 @@
       {% if focus_message %}<span class="w--full label label--small" data-clamp="2">{{ focus_message | escape }}</span>{% endif %}
     </aside>
     <div class="poc__credits text--right label label--small block" data-poc-sources>
-      <span class="map__attribution poc__attribution inline">{% if demo %}DEMO · synthetic data{% elsif port.provider == 'openwaters' %}<a href="{{ attribution.url | escape }}">Open Waters AIS volunteers</a> · <a href="{{ attribution.license | escape }}">ODbL 1.0</a>{% elsif attribution %}<a href="{{ attribution.url | escape }}">Fintraffic / digitraffic.fi</a> · <a href="{{ attribution.license | escape }}">CC BY 4.0</a>{% else %}{{ source | default: 'Source unavailable' | escape }}{% endif %}</span>
+      <span class="map__attribution poc__attribution inline">{% if demo %}DEMO · synthetic data{% elsif port.provider == 'openwaters' %}{% assign credit = volunteer_credit | default: attribution %}<a href="{{ credit.url | escape }}">Open Waters AIS volunteers</a> · <a href="{{ credit.license | escape }}">ODbL 1.0</a>{% elsif attribution %}<a href="{{ attribution.url | escape }}">Fintraffic / digitraffic.fi</a> · <a href="{{ attribution.license | escape }}">CC BY 4.0</a>{% else %}{{ source | default: 'Source unavailable' | escape }}{% endif %}</span>
       <span class="map__attribution poc__attribution inline"><a href="https://www.openstreetmap.org/copyright">©&nbsp;OpenStreetMap contributors</a></span>
     </div>
     </div>

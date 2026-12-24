@@ -53,6 +53,7 @@ class DeploymentGates(unittest.TestCase):
                 deploy_cloudflare.deployment_config('digitraffic')
         with patch.dict(os.environ, {'CLOUDFLARE_ACCOUNT_ID': 'a'*32, 'CLOUDFLARE_API_TOKEN': 'test-only'}, clear=True):
             deploy_cloudflare.deployment_config('digitraffic')
+            deploy_cloudflare.deployment_config('openwaters')
 
     def test_reviewed_ais_deployment_still_requires_secure_source_key(self):
         with tempfile.TemporaryDirectory() as d:
@@ -63,7 +64,7 @@ class DeploymentGates(unittest.TestCase):
                     deploy_cloudflare.deployment_config('aisstream')
 
     def test_only_the_world_deploy_moves_the_primary_release(self):
-        self.assertEqual(deploy_cloudflare.release_files('aisstream'), ['world-release.json', 'release.json'])
+        self.assertEqual(deploy_cloudflare.release_files('openwaters'), ['world-release.json', 'release.json'])
         self.assertEqual(deploy_cloudflare.release_files('digitraffic'), ['finland-release.json'])
 
     def test_validation_waits_only_for_post_restart_freshness(self):

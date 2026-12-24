@@ -15,7 +15,7 @@ from scripts.check_service import check, get
 
 
 def deployment_config(provider):
-    if provider not in ('digitraffic', 'aisstream'): raise ValueError('Unknown provider')
+    if provider not in ('digitraffic', 'aisstream', 'openwaters'): raise ValueError('Unknown provider')
     rights = json.loads((ROOT/'deploy/aisstream-rights.json').read_text())
     if provider == 'aisstream':
         if rights.get('confirmed') is not True or not str(rights.get('reference') or '').startswith('https://'):
@@ -28,7 +28,7 @@ def deployment_config(provider):
 
 # The checked-in settings.yml is the world profile, so only a world deploy may
 # move the primary release (site download and hourly monitor).
-PRIMARY_PROVIDER = 'aisstream'
+PRIMARY_PROVIDER = 'openwaters'
 # The world Worker serves the Finnish ports through a service binding to the
 # Finnish Worker (a direct workers.dev fetch between them is refused).
 FINNISH_WORKER = 'port-of-call'
@@ -57,7 +57,7 @@ def only_catching_up(report):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--provider', choices=['digitraffic', 'aisstream'], default='digitraffic')
+    parser.add_argument('--provider', choices=['digitraffic', 'openwaters'], default='digitraffic')
     args = parser.parse_args()
     deployment_config(args.provider)
     account = os.environ['CLOUDFLARE_ACCOUNT_ID']
@@ -69,14 +69,15 @@ def main():
     if not subdomain or not re.fullmatch('[a-z0-9-]+', subdomain):
         raise ValueError('Create your free workers.dev subdomain in Cloudflare Workers settings first')
     # Keep the original Finnish deployment available for existing installations.
-    worker_name = 'port-of-call-world' if args.provider == 'aisstream' else 'port-of-call'
+    worker_name = 'port-of-call-world' if args.provider == PRIMARY_PROVIDER else 'port-of-call'
     origin = 'https://'+worker_name+'.'+subdomain+'.workers.dev'
     command = ['uv', 'run', 'pywrangler', 'deploy', '--strict', '--durable-objects-code-update-mode', 'immediate',
                '--name', worker_name, '--var', 'PROVIDER:'+args.provider, '--var', 'AISSTREAM_RIGHTS_CONFIRMED:'+str(args.provider=='aisstream').lower()]
     with tempfile.TemporaryDirectory(prefix='poc-secrets-') as tmp:
         secrets = Path(tmp)/'secrets.json'
+        if args.provider == PRIMARY_PROVIDER:
+            command += ['--config', world_config().name, '--var', 'WORLD_RECIPE:true']
         if args.provider == 'aisstream':
-            command += ['--config', world_config().name]
             secrets.write_text(json.dumps({'AISSTREAM_API_KEY': os.environ['AISSTREAM_API_KEY']}))
             secrets.chmod(0o600)
             command += ['--secrets-file', str(secrets)]
@@ -94,7 +95,8 @@ def main():
     deadline = time.monotonic()+300
     while time.monotonic() < deadline:
         try:
-            if get(origin+'/health')[0] == 200: break
+            status,health,_,_ = get(origin+'/health')
+            if status == 200 and health.get('provider') == args.provider: break
         except Exception: pass
         time.sleep(10)
     else: raise ValueError('Worker deployed but feed did not become ready; see the deployment URL and Cloudflare logs')
@@ -105,14 +107,18 @@ def main():
         time.sleep(60)
         report = check(origin, all_framings=True)
     (ROOT/'var/release-check.json').write_text(json.dumps(report, indent=2)+'\n')
-    if not report['passed']: raise ValueError('Live validation failed; production recipe metadata was not promoted')
+    if args.provider == PRIMARY_PROVIDER:
+        catalog = get(origin+'/api/v1/harbors')[1]
+        if not catalog.get('capabilities', {}).get('world_recipe') or not any(row['total'] for row in report['snapshots']):
+            raise ValueError('Production migration or live vessel data missing')
+    if report['provider'] != args.provider or not report['passed']: raise ValueError('Live validation failed; production recipe metadata was not promoted')
     revision = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
-    release = dict(provider=args.provider, origin=origin, status='private-beta', revision=revision, verified_at=report['checked_at'])
+    release = dict(provider=args.provider, origin=origin, status='live', revision=revision, verified_at=report['checked_at'])
     for name in release_files(args.provider):
         (ROOT/'deploy'/name).write_text(json.dumps(release, indent=2)+'\n')
     result_path.write_text(json.dumps(release, indent=2)+'\n')
     subprocess.run(['python', 'scripts/package_recipe.py', '--provider', args.provider, '--origin', origin], cwd=ROOT, check=True)
-    print('Deployed and verified', origin, '; private-beta package ready. No community submission was performed.')
+    print('Deployed and verified', origin, '; production package ready. No community submission was performed.')
 
 
 if __name__ == '__main__':

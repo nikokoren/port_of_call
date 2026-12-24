@@ -35,3 +35,11 @@ def available_selection(chosen, forwarded, local_ready):
     if local_ready:
         return chosen
     return [port for port in chosen if port in forwarded] or chosen
+
+
+def retired_selection(raw, active, former):
+    """Preserve pinned retired ports. Mixed selections keep their active subset."""
+    wanted = set(re.split(r'[\s,]+', raw or ''))
+    if wanted.intersection(active):
+        return []
+    return [key for key in former if key in wanted]

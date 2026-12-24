@@ -2,7 +2,7 @@
 name: Port of Call
 strategy: polling
 polling_verb: get
-# World profile, including Finnish ports. Copy-and-paste guide: docs/copy-paste.md.
+# World profile · Open Waters and Digitraffic.
 polling_url: "https://port-of-call-world.5g5wqr7kzx-466.workers.dev/api/v1/vessels?harbors={{ harbor | join: ',' }}&spotlight={{ ship_spotlight }}&format=map"
 polling_headers: ''
 refresh_interval: 15
@@ -15,7 +15,7 @@ custom_fields:
   - keyname: author_bio
     field_type: author_bio
     name: Port of Call
-    description: See who's coming and going. Observed AIS positions from AISStream; coverage varies. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. See the maintainer's source and license notes. Optional vessel reference facts from <a href="https://www.wikidata.org/">Wikidata</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Not for navigation.
+    description: Contains information from the <a href="https://openwaters.io/ais/">Open Waters AIS volunteer database</a>, available under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Positions filtered and normalized. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. Optional vessel reference facts from <a href="https://www.wikidata.org/">Wikidata</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Not for navigation.
     email_address: isarworks@gmail.com
   - keyname: harbor
     field_type: select
@@ -27,15 +27,8 @@ custom_fields:
       - "Rotterdam, Netherlands": "rotterdam"
       - "Antwerp, Belgium": "antwerp"
       - "Hamburg, Germany": "hamburg"
-      - "Bremerhaven, Germany": "bremerhaven"
-      - "Felixstowe / Harwich, UK": "felixstowe"
       - "Southampton, UK": "southampton"
-      - "Los Angeles / Long Beach, USA": "los-angeles-long-beach"
-      - "New York / New Jersey, USA": "new-york-new-jersey"
-      - "Savannah, USA": "savannah"
-      - "Houston — Ship Channel, USA": "houston"
       - "Seattle — Elliott Bay, USA": "seattle"
-      - "Charleston, USA": "charleston"
       - "Singapore": "singapore"
       - "Helsinki, Finland": "helsinki"
       - "Turku, Finland": "turku"

@@ -1,10 +1,10 @@
-**[Open Waters beta installation guide](docs/openwaters-beta.md)** · Use the separate beta package for testing.
+**[Live recipe and installation](https://nikokoren.github.io/port_of_call/) · [Coverage and data licensing](docs/openwaters.md) · [Separate beta](docs/openwaters-beta.md)**
 
 # Port of Call
 
 **Harbor Arrivals & Departures · See who's coming and going.**
 
-A map-first TRMNL recipe showing **observed AIS positions**, not authoritative port schedules. The primary private-beta catalog now covers **13 major US, European and Singapore harbor areas**. A separate open-data profile retains **Helsinki, Turku and Rauma, Finland**. One shared backend serves every installation; users never need AIS keys.
+Port of Call displays observed vessel positions in nine harbors. Six use the Open Waters volunteer feed. Finland’s three ports use Fintraffic / Digitraffic.
 
 **AIS can be incomplete, delayed and inaccurate. Not for navigation.** A vessel marker is an observation, not proof of an arrival, departure or berth. Hulls point to true heading when available, otherwise course above 0.5 knots; without a usable bearing their orientation is decorative. Solid hulls indicate movement, outlined hulls indicate stopped vessels, and dashed outlines indicate positions older than 30 minutes. Five hull shapes distinguish cargo/tanker, passenger, fishing, other craft and unknown types; an optional full-screen legend explains them. The API total counts distinct vessels with recent reports in the selected observation area near the port, rather than a complete physical port census or the number of visible glyphs.
 
@@ -28,9 +28,9 @@ This is a browser preview with native TRMNL vector tiles and **genuine historica
 
 The Finnish catalog is deliberately limited, not the full reach of its feed: a further live check found reports around Hanko, Kotka, Oulu, Vaasa and Pori. Those candidate areas are not yet reviewed catalog entries.
 
-A [major-harbor AISStream profile](docs/major-ports.md) now has genuine coverage evidence for **13 areas: six European, six US and Singapore**. Shanghai/Yangshan and Busan New Port had zero reports in the 15-minute window and are excluded. Build the private-test profile with `python scripts/package_recipe.py --provider aisstream`; its backend requires a securely bound key. The bounded display-proxy scope is reviewed against AISStream’s current FAQ; this is not a general open-data licence.
+The former AISStream profile is retired. See [coverage and changes for existing users](docs/openwaters.md).
 
-The **Cloudflare Workers Free backend** is deployed, reusing the Python domain code with a SQLite-backed Durable Object per profile. [Setup and free-plan limits](docs/cloudflare.md). GitHub Pages hosts the setup guide and links to the recipe source files, while the collector runs on Cloudflare. The Finnish backend is **deployed and verified** at https://port-of-call.5g5wqr7kzx-466.workers.dev. All eighteen harbor/framing/Spotlight combinations and the first public monitor run passed. A hosted TRMNL import/device test is still pending; no TRMNL account access was provided. The ready-to-copy [recipe settings](settings.yml) use the verified world backend, including Finnish ports, for all sixteen harbors. Use the [copy-and-paste guide](docs/copy-paste.md) to update your private plugin directly from GitHub. New streams need time to receive static/voyage metadata, and an area can show no observations during cold start. [Release gates](docs/release-checklist.md).
+The **Cloudflare Workers Free backend** is deployed, reusing the Python domain code with a SQLite-backed Durable Object per profile. [Setup and free-plan limits](docs/cloudflare.md). GitHub Pages hosts the setup guide and links to the recipe source files, while the collector runs on Cloudflare. The Finnish backend is **deployed and verified** at https://port-of-call.5g5wqr7kzx-466.workers.dev. All eighteen harbor/framing/Spotlight combinations and the first public monitor run passed. A hosted TRMNL import/device test is still pending; no TRMNL account access was provided. The ready-to-copy [recipe settings](settings.yml) use the verified world backend, including Finnish ports, for all nine harbors. Use the [copy-and-paste guide](docs/copy-paste.md) to update your private plugin directly from GitHub. New streams need time to receive static/voyage metadata, and an area can show no observations during cold start. [Release gates](docs/release-checklist.md).
 
 ## Run locally
 
@@ -101,7 +101,7 @@ The pinned preview assets come from the official framework Git commit recorded i
 
 The local default and Finnish alternative use [Fintraffic / Digitraffic](https://www.digitraffic.fi/en/marine-traffic/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Positions are validated, filtered and rounded to about one metre; static metadata is joined by MMSI. Attribution, source and license links are in the recipe and API. Data carries no accuracy or availability warranty. Map data: © OpenStreetMap contributors, ODbL; native TRMNL attribution remains visible.
 
-AISStream's adapter was **live-tested for 15 minutes**, with 12,380 messages and 2,833 distinct per-area vessel observations across 13 areas. Its current FAQ explicitly supports server-side display proxies. The scoped review in `deploy/aisstream-rights.json` enables our temporary latest-value display cache; no general open-data, archive or resale licence is claimed. Its key and reviewed `AISSTREAM_RIGHTS_CONFIRMED=true` gate remain required. [Data evaluation](docs/data-source-evaluation.md) records evidence and exact blockers.
+The earlier AISStream trials are documented in [the migration history](docs/ais-migration.md).
 
 The collector needs persistent storage and ongoing collection. The Cloudflare route uses one Python Worker/SQLite Durable Object, memory ingestion and bounded batch checkpoints to fit published free allowances; the original VM route remains available. No paid plan or automatic paid upgrade is configured. The deployed service passed initial verification; actual free capacity and multi-day reliability still need to be measured. See [Cloudflare setup and quota arithmetic](docs/cloudflare.md). There is no per-user AIS subscription in the default Finnish workflow. Upstream AIS polling stays at 288 shared location fetches/day and 24 metadata fetches/day; optional Finnish Portnet adds at most 24/day, while cached Wikidata has a hard 500-request/day cap, independent of recipe installations. See [architecture](docs/architecture.md), [deployment](docs/deployment.md) and [roadmap](docs/roadmap.md).
 

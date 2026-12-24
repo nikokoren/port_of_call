@@ -99,6 +99,19 @@ def check(origin, *, allow_degraded=False, all_framings=False):
     if status != 200 or data['port']['id'] != ids[-1]: errors.append('Selected harbor not pinned')
     status, data, _, _ = get(origin+'/api/v1/vessels?harbors=&spotlight=false')
     if status != 200 or data['port']['id'] not in rotation: errors.append('Empty selection did not rotate within the catalog')
+    if health['provider'] == 'openwaters' and catalog.get('capabilities', {}).get('world_recipe'):
+        from port_of_call.catalog import served_harbors, verified_harbors
+        if set(rotation) != set(served_harbors('openwaters')):
+            errors.append('Unexpected production catalog')
+        for old in set(verified_harbors('aisstream')) - set(rotation):
+            status, data, size, _ = get(origin+'/api/v1/vessels?harbors='+old+'&format=map')
+            if (status != 200 or data.get('port', {}).get('id') != old or data.get('status') != 'unavailable'
+                    or data.get('vessels') != [] or not data.get('message') or size >= 15000):
+                errors.append('Missing retired port notice: '+old)
+        status, data, _, _ = get(origin+'/api/v1/vessels?harbors=houston,seattle&format=map')
+        if (status != 200 or data.get('port', {}).get('id') != 'seattle' or data.get('attribution')
+                or 'ODbL' not in data.get('volunteer_credit', {}).get('label', '')):
+            errors.append('Mixed selection or legacy credit failed')
     # Harbors this backend forwards to its partner backend (world -> Finnish).
     for harbor in catalog.get('forwarded', []):
         status, data, _, _ = get(origin+'/api/v1/vessels?harbors='+harbor+'&spotlight=false')

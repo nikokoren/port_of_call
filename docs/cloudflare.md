@@ -6,14 +6,14 @@ Cloudflare Workers runs the existing Python validation, snapshot, country/ETA en
 
 1. Create or use a **Workers Free** Cloudflare account. Do not enable Workers Paid or paid add-ons. Set its free `workers.dev` subdomain in Workers settings; no domain purchase is needed.
 2. Create an account-scoped API token with **Workers Scripts Edit** and **Account Settings Read** for that account. Add repository secrets **CLOUDFLARE_API_TOKEN** and **CLOUDFLARE_ACCOUNT_ID** in `nikokoren/port_of_call`. Never put credentials in chat, Liquid, a polling URL or Git.
-3. The existing **AISSTREAM_API** repository secret is reused by the deployment runner only for an approved AISStream deployment. It is not extracted here. It becomes the Worker secret `AISSTREAM_API_KEY`; the Cloudflare administration token is never sent to the Worker.
-4. AISStream’s 6 November FAQ review and bounded display-proxy scope are recorded in `deploy/aisstream-rights.json`. The deployment gate permits that scope, not raw/archive redistribution; re-review before widening it. See [source evaluation](data-source-evaluation.md#6-november-current-aisstream-display-proxy-guidance). The Finnish provider requires no AIS account.
+3. Production uses the free anonymous Open Waters stream. No AISStream key or personal token is required. See [source licenses and operational notes](openwaters.md).
+
 
 ## Deploy
 
-Run **Actions → Deploy Cloudflare backend → Run workflow**, on `main`. Choose `digitraffic` initially, or `aisstream` after its permission record is complete. The workflow tests the shared code, stages only production modules, deploys the Worker and its initial SQLite migration, then waits up to five minutes for real feed readiness. It runs all harbor/framing/Spotlight contract probes before promoting the origin.
+Run **Actions → Deploy Cloudflare backend → Run workflow** on main. Choose openwaters for the existing world hostname. Choose digitraffic only to deploy the Finnish service.
 
-The Finnish Worker is `port-of-call`; the separate AISStream Worker is `port-of-call-world`, preserving existing Finnish installations. On success it records that profile’s verified origin in `deploy/finland-release.json` or `deploy/world-release.json`, and promotes it in `deploy/release.json`, produces a six-file plugin ZIP with that origin and the matching provider dropdown, and refreshes Pages downloads. The backend is a **private beta**, not an automatic community submission. The workflow never upgrades the hosting plan.
+The Finnish Worker is `port-of-call`; the separate Open Waters Worker is `port-of-call-world`, preserving existing Finnish installations. On success it records that profile’s verified origin in `deploy/finland-release.json` or `deploy/world-release.json`, and promotes it in `deploy/release.json`, produces a six-file plugin ZIP with that origin and the matching provider dropdown, and refreshes Pages downloads. The backend is a **private beta**, not an automatic community submission. The workflow never upgrades the hosting plan.
 
 If deployment succeeded but validation failed, the workflow retains the public URL in its aggregate result artifact without promoting the recipe. Inspect Cloudflare logs and repeat the probe after fixing the cause. No key or raw vessel dataset belongs in artifacts. If repository protections prevent the bot from updating `deploy/release.json`, apply the verified artifact's origin/provider/revision through a normal reviewed commit and rebuild the site.
 

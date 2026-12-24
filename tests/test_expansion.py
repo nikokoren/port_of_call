@@ -138,9 +138,10 @@ class ShippedSettings(unittest.TestCase):
         text=Path('settings.yml').read_text()
         world=json.loads(Path('deploy/world-release.json').read_text())
         # Packaging the template for its own profile changes nothing: menu, credit and origin are in sync.
-        self.assertEqual(release_settings(text,'aisstream',origin=world['origin']),text)
+        self.assertEqual(release_settings(text,'openwaters',origin=world['origin']),text)
         self.assertIn('polling_url: "'+world['origin']+'/api/v1/vessels?harbors=',text)
-        for h in verified_harbors('aisstream').values():self.assertIn(': "'+h['id']+'"',text)
+        self.assertNotIn('houston',text)
+        for h in verified_harbors('openwaters').values():self.assertIn(': "'+h['id']+'"',text)
         self.assertIn('"Singapore": "singapore"',text)
     def test_finnish_profile_gets_its_own_ports_credit_and_origin(self):
         finland=json.loads(Path('deploy/finland-release.json').read_text())

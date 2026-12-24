@@ -7,20 +7,20 @@ from .catalog import served_harbors, verified_harbors
 
 FACTS = 'Optional vessel reference facts from <a href="https://www.wikidata.org/">Wikidata</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>). Not for navigation.'
 BIOS = {
-    'openwaters': 'Beta · Contains information from the <a href="https://openwaters.io/ais/">Open Waters AIS volunteer database</a>, available under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Positions filtered and normalized. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. '+FACTS,
+    'openwaters': 'Contains information from the <a href="https://openwaters.io/ais/">Open Waters AIS volunteer database</a>, available under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Positions filtered and normalized. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. '+FACTS,
     'aisstream': "See who's coming and going. Observed AIS positions from AISStream; coverage varies. Finnish ports from Fintraffic / digitraffic.fi, CC BY 4.0. See the maintainer's source and license notes. "+FACTS,
     'digitraffic': "See who's coming and going. Observed AIS positions, not port schedules. Source Fintraffic / digitraffic.fi, CC BY 4.0; filtered and normalized. "+FACTS,
 }
 
 
 COMMENTS = {
-    'openwaters': '# Private beta · Open Waters and Digitraffic.\n',
+    'openwaters': '# World profile · Open Waters and Digitraffic.\n',
     'aisstream': '# World profile, including Finnish ports. Copy-and-paste guide: docs/copy-paste.md.\n',
     'digitraffic': '# Finnish profile (Fintraffic / Digitraffic backend).\n',
 }
 
 
-def release_settings(text, provider='digitraffic', *, origin=None, registry=None):
+def release_settings(text, provider='digitraffic', *, origin=None, registry=None, beta=False):
     if not verified_harbors(provider,registry): raise ValueError('No verified harbors for '+provider+'; candidate ports cannot be packaged')
     # The menu lists every harbor the backend serves, including forwarded ones.
     harbors=list(served_harbors(provider,registry).values())
@@ -45,7 +45,7 @@ def release_settings(text, provider='digitraffic', *, origin=None, registry=None
         text,n=re.subn(r'(?m)^polling_url: ("?)https://[^/\s"]+/api/v1/',
                        lambda m:'polling_url: '+m.group(1)+origin.rstrip('/')+'/api/v1/',text,count=1)
         if n!=1: raise ValueError('Polling URL not found')
-    if provider == 'openwaters':
-        if not origin: raise ValueError('Beta origin required')
+    if beta:
+        if provider != 'openwaters' or not origin: raise ValueError('Beta origin required')
         text = text.replace('name: Port of Call\n', 'name: Port of Call Beta\n', 1)
     return text

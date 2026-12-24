@@ -238,3 +238,15 @@ test('all beta layouts credit the volunteer database independently of Finland',a
   assert.doesNotMatch(html,/Fintraffic/);
  }
 });
+
+test('world credit links work alongside old installations',async()=>{
+ const data=structuredClone(fixture);
+ data.port.provider='openwaters';
+ delete data.attribution;
+ data.volunteer_credit={url:'https://openwaters.io/ais/',license:'https://opendatacommons.org/licenses/odbl/1-0/'};
+ for(const layout of layouts){
+  const html=await render(layout,data,{});
+  for(const link of Object.values(data.volunteer_credit))assert.ok(html.includes('href="'+link+'"'));
+  assert.doesNotMatch(html,/Fintraffic/);
+ }
+});

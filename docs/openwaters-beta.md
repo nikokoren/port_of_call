@@ -1,8 +1,8 @@
 # Port of Call Beta
 
-Install as a **new private TRMNL plugin**. Keep the existing Port of Call plugin and its settings for rollback. Use the six-file ZIP from the successful **Open Waters TRMNL beta** workflow artifact, or run `python scripts/package_recipe.py --provider openwaters` on this branch to build `dist/port-of-call-beta.zip`.
+Install as a **new private TRMNL plugin**. Keep the existing Port of Call plugin and its settings for rollback. Use the six-file ZIP from the successful **Open Waters TRMNL beta** workflow artifact, or run `python scripts/package_recipe.py --provider openwaters --beta` on this branch to build `dist/port-of-call-beta.zip`.
 
-For manual setup, copy the polling URL and options from `dist/beta-settings.yml`, paste `dist/beta-fields.yml` into Custom Fields, and copy Shared and the four Liquid templates from this branch. Use GET every 15 minutes with framework 3.4.4 and no screen padding. The root settings and custom fields remain the production profile.
+For manual setup, copy the polling URL and options from `dist/beta-settings.yml`, paste `dist/beta-fields.yml` into Custom Fields, and copy Shared and the four Liquid templates from this branch. Use GET every 15 minutes with framework 3.4.4 and no screen padding. The root settings and custom fields use the production URL. On the original beta branch the packaging command does not need the --beta flag.
 
 For the location priority and typography updates, replace only **Shared** with [shared.liquid](../shared.liquid) and enable **Show port facts**. The vessel count is removed in every layout. TRMNL X uses 21px ship names and landmarks with 16px destinations. OG sizes stay the same. The map reserves the named place and its connector before positioning Spotlight and ordinary ship labels. Ship names can move farther away or be omitted. On a tight map the overview can replace Spotlight. Exact hull locations, fixed controls and the harbor camera remain protected. A point outside the frame or directly under a hull can still be hidden.
 

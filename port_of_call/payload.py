@@ -36,3 +36,10 @@ def encode_snapshot(payload, *, map_mode=False):
         payload['omitted'] = payload['total']-payload['shown']
         body = encode()
     return body
+
+
+def world_credit(payload):
+    """Pre-migration TRMNL layouts assume any attribution object is Fintraffic."""
+    if payload['port']['provider'] == 'openwaters' and payload.get('attribution'):
+        payload['volunteer_credit'] = payload.pop('attribution')
+        payload['source'] = 'Open Waters AIS volunteers · ODbL 1.0'

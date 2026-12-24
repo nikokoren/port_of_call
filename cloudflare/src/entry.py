@@ -14,9 +14,9 @@ from port_of_call.catalog import FORWARDED, verified_harbors, stream_harbors, su
 from port_of_call.enrichment import Enricher, HEADERS
 from port_of_call.memory_store import MemoryStore
 from port_of_call.model import DEFAULT_SCALE, contains, epoch
-from port_of_call.rotation import available_selection, parse_selection, rotate
+from port_of_call.rotation import available_selection, parse_selection, retired_selection, rotate
 from port_of_call.snapshot import snapshot
-from port_of_call.payload import encode_snapshot
+from port_of_call.payload import encode_snapshot, world_credit
 from transport import FetchSession
 
 TTL, CHECKPOINT_SECONDS, CHUNK_SIZE = 3600, 300, 120_000
@@ -58,6 +58,8 @@ class Harbor(DurableObject):
         super().__init__(ctx, env)
         self.provider = str(env.PROVIDER)
         self.active = verified_harbors(self.provider)
+        self.world = self.provider == 'openwaters' and str(getattr(env, 'WORLD_RECIPE', '')) == 'true'
+        self.former = verified_harbors('aisstream') if self.world else {}
         # Harbors this backend serves by asking another backend (the world
         # backend forwards the Finnish ports to the Finnish Worker), only when
         # the service binding is configured.
@@ -316,16 +318,20 @@ class Harbor(DurableObject):
                 checkpoint_age_seconds=int(now-self.last_checkpoint) if self.last_checkpoint else None),
                 200 if ready else 503, **{'Cache-Control': 'no-store'})
         if path == '/api/v1/harbors':
-            return response({'harbors': list(self.active.values()), 'forwarded': list(self.forwarded),'capabilities':{'compact_map':True,'map_candidate_limit':80,'device_cameras':True}},
+            return response({'harbors': list(self.active.values()), 'forwarded': list(self.forwarded),'capabilities':{'world_recipe':self.world,'compact_map':True,'map_candidate_limit':80,'device_cameras':True}},
                             **{'Cache-Control': 'public, max-age=3600'})
         if path == '/api/v1/destination-review':
             from port_of_call.destination_review import report
             return response(report(self.store,now), **{'Cache-Control':'public, max-age=1800'})
         parts = path.strip('/').split('/')
         query = parse_qs(urlparse(request.url).query, keep_blank_values=True)
+        retired = []
         if path == '/api/v1/vessels':
             # Recipe endpoint: zero, one or several harbors; several rotate per refresh.
-            chosen = parse_selection(query.get('harbors', [''])[0], {**self.active, **self.forwarded})
+            raw = query.get('harbors', [''])[0]
+            active = {**self.active, **self.forwarded}
+            retired = retired_selection(raw, active, self.former)
+            chosen = parse_selection(raw, active)
             last = float(self.store.state('last_success') or 0)
             chosen = available_selection(chosen, self.forwarded, bool(last and now-last < TTL))
             harbor = rotate(chosen, now)
@@ -349,6 +355,13 @@ class Harbor(DurableObject):
         while len(self.clients) > 4096: self.clients.popitem(last=False)
         if count > 120: return response({'error': 'Too many requests'}, 429, **{'Retry-After': '60'})
         focus = raw_focus in ('true', 'on', 'yes', '1')
+        if retired:
+            # Empty store prevents any AISStream history from reaching the response.
+            port = dict(self.former[rotate(retired, now)], provider='unavailable', verified=False)
+            data = snapshot(MemoryStore(), port, now, scale=scale, map_mode=map_mode)
+            data.update(status='unavailable', message='Coverage paused. Choose another harbor in settings.',
+                        source='No AIS coverage', attribution=None, port_fact=None, landmarks=[])
+            return response(encode_snapshot(data, map_mode=map_mode), **{'Cache-Control': 'public, max-age=30'})
         fact_period = max(3600, len(chosen)*900)
         if harbor in self.forwarded:
             body = await self.forward(harbor, scale, focus, fact_period,map_mode)
@@ -365,6 +378,7 @@ class Harbor(DurableObject):
             payload = snapshot(self.store, self.active[harbor], now, scale=scale, spotlight=focus, fact_period=fact_period,map_mode=map_mode)
             self.enricher.enqueue(payload.get('focus'))
             self.enricher.enqueue_ports(payload.pop('unresolved_ports', []))
+            if self.world: world_credit(payload)
             self.cache[key] = encode_snapshot(payload,map_mode=map_mode)
         body = self.cache[key]
         etag = '"'+hashlib.sha256(body.encode()).hexdigest()[:24]+'"'

@@ -25,7 +25,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.repository == 'nikokoren/port_of_call' && github.ref == 'refs/heads/main'
+    if: github.repository == 'nikokoren/port_of_call' && github.ref == 'refs/heads/main' && (github.event_name != 'push' || !contains(github.event.head_commit.message, '[world-cutover]') || github.workflow == 'Deploy Cloudflare backend')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

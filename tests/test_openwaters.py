@@ -65,3 +65,28 @@ class OpenWatersBeta(unittest.TestCase):
         data = snapshot(store, ports['rotterdam'], now, scale='wider')
         self.assertEqual(data['vessels'][0]['name'], 'TEST')
         self.assertIn('ODbL', data['attribution']['label'])
+
+
+class WorldMigration(unittest.TestCase):
+    def test_retired_pins_and_mixed_rotation(self):
+        from port_of_call.catalog import verified_harbors, served_harbors
+        from port_of_call.rotation import retired_selection, parse_selection
+        active, former = served_harbors('openwaters'), verified_harbors('aisstream')
+        paused = set(former) - set(active)
+        self.assertEqual(len(paused), 7)
+        for key in paused:
+            self.assertEqual(retired_selection(key, active, former), [key])
+            for retained in ('helsinki', 'seattle'):
+                mixed = key+','+retained
+                self.assertEqual(retired_selection(mixed, active, former), [])
+                self.assertEqual(parse_selection(mixed, active), [retained])
+        self.assertEqual(retired_selection('', active, former), [])
+        self.assertEqual(len(parse_selection('', active)), 9)
+
+    def test_old_layouts_get_correct_source_and_license(self):
+        from port_of_call.payload import world_credit
+        data = dict(port=dict(provider='openwaters'), attribution=dict(label='ODbL'))
+        world_credit(data)
+        self.assertNotIn('attribution', data)
+        self.assertIn('Open Waters', data['source'])
+        self.assertEqual(data['volunteer_credit']['label'], 'ODbL')

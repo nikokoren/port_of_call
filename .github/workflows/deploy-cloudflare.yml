@@ -1,12 +1,15 @@
 name: Deploy Cloudflare backend
 on:
+  push:
+    branches: [main]
+    paths: [deploy/world-provider.txt]
   workflow_dispatch:
     inputs:
       provider:
-        description: Feed to deploy (AISStream requires documented public-use permission)
+        description: Feed to deploy
         type: choice
-        options: [digitraffic, aisstream]
-        default: digitraffic
+        options: [digitraffic, openwaters]
+        default: openwaters
 permissions:
   contents: write
   pages: write
@@ -36,12 +39,14 @@ jobs:
       - run: npm ci && uv sync --frozen
         working-directory: cloudflare
       - run: python scripts/prepare_cloudflare.py
+      - name: Verify the selected world feed
+        if: github.event_name == 'push'
+        run: grep -qx openwaters deploy/world-provider.txt
       - name: Deploy and verify real feed
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          AISSTREAM_API_KEY: ${{ secrets.AISSTREAM_API }}
-          DEPLOY_PROVIDER: ${{ inputs.provider }}
+          DEPLOY_PROVIDER: ${{ inputs.provider || 'openwaters' }}
         run: python scripts/deploy_cloudflare.py --provider "$DEPLOY_PROVIDER"
       - name: Record verified public origin for monitoring and downloads
         run: |
@@ -49,7 +54,7 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add deploy/release.json deploy/*-release.json
           if ! git diff --cached --quiet; then
-            git commit -m "Record verified Cloudflare private-beta origin"
+            git commit -m "Record verified Cloudflare production origin"
             # Another deploy (the other profile) may have recorded its origin
             # since this run checked out main; replay this record on top of it.
             for attempt in 1 2 3; do
@@ -61,7 +66,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cloudflare-private-beta
+          name: cloudflare-production
           path: |
             dist/*.zip
             var/deployment-result.json
