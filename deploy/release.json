@@ -1,7 +1,7 @@
 {
-  "provider": "aisstream",
+  "provider": "openwaters",
   "origin": "https://port-of-call-world.5g5wqr7kzx-466.workers.dev",
-  "status": "private-beta",
-  "revision": "55e84a71c94f73bc7a48a6ce7001767588f3057e",
-  "verified_at": "2026-11-12T13:19:53.525528+00:00"
+  "status": "live",
+  "revision": "eb4f390d1e95a4459b05afcd116e7b137945f1c3",
+  "verified_at": "2026-12-24T11:51:45.760800+00:00"
 }
