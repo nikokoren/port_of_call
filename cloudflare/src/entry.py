@@ -201,15 +201,12 @@ class Harbor(DurableObject):
             self.socket = socket
             stage = 'compression'
             if not volunteer and 'permessage-deflate' not in (result.headers.get('Sec-WebSocket-Extensions') or ''):
-                raise ValueError('AISStream compression was not negotiated')
+                raise ValueError('Compression was not negotiated')
             stage = 'subscribe'
             self.proxies = [create_proxy(self.receive), create_proxy(self.disconnect), create_proxy(self.disconnect)]
             for name, callback in zip(('message', 'close', 'error'), self.proxies): socket.addEventListener(name, callback)
-            # Explicitly request ArrayBuffer frames: current Workers runtimes
-            # can default to Blob, which TextDecoder.decode cannot consume.
             socket.binaryType = 'arraybuffer'
             socket.accept()
-            # No await between accepting and sending the subscription.
             if volunteer:
                 boxes = [[s, w, n, e] for w, s, e, n in (h['bbox'] for h in self.active.values())]
                 socket.send(json.dumps({'type': 'subscribe', 'bbox': boxes, 'snapshot': True}))
@@ -265,8 +262,6 @@ class Harbor(DurableObject):
             self.last_maintenance = now
             self.store.prune(time.time(), TTL)
             await self.enricher.portnet(self.session)
-            # A polling object may be evicted while idle. Reconstruct optional
-            # work from durable subjects rather than relying on an in-memory queue.
             for port in self.active.values():
                 if self.store.current_focus(port['id']):
                     self.enricher.enqueue(snapshot(self.store, port, time.time(), spotlight=True).get('focus'))
@@ -327,7 +322,6 @@ class Harbor(DurableObject):
         query = parse_qs(urlparse(request.url).query, keep_blank_values=True)
         retired = []
         if path == '/api/v1/vessels':
-            # Recipe endpoint: zero, one or several harbors; several rotate per refresh.
             raw = query.get('harbors', [''])[0]
             active = {**self.active, **self.forwarded}
             retired = retired_selection(raw, active, self.former)
@@ -356,7 +350,6 @@ class Harbor(DurableObject):
         if count > 120: return response({'error': 'Too many requests'}, 429, **{'Retry-After': '60'})
         focus = raw_focus in ('true', 'on', 'yes', '1')
         if retired:
-            # Empty store prevents any AISStream history from reaching the response.
             port = dict(self.former[rotate(retired, now)], provider='unavailable', verified=False)
             data = snapshot(MemoryStore(), port, now, scale=scale, map_mode=map_mode)
             data.update(status='unavailable', message='Coverage paused. Choose another harbor in settings.',
@@ -367,8 +360,6 @@ class Harbor(DurableObject):
             body = await self.forward(harbor, scale, focus, fact_period,map_mode)
             if body is not None:
                 return response(body, **{'Cache-Control': 'public, max-age=30'})
-            # The partner is unavailable: keep rotating through this backend's
-            # own harbors when the selection has any, else report the outage.
             own = [k for k in chosen if k in self.active]
             if not own: return response({'error': 'Harbor feed unavailable'}, 503, **{'Cache-Control': 'no-store'})
             harbor = rotate(own, now)
@@ -388,7 +379,8 @@ class Harbor(DurableObject):
 
 
 class Default(WorkerEntrypoint):
-    def stub(self): return self.env.HARBOR.get(self.env.HARBOR.idFromName('shared-v1'))
+    def stub(self, name='shared-v1'):
+        return self.env.HARBOR.get(self.env.HARBOR.idFromName(name))
 
     async def fetch(self, request):
         if request.method not in ('GET', 'HEAD'): return response({'error': 'Method not allowed'}, 405)
@@ -396,6 +388,15 @@ class Default(WorkerEntrypoint):
         if path == '/':
             return response({'name': 'Port of Call', 'catalog': '/api/v1/harbors', 'vessels': '/api/v1/vessels?harbors=', 'health': '/health',
                              'source': 'https://github.com/nikokoren/port_of_call', 'notice': 'AIS is incomplete and delayed. Not for navigation.'})
+        if path == '/_diagnostic/fresh':
+            try:
+                fresh = self.stub('diagnostic-fresh-20270101')
+                catalog = await fresh.fetch(Request('https://collector.internal/api/v1/harbors'))
+                health = await fresh.fetch(Request('https://collector.internal/health'))
+                return response({'catalog_status': catalog.status, 'health_status': health.status,
+                                 'health': json.loads(await health.text())}, **{'Cache-Control': 'no-store'})
+            except Exception as exc:
+                return response({'error': type(exc).__name__}, 503, **{'Cache-Control': 'no-store'})
         if path not in ('/health', '/api/v1/vessels', '/api/v1/destination-review') and not path.startswith('/api/v1/harbors'): return response({'error': 'Not found'}, 404)
         cache = getattr(caches, 'default')
         if path.endswith('/vessels'):
