@@ -388,7 +388,7 @@ class Probe(DurableObject):
 
 class Default(WorkerEntrypoint):
     def stub(self, name='shared-v1'):
-        return self.env.HARBOR.get(self.env.HARBOR.idFromName(name))
+        return self.env.HARBOR.getByName(name)
 
     async def fetch(self, request):
         if request.method not in ('GET', 'HEAD'): return response({'error': 'Method not allowed'}, 405)
@@ -398,7 +398,7 @@ class Default(WorkerEntrypoint):
                              'source': 'https://github.com/nikokoren/port_of_call', 'notice': 'AIS is incomplete and delayed. Not for navigation.'})
         if path == '/_diagnostic/platform':
             try:
-                probe = self.env.PROBE.get(self.env.PROBE.idFromName('platform-probe-20270101'))
+                probe = self.env.PROBE.getByName('platform-probe-20270101')
                 result = await probe.fetch('https://probe.internal/')
                 return response({'probe_status': result.status, 'probe_body': await result.text()},
                                 **{'Cache-Control': 'no-store'})
