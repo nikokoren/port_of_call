@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   probe:
-    if: github.event.workflow_run.head_sha == '3946a91e5a8e00d25b5d2c53ea36bd429ce23065'
+    if: contains(fromJSON('["3f5b419798832d22933497072f610e949ac82798","3946a91e5a8e00d25b5d2c53ea36bd429ce23065"]'), github.event.workflow_run.head_sha)
     runs-on: ubuntu-latest
     steps:
       - name: Probe minimal Durable Object and fresh Harbor instance
