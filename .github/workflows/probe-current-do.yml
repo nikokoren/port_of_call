@@ -1,0 +1,19 @@
+name: Probe current Durable Object
+on:
+  push:
+    branches: [main]
+    paths: [deploy/probe-current.txt]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe minimal Durable Object and fresh Harbor instance
+        run: |
+          for path in _diagnostic/platform _diagnostic/fresh; do
+            echo "=== $path ==="
+            curl --silent --show-error --max-time 60 \
+              -w '\nHTTP %{http_code}\n' \
+              "https://port-of-call-world.5g5wqr7kzx-466.workers.dev/$path" || true
+          done
