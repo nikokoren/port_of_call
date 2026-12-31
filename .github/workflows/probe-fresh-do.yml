@@ -1,15 +1,21 @@
 name: Probe fresh Durable Object
 on:
-  push:
+  workflow_run:
+    workflows: ["Deploy Cloudflare backend"]
+    types: [completed]
     branches: [main]
-    paths: [deploy/diagnostic-trigger.txt]
 permissions:
   contents: read
 jobs:
   probe:
+    if: github.event.workflow_run.head_sha == '3f5b419798832d22933497072f610e949ac82798'
     runs-on: ubuntu-latest
     steps:
-      - name: Probe isolated Durable Object
+      - name: Probe minimal Durable Object and fresh Harbor instance
         run: |
-          curl --silent --show-error --fail-with-body --max-time 60 \
-            https://port-of-call-world.5g5wqr7kzx-466.workers.dev/_diagnostic/fresh
+          for path in _diagnostic/platform _diagnostic/fresh; do
+            echo "=== $path ==="
+            curl --silent --show-error --max-time 60 \
+              -w '\nHTTP %{http_code}\n' \
+              "https://port-of-call-world.5g5wqr7kzx-466.workers.dev/$path" || true
+          done
