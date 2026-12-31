@@ -10,8 +10,14 @@
     "AISSTREAM_RIGHTS_CONFIRMED": "false"
   },
   "durable_objects": {
-    "bindings": [{"name": "HARBOR", "class_name": "Harbor"}]
+    "bindings": [
+      {"name": "HARBOR", "class_name": "Harbor"},
+      {"name": "PROBE", "class_name": "Probe"}
+    ]
   },
-  "migrations": [{"tag": "v1", "new_sqlite_classes": ["Harbor"]}],
-  "observability": {"enabled": false}
+  "migrations": [
+    {"tag": "v1", "new_sqlite_classes": ["Harbor"]},
+    {"tag": "v2", "new_sqlite_classes": ["Probe"]}
+  ],
+  "observability": {"enabled": true}
 }
