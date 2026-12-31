@@ -382,7 +382,7 @@ class Probe(DurableObject):
     def __init__(self, ctx, env):
         super().__init__(ctx, env)
 
-    async def fetch(self, request):
+    def fetch(self, request):
         return response({'ok': True, 'provider': str(self.env.PROVIDER)})
 
 
@@ -399,7 +399,7 @@ class Default(WorkerEntrypoint):
         if path == '/_diagnostic/platform':
             try:
                 probe = self.env.PROBE.get(self.env.PROBE.idFromName('platform-probe-20270101'))
-                result = await probe.fetch(Request('https://probe.internal/'))
+                result = await probe.fetch('https://probe.internal/')
                 return response({'probe_status': result.status, 'probe_body': await result.text()},
                                 **{'Cache-Control': 'no-store'})
             except Exception as exc:
@@ -407,8 +407,8 @@ class Default(WorkerEntrypoint):
         if path == '/_diagnostic/fresh':
             try:
                 fresh = self.stub('diagnostic-fresh-20270101')
-                catalog = await fresh.fetch(Request('https://collector.internal/api/v1/harbors'))
-                health = await fresh.fetch(Request('https://collector.internal/health'))
+                catalog = await fresh.fetch('https://collector.internal/api/v1/harbors')
+                health = await fresh.fetch('https://collector.internal/health')
                 return response({'catalog_status': catalog.status, 'health_status': health.status,
                                  'health': json.loads(await health.text())}, **{'Cache-Control': 'no-store'})
             except Exception as exc:
