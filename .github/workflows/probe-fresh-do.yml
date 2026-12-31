@@ -1,0 +1,15 @@
+name: Probe fresh Durable Object
+on:
+  push:
+    branches: [main]
+    paths: [deploy/diagnostic-trigger.txt]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe isolated Durable Object
+        run: |
+          curl --silent --show-error --fail-with-body --max-time 60 \
+            https://port-of-call-world.5g5wqr7kzx-466.workers.dev/_diagnostic/fresh
