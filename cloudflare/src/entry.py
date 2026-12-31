@@ -289,6 +289,9 @@ class Harbor(DurableObject):
             print('partner_unavailable', type(exc).__name__)
             return None
 
+    async def diagnostic_ping(self):
+        return {'ok': True, 'provider': self.provider, 'active_harbors': len(self.active)}
+
     async def fetch(self, request):
         if not self.allowed: return response({'error': 'Provider configuration or public-use permission missing'}, 503)
         now = time.time()
@@ -382,6 +385,9 @@ class Probe(DurableObject):
     def __init__(self, ctx, env):
         super().__init__(ctx, env)
 
+    async def ping(self):
+        return {'ok': True, 'provider': str(self.env.PROVIDER)}
+
     def fetch(self, request):
         return response({'ok': True, 'provider': str(self.env.PROVIDER)})
 
@@ -397,22 +403,25 @@ class Default(WorkerEntrypoint):
             return response({'name': 'Port of Call', 'catalog': '/api/v1/harbors', 'vessels': '/api/v1/vessels?harbors=', 'health': '/health',
                              'source': 'https://github.com/nikokoren/port_of_call', 'notice': 'AIS is incomplete and delayed. Not for navigation.'})
         if path == '/_diagnostic/platform':
+            probe = self.env.PROBE.getByName('platform-probe-20270101')
+            try: ping = await probe.ping()
+            except Exception as exc: ping = {'error': type(exc).__name__}
             try:
-                probe = self.env.PROBE.getByName('platform-probe-20270101')
                 result = await probe.fetch('https://probe.internal/')
-                return response({'probe_status': result.status, 'probe_body': await result.text()},
-                                **{'Cache-Control': 'no-store'})
+                fetch_result = {'status': result.status, 'body': await result.text()}
             except Exception as exc:
-                return response({'error': type(exc).__name__}, 503, **{'Cache-Control': 'no-store'})
+                fetch_result = {'error': type(exc).__name__}
+            return response({'ping': ping, 'fetch': fetch_result}, **{'Cache-Control': 'no-store'})
         if path == '/_diagnostic/fresh':
+            fresh = self.stub('diagnostic-fresh-20270101')
+            try: ping = await fresh.diagnostic_ping()
+            except Exception as exc: ping = {'error': type(exc).__name__}
             try:
-                fresh = self.stub('diagnostic-fresh-20270101')
                 catalog = await fresh.fetch('https://collector.internal/api/v1/harbors')
-                health = await fresh.fetch('https://collector.internal/health')
-                return response({'catalog_status': catalog.status, 'health_status': health.status,
-                                 'health': json.loads(await health.text())}, **{'Cache-Control': 'no-store'})
+                fetch_result = {'catalog_status': catalog.status, 'catalog': json.loads(await catalog.text())}
             except Exception as exc:
-                return response({'error': type(exc).__name__}, 503, **{'Cache-Control': 'no-store'})
+                fetch_result = {'error': type(exc).__name__}
+            return response({'ping': ping, 'fetch': fetch_result}, **{'Cache-Control': 'no-store'})
         if path not in ('/health', '/api/v1/vessels', '/api/v1/destination-review') and not path.startswith('/api/v1/harbors'): return response({'error': 'Not found'}, 404)
         cache = getattr(caches, 'default')
         if path.endswith('/vessels'):
