@@ -11,13 +11,13 @@
   },
   "durable_objects": {
     "bindings": [
-      {"name": "HARBOR", "class_name": "Harbor"},
-      {"name": "PROBE", "class_name": "Probe"}
+      {"name": "HARBOR", "class_name": "Harbor"}
     ]
   },
   "migrations": [
     {"tag": "v1", "new_sqlite_classes": ["Harbor"]},
-    {"tag": "v2", "new_sqlite_classes": ["Probe"]}
+    {"tag": "v2", "new_sqlite_classes": ["Probe"]},
+    {"tag": "v3", "deleted_classes": ["Probe"]}
   ],
   "observability": {"enabled": true}
 }
