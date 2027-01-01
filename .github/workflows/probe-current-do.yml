@@ -24,3 +24,5 @@ jobs:
           echo "=== Finnish worker ==="
           curl --silent --show-error --max-time 60 -w '\nHTTP %{http_code}\n' \
             https://port-of-call.5g5wqr7kzx-466.workers.dev/health || true
+          echo "=== Full production contract ==="
+          python scripts/check_service.py https://port-of-call-world.5g5wqr7kzx-466.workers.dev --all-framings
