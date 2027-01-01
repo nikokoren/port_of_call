@@ -16,7 +16,11 @@ jobs:
             https://port-of-call-world.5g5wqr7kzx-466.workers.dev/_diagnostic/fresh \
             https://port-of-call-world.5g5wqr7kzx-466.workers.dev/health \
             https://port-of-call-world.5g5wqr7kzx-466.workers.dev/api/v1/harbors \
-            https://port-of-call.5g5wqr7kzx-466.workers.dev/health; do
+            'https://port-of-call-world.5g5wqr7kzx-466.workers.dev/api/v1/harbors/rotterdam/vessels?scale=harbor&spotlight=false' \
+            'https://port-of-call-world.5g5wqr7kzx-466.workers.dev/api/v1/vessels?harbors=rotterdam&spotlight=false'; do
             echo "=== $url ==="
             curl --silent --show-error --max-time 60 -w '\nHTTP %{http_code}\n' "$url" || true
           done
+          echo "=== Finnish worker ==="
+          curl --silent --show-error --max-time 60 -w '\nHTTP %{http_code}\n' \
+            https://port-of-call.5g5wqr7kzx-466.workers.dev/health || true
