@@ -290,7 +290,8 @@ class Harbor(DurableObject):
             return None
 
     async def diagnostic_ping(self):
-        return {'ok': True, 'provider': self.provider, 'active_harbors': len(self.active)}
+        print('harbor_ping_entered')
+        return 'pong'
 
     async def fetch(self, request):
         if not self.allowed: return response({'error': 'Provider configuration or public-use permission missing'}, 503)
@@ -383,13 +384,16 @@ class Harbor(DurableObject):
 
 class Probe(DurableObject):
     def __init__(self, ctx, env):
+        print('probe_init_start')
         super().__init__(ctx, env)
+        print('probe_init_done')
 
     async def ping(self):
-        return {'ok': True, 'provider': str(self.env.PROVIDER)}
+        print('probe_ping_entered')
+        return 'pong'
 
     def fetch(self, request):
-        return response({'ok': True, 'provider': str(self.env.PROVIDER)})
+        return response({'ok': True})
 
 
 class Default(WorkerEntrypoint):
@@ -405,22 +409,22 @@ class Default(WorkerEntrypoint):
         if path == '/_diagnostic/platform':
             probe = self.env.PROBE.getByName('platform-probe-20270101')
             try: ping = await probe.ping()
-            except Exception as exc: ping = {'error': type(exc).__name__}
+            except Exception as exc: ping = {'error': type(exc).__name__, 'detail': str(exc)}
             try:
                 result = await probe.fetch('https://probe.internal/')
                 fetch_result = {'status': result.status, 'body': await result.text()}
             except Exception as exc:
-                fetch_result = {'error': type(exc).__name__}
+                fetch_result = {'error': type(exc).__name__, 'detail': str(exc)}
             return response({'ping': ping, 'fetch': fetch_result}, **{'Cache-Control': 'no-store'})
         if path == '/_diagnostic/fresh':
             fresh = self.stub('diagnostic-fresh-20270101')
             try: ping = await fresh.diagnostic_ping()
-            except Exception as exc: ping = {'error': type(exc).__name__}
+            except Exception as exc: ping = {'error': type(exc).__name__, 'detail': str(exc)}
             try:
                 catalog = await fresh.fetch('https://collector.internal/api/v1/harbors')
                 fetch_result = {'catalog_status': catalog.status, 'catalog': json.loads(await catalog.text())}
             except Exception as exc:
-                fetch_result = {'error': type(exc).__name__}
+                fetch_result = {'error': type(exc).__name__, 'detail': str(exc)}
             return response({'ping': ping, 'fetch': fetch_result}, **{'Cache-Control': 'no-store'})
         if path not in ('/health', '/api/v1/vessels', '/api/v1/destination-review') and not path.startswith('/api/v1/harbors'): return response({'error': 'Not found'}, 404)
         cache = getattr(caches, 'default')
