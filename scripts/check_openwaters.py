@@ -13,8 +13,10 @@ AGENT = 'PortOfCall/0.1 (https://github.com/nikokoren/port_of_call)'
 # Areas under evaluation: measured here, but absent from the harbor registry,
 # the public catalog and the collector.
 CANDIDATES = [
-    # Golden Gate to Oakland's terminals, plus the anchorages south of the Bay Bridge.
-    dict(id='san-francisco', bbox=[-122.55, 37.68, -122.25, 37.90]),
+    # Bounds cover the approved OG and X views in both orientations. See docs/san-francisco.md.
+    dict(id='san-francisco', bbox=[-122.73, 37.44, -122.01, 38.01],
+         cameras={'og': {'focus': [-122.37, 37.785], 'zoom': 10},
+                  'x': {'focus': [-122.37, 37.785], 'zoom': 10}}),
 ]
 
 
