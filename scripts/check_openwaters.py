@@ -10,12 +10,22 @@ from port_of_call.model import contains, iso, position
 AGENT = 'PortOfCall/0.1 (https://github.com/nikokoren/port_of_call)'
 
 
+# Areas under evaluation: measured here, but absent from the harbor registry,
+# the public catalog and the collector.
+CANDIDATES = [
+    # Golden Gate to Oakland's terminals, plus the anchorages south of the Bay Bridge.
+    dict(id='san-francisco', bbox=[-122.55, 37.68, -122.25, 37.90]),
+]
+
+
 def summarize(features, bbox, now):
     sources = {}
     rejected = 0
     for feature in features:
         try:
             p = feature['properties']
+            if p.get('kind', 'vessel') != 'vessel':
+                raise ValueError('Base station or navigation aid')
             lon, lat = feature['geometry']['coordinates']
             loc = position(p['mmsi'], lon, lat, p['seen'], now, ttl=1800)
             if not contains(bbox, loc['position']):
@@ -29,7 +39,7 @@ def summarize(features, bbox, now):
 
 def main():
     report = dict(started=iso(time.time()), areas={})
-    for harbor in stream_harbors():
+    for harbor in stream_harbors() + CANDIDATES:
         west, south, east, north = harbor['bbox']
         url = f'https://ais.openwaters.io/v1/vessels?bbox={south},{west},{north},{east}&max_age=30m'
         request = Request(url, headers={'User-Agent': AGENT})

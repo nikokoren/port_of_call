@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.check_openwaters import summarize
+from scripts.check_openwaters import CANDIDATES, summarize
 
 
 class OpenWatersCoverage(unittest.TestCase):
@@ -15,6 +15,20 @@ class OpenWatersCoverage(unittest.TestCase):
             feature(623456789, 'aisstream', lon=6)]
         self.assertEqual(summarize(rows, [3, 51, 5, 53], 10000),
                          dict(total=3, by_source={'station': 1, 'aishub': 1, 'udp': 1}, rejected=3))
+
+    def test_base_stations_and_navigation_aids_are_not_vessels(self):
+        rows = [dict(properties=dict(mmsi=mid, source='station:x', seen=9999, kind=kind),
+                     geometry=dict(coordinates=[4, 52]))
+                for mid, kind in [(123456789, 'vessel'), (223456789, 'base'), (993456789, 'aton')]]
+        self.assertEqual(summarize(rows, [3, 51, 5, 53], 10000),
+                         dict(total=1, by_source={'station': 1}, rejected=2))
+
+    def test_candidates_stay_out_of_the_catalog(self):
+        from port_of_call.catalog import served_harbors
+        from port_of_call.model import HARBORS
+        for area in CANDIDATES:
+            self.assertNotIn(area['id'], HARBORS)
+            self.assertNotIn(area['id'], served_harbors('openwaters'))
 
 
 class OpenWatersBeta(unittest.TestCase):

@@ -2,6 +2,8 @@ name: Open Waters coverage
 on:
   schedule:
     - cron: '43 6 * * *'
+    # Second sample for daytime on the US west coast, even if GitHub starts it hours late.
+    - cron: '43 17 * * *'
   workflow_dispatch:
 permissions:
   contents: read

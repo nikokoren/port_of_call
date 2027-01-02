@@ -16,6 +16,6 @@ Finnish positions are separately filtered and normalized from [Fintraffic / digi
 
 ## Operations
 
-Deploy with the Open Waters option in [Deploy Cloudflare backend](https://github.com/nikokoren/port_of_call/actions/workflows/deploy-cloudflare.yml). Hourly checks cover both services. The daily Open Waters coverage artifact includes aggregate counts only. Review several days of independent volunteer reports before restoring paused ports. The beta Worker and its storage are separate.
+Deploy with the Open Waters option in [Deploy Cloudflare backend](https://github.com/nikokoren/port_of_call/actions/workflows/deploy-cloudflare.yml). Hourly checks cover both services. The twice-daily Open Waters coverage artifact includes aggregate counts only. It also measures San Francisco as a candidate; that area is not in the catalog or the plugin. Review several days of independent volunteer reports before restoring paused ports. The beta Worker and its storage are separate.
 
 For a service regression use Cloudflare Workers deployment history for port-of-call-world and restore a known working version. The original source and templates are at cac0780. Reverting to AISStream cannot restore a retired upstream feed. For an independent fallback use the Finnish service and its three ports with python scripts/package_recipe.py --provider digitraffic. Preserve the existing plugin settings before changing profiles.
