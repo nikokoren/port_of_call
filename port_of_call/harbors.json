@@ -776,5 +776,128 @@
     "coverage_checked_at": "2026-11-04T19:26:43Z",
     "coverage_window_seconds": 900,
     "coverage_distinct_vessels": 0
+  },
+  {
+    "id": "amsterdam",
+    "name": "Amsterdam",
+    "country": "Netherlands",
+    "timezone": "Europe/Amsterdam",
+    "center": [
+      4.847253,
+      52.409398
+    ],
+    "focus": [
+      4.847253,
+      52.409398
+    ],
+    "zoom": 11,
+    "bbox": [
+      4.66,
+      52.28,
+      5.03,
+      52.51
+    ],
+    "default_zoom": 10,
+    "provider": "openwaters",
+    "verified": true,
+    "region": "europe",
+    "cameras": {
+      "og": {
+        "focus": [
+          4.847253,
+          52.409398
+        ],
+        "zoom": 11
+      },
+      "x": {
+        "focus": [
+          4.843038,
+          52.415529
+        ],
+        "zoom": 11
+      }
+    }
+  },
+  {
+    "id": "rostock",
+    "name": "Rostock",
+    "country": "Germany",
+    "timezone": "Europe/Berlin",
+    "center": [
+      12.079444,
+      54.15382
+    ],
+    "focus": [
+      12.079444,
+      54.15382
+    ],
+    "zoom": 11,
+    "bbox": [
+      11.9,
+      54.02,
+      12.27,
+      54.24
+    ],
+    "default_zoom": 10,
+    "provider": "openwaters",
+    "verified": true,
+    "region": "europe",
+    "cameras": {
+      "og": {
+        "focus": [
+          12.079444,
+          54.15382
+        ],
+        "zoom": 11
+      },
+      "x": {
+        "focus": [
+          12.082534,
+          54.150223
+        ],
+        "zoom": 11
+      }
+    }
+  },
+  {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "country": "USA",
+    "timezone": "America/Los_Angeles",
+    "center": [
+      -122.384075,
+      37.797752
+    ],
+    "focus": [
+      -122.384075,
+      37.797752
+    ],
+    "zoom": 11,
+    "bbox": [
+      -122.56,
+      37.63,
+      -122.19,
+      37.93
+    ],
+    "default_zoom": 10,
+    "provider": "openwaters",
+    "verified": true,
+    "region": "us",
+    "cameras": {
+      "og": {
+        "focus": [
+          -122.384075,
+          37.797752
+        ],
+        "zoom": 11
+      },
+      "x": {
+        "focus": [
+          -122.378202,
+          37.804882
+        ],
+        "zoom": 11
+      }
+    }
   }
 ]

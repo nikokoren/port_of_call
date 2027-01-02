@@ -1499,6 +1499,361 @@ LANDMARKS = {
         "singapore:20"
       ]
     }
+  ],
+  "amsterdam": [
+    {
+      "name": "NDSM wharf",
+      "position": [
+        4.891507,
+        52.401604
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q16665958",
+      "fact_ids": [
+        "amsterdam:13",
+        "amsterdam:14"
+      ]
+    },
+    {
+      "name": "Silodam",
+      "position": [
+        4.890556,
+        52.392222
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q125679015",
+      "fact_ids": [
+        "amsterdam:18"
+      ]
+    },
+    {
+      "name": "Amsterdam Centraal",
+      "position": [
+        4.90016,
+        52.37895
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q50719",
+      "fact_ids": []
+    },
+    {
+      "name": "Java Island",
+      "position": [
+        4.9294,
+        52.3783
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q916990",
+      "fact_ids": [
+        "amsterdam:16"
+      ]
+    },
+    {
+      "name": "Westerdok",
+      "position": [
+        4.89085,
+        52.38595
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1978521",
+      "fact_ids": [
+        "amsterdam:19"
+      ]
+    },
+    {
+      "name": "KNSM Island",
+      "position": [
+        4.9431,
+        52.3769
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q993131",
+      "fact_ids": [
+        "amsterdam:17"
+      ]
+    },
+    {
+      "name": "Maritime Museum",
+      "position": [
+        4.914719,
+        52.371389
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1616123",
+      "fact_ids": []
+    },
+    {
+      "name": "Schreierstoren",
+      "position": [
+        4.902222,
+        52.376389
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q610402",
+      "fact_ids": [
+        "amsterdam:10",
+        "amsterdam:11"
+      ]
+    },
+    {
+      "name": "IJtunnel",
+      "position": [
+        4.91083,
+        52.37972
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1653953",
+      "fact_ids": [
+        "amsterdam:24"
+      ]
+    },
+    {
+      "name": "Montelbaanstoren",
+      "position": [
+        4.90563,
+        52.37204
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1946061",
+      "fact_ids": [
+        "amsterdam:12"
+      ]
+    },
+    {
+      "name": "Entrepotdok",
+      "position": [
+        4.91694,
+        52.36771
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q2452724",
+      "fact_ids": [
+        "amsterdam:20"
+      ]
+    }
+  ],
+  "rostock": [
+    {
+      "name": "Warnemünde Lighthouse",
+      "position": [
+        12.0858,
+        54.1814
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1697562",
+      "fact_ids": [
+        "rostock:3",
+        "rostock:4",
+        "rostock:18"
+      ]
+    },
+    {
+      "name": "Museum ship Dresden",
+      "position": [
+        12.086675,
+        54.141846
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q2447858",
+      "fact_ids": [
+        "rostock:8"
+      ]
+    },
+    {
+      "name": "Breitling",
+      "position": [
+        12.116667,
+        54.166667
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q906682",
+      "fact_ids": [
+        "rostock:14",
+        "rostock:15"
+      ]
+    },
+    {
+      "name": "Overseas port",
+      "position": [
+        12.1153,
+        54.1479
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1090823",
+      "fact_ids": [
+        "rostock:0",
+        "rostock:2"
+      ]
+    },
+    {
+      "name": "Warnow Tunnel",
+      "position": [
+        12.09352,
+        54.13505
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q646091",
+      "fact_ids": [
+        "rostock:10",
+        "rostock:11"
+      ]
+    },
+    {
+      "name": "City harbour",
+      "position": [
+        12.1394,
+        54.0933
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1746091",
+      "fact_ids": [
+        "rostock:23"
+      ]
+    },
+    {
+      "name": "Edvard Munch House",
+      "position": [
+        12.08827,
+        54.17619
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q136932072",
+      "fact_ids": [
+        "rostock:19"
+      ]
+    },
+    {
+      "name": "Warnemünde station",
+      "position": [
+        12.0908,
+        54.1771
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q801578",
+      "fact_ids": [
+        "rostock:12"
+      ]
+    }
+  ],
+  "san-francisco": [
+    {
+      "name": "Golden Gate Bridge",
+      "position": [
+        -122.478611,
+        37.819722
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q44440",
+      "fact_ids": [
+        "san-francisco:4",
+        "san-francisco:6",
+        "san-francisco:7"
+      ]
+    },
+    {
+      "name": "Alcatraz",
+      "position": [
+        -122.422192,
+        37.826233
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q4712967",
+      "fact_ids": [
+        "san-francisco:8"
+      ]
+    },
+    {
+      "name": "Ferry Building",
+      "position": [
+        -122.393611,
+        37.795556
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1408117",
+      "fact_ids": [
+        "san-francisco:12",
+        "san-francisco:13"
+      ]
+    },
+    {
+      "name": "Treasure Island",
+      "position": [
+        -122.371111,
+        37.824167
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q778565",
+      "fact_ids": [
+        "san-francisco:20"
+      ]
+    },
+    {
+      "name": "Pier 39",
+      "position": [
+        -122.410357,
+        37.809992
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1856083",
+      "fact_ids": [
+        "san-francisco:14"
+      ]
+    },
+    {
+      "name": "Hyde Street Pier",
+      "position": [
+        -122.421167,
+        37.808972
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q12060640",
+      "fact_ids": [
+        "san-francisco:17",
+        "san-francisco:18"
+      ]
+    },
+    {
+      "name": "USS Hornet museum",
+      "position": [
+        -122.303,
+        37.7725
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q7870256",
+      "fact_ids": [
+        "san-francisco:23"
+      ]
+    },
+    {
+      "name": "Yerba Buena Island",
+      "position": [
+        -122.366082,
+        37.809928
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q768669",
+      "fact_ids": [
+        "san-francisco:19"
+      ]
+    },
+    {
+      "name": "Jeremiah O’Brien museum",
+      "position": [
+        -122.407111,
+        37.808667
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q2464180",
+      "fact_ids": [
+        "san-francisco:15",
+        "san-francisco:16"
+      ]
+    },
+    {
+      "name": "Fort Point",
+      "position": [
+        -122.477222,
+        37.810556
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q1438659",
+      "fact_ids": [
+        "san-francisco:7"
+      ]
+    },
+    {
+      "name": "USS Potomac museum",
+      "position": [
+        -122.280111,
+        37.795278
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q3547436",
+      "fact_ids": [
+        "san-francisco:24"
+      ]
+    },
+    {
+      "name": "Mile Rocks Light",
+      "position": [
+        -122.510369,
+        37.792775
+      ],
+      "source_url": "https://www.wikidata.org/wiki/Q12061785",
+      "fact_ids": [
+        "san-francisco:11"
+      ]
+    }
   ]
 }
 

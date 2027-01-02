@@ -6,8 +6,8 @@ MESSAGE_TYPES = ['PositionReport', 'StandardClassBPositionReport',
 
 
 # Separate opt-in list based on volunteer coverage. See docs/openwaters.md.
-OPENWATERS = ('rotterdam', 'antwerp', 'hamburg', 'southampton',
-              'los-angeles-long-beach', 'new-york-new-jersey', 'seattle', 'singapore')
+OPENWATERS = ('rotterdam', 'amsterdam', 'antwerp', 'hamburg', 'rostock', 'southampton',
+              'los-angeles-long-beach', 'new-york-new-jersey', 'san-francisco', 'seattle', 'singapore')
 
 
 def verified_harbors(provider, registry=None):

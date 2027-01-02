@@ -15,15 +15,16 @@ NOW=1794480000
 
 
 class DeviceFraming(unittest.TestCase):
-    def test_exact_32_approved_cameras_and_unchanged_source_coverage(self):
+    def test_exact_approved_cameras_and_unchanged_source_coverage(self):
         before=json.loads((ROOT/'docs/framing-source-baseline.json').read_text())['harbors']
-        self.assertEqual(len(APPROVED['harbors']),16)
-        self.assertEqual(sum(len(p) for p in APPROVED['harbors'].values()),32)
+        self.assertEqual(len(APPROVED['harbors']),19)
+        self.assertEqual(sum(len(p) for p in APPROVED['harbors'].values()),38)
         for pid,profiles in APPROVED['harbors'].items():
             port=HARBORS[pid];self.assertEqual(port['cameras'],profiles)
             for device,c in profiles.items():
                 self.assertEqual(harbor_camera(port,device),dict(center=c['focus'],zoom=c['zoom']))
                 self.assertTrue(contains(harbor_view(port,device),c['focus']))
+            if pid not in before: continue  # Added after the baseline was recorded.
             self.assertEqual({k:v for k,v in port.items() if k not in ('focus','zoom','cameras')},
                              {k:v for k,v in before[pid].items() if k not in ('focus','zoom','cameras')})
 

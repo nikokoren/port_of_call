@@ -1806,5 +1806,422 @@
       "decision": "added",
       "reason": "Location supplied with the December fact review."
     }
+  ],
+  "amsterdam": [
+    {
+      "name": "NDSM wharf",
+      "qid": "Q16665958",
+      "facts": [
+        13,
+        14
+      ],
+      "position": [
+        4.891507,
+        52.401604
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Silodam",
+      "qid": "Q125679015",
+      "facts": [
+        18
+      ],
+      "position": [
+        4.890556,
+        52.392222
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Amsterdam Centraal",
+      "qid": "Q50719",
+      "facts": [],
+      "position": [
+        4.90016,
+        52.37895
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Java Island",
+      "qid": "Q916990",
+      "facts": [
+        16
+      ],
+      "position": [
+        4.9294,
+        52.3783
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Westerdok",
+      "qid": "Q1978521",
+      "facts": [
+        19
+      ],
+      "position": [
+        4.89085,
+        52.38595
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "KNSM Island",
+      "qid": "Q993131",
+      "facts": [
+        17
+      ],
+      "position": [
+        4.9431,
+        52.3769
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Maritime Museum",
+      "qid": "Q1616123",
+      "facts": [],
+      "position": [
+        4.914719,
+        52.371389
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Schreierstoren",
+      "qid": "Q610402",
+      "facts": [
+        10,
+        11
+      ],
+      "position": [
+        4.902222,
+        52.376389
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "IJtunnel",
+      "qid": "Q1653953",
+      "facts": [
+        24
+      ],
+      "position": [
+        4.91083,
+        52.37972
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Montelbaanstoren",
+      "qid": "Q1946061",
+      "facts": [
+        12
+      ],
+      "position": [
+        4.90563,
+        52.37204
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Entrepotdok",
+      "qid": "Q2452724",
+      "facts": [
+        20
+      ],
+      "position": [
+        4.91694,
+        52.36771
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    }
+  ],
+  "rostock": [
+    {
+      "name": "Warnemünde Lighthouse",
+      "qid": "Q1697562",
+      "facts": [
+        3,
+        4,
+        18
+      ],
+      "position": [
+        12.0858,
+        54.1814
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Museum ship Dresden",
+      "qid": "Q2447858",
+      "facts": [
+        8
+      ],
+      "position": [
+        12.086675,
+        54.141846
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Breitling",
+      "qid": "Q906682",
+      "facts": [
+        14,
+        15
+      ],
+      "position": [
+        12.116667,
+        54.166667
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Overseas port",
+      "qid": "Q1090823",
+      "facts": [
+        0,
+        2
+      ],
+      "position": [
+        12.1153,
+        54.1479
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Warnow Tunnel",
+      "qid": "Q646091",
+      "facts": [
+        10,
+        11
+      ],
+      "position": [
+        12.09352,
+        54.13505
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "City harbour",
+      "qid": "Q1746091",
+      "facts": [
+        23
+      ],
+      "position": [
+        12.1394,
+        54.0933
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Edvard Munch House",
+      "qid": "Q136932072",
+      "facts": [
+        19
+      ],
+      "position": [
+        12.08827,
+        54.17619
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Warnemünde station",
+      "qid": "Q801578",
+      "facts": [
+        12
+      ],
+      "position": [
+        12.0908,
+        54.1771
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    }
+  ],
+  "san-francisco": [
+    {
+      "name": "Golden Gate Bridge",
+      "qid": "Q44440",
+      "facts": [
+        4,
+        6,
+        7
+      ],
+      "position": [
+        -122.478611,
+        37.819722
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Alcatraz",
+      "qid": "Q4712967",
+      "facts": [
+        8
+      ],
+      "position": [
+        -122.422192,
+        37.826233
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Ferry Building",
+      "qid": "Q1408117",
+      "facts": [
+        12,
+        13
+      ],
+      "position": [
+        -122.393611,
+        37.795556
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Treasure Island",
+      "qid": "Q778565",
+      "facts": [
+        20
+      ],
+      "position": [
+        -122.371111,
+        37.824167
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Pier 39",
+      "qid": "Q1856083",
+      "facts": [
+        14
+      ],
+      "position": [
+        -122.410357,
+        37.809992
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Hyde Street Pier",
+      "qid": "Q12060640",
+      "facts": [
+        17,
+        18
+      ],
+      "position": [
+        -122.421167,
+        37.808972
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "USS Hornet museum",
+      "qid": "Q7870256",
+      "facts": [
+        23
+      ],
+      "position": [
+        -122.303,
+        37.7725
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Yerba Buena Island",
+      "qid": "Q768669",
+      "facts": [
+        19
+      ],
+      "position": [
+        -122.366082,
+        37.809928
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Jeremiah O’Brien museum",
+      "qid": "Q2464180",
+      "facts": [
+        15,
+        16
+      ],
+      "position": [
+        -122.407111,
+        37.808667
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Fort Point",
+      "qid": "Q1438659",
+      "facts": [
+        7
+      ],
+      "position": [
+        -122.477222,
+        37.810556
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "USS Potomac museum",
+      "qid": "Q3547436",
+      "facts": [
+        24
+      ],
+      "position": [
+        -122.280111,
+        37.795278
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    },
+    {
+      "name": "Mile Rocks Light",
+      "qid": "Q12061785",
+      "facts": [
+        11
+      ],
+      "position": [
+        -122.510369,
+        37.792775
+      ],
+      "decision": "added",
+      "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate."
+    }
   ]
 }

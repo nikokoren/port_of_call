@@ -8,10 +8,9 @@ const landmarks=JSON.parse(await readFile('docs/landmark-sources.json','utf8')).
 const review=JSON.parse(await readFile('docs/port-fact-poi-review.json','utf8')).facts;
 const facts=Object.fromEntries(harbors.map(p=>[p.id,review.filter(f=>f.fact_id.startsWith(p.id+':'))]));
 // Candidates have no reviewed POIs yet, so their cards preview draft facts.
-const sanFrancisco=await readFile('docs/san-francisco.md','utf8');
 const draftDoc=await readFile('docs/candidate-facts.md','utf8');
 const draftFacts=id=>{
- const text=id==='san-francisco'?sanFrancisco:draftDoc.split(/^## /m).find(part=>part.split('\n')[0].toLowerCase()===id)||'';
+ const text=draftDoc.split(/^## /m).find(part=>part.split('\n')[0].toLowerCase()===id)||'';
  const rows=[...text.matchAll(/^\| (\d+) \| (.+?) \| \[Source\]/gm)].map(m=>({fact_id:id+':'+m[1],text:m[2]}));
  if(!rows.length)throw Error('No draft facts for candidate port '+id);
  return rows;

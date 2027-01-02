@@ -26,7 +26,8 @@ PORT_CODES = {'helsinki': 'FIHEL', 'turku': 'FITKU', 'rauma': 'FIRAU', 'rotterda
               'antwerp': 'BEANR', 'hamburg': 'DEHAM', 'bremerhaven': 'DEBRV', 'felixstowe': 'GBFXT',
               'southampton': 'GBSOU', 'los-angeles-long-beach': 'USLAX', 'new-york-new-jersey': 'USNYC',
               'savannah': 'USSAV', 'houston': 'USHOU', 'seattle': 'USSEA', 'charleston': 'USCHS',
-              'singapore': 'SGSIN', 'shanghai-yangshan': 'CNSHA', 'busan-new-port': 'KRPUS'}
+              'singapore': 'SGSIN', 'amsterdam': 'NLAMS', 'rostock': 'DERSK', 'san-francisco': 'USSFO',
+              'shanghai-yangshan': 'CNSHA', 'busan-new-port': 'KRPUS'}
 # These factual aliases are deliberately small and exact. Composite harbor areas
 # do not imply that both component ports share a UN/LOCODE.
 LOCAL_COUNTRIES = {code[:2]: HARBORS[key]['country'] for key, code in PORT_CODES.items()}

@@ -1,7 +1,4 @@
 [
-  {"id":"san-francisco","name":"San Francisco","country":"USA","tracked":true,"bbox":[-122.56,37.63,-122.19,37.93],"center":[-122.384075,37.797752],"cameras":{"og":{"focus":[-122.384075,37.797752],"zoom":11},"x":{"focus":[-122.378202,37.804882],"zoom":11}}},
-  {"id":"amsterdam","name":"Amsterdam","country":"Netherlands","tracked":true,"bbox":[4.66,52.28,5.03,52.51],"center":[4.847253,52.409398],"cameras":{"og":{"focus":[4.847253,52.409398],"zoom":11},"x":{"focus":[4.843038,52.415529],"zoom":11}}},
-  {"id":"rostock","name":"Rostock","country":"Germany","tracked":true,"bbox":[11.9,54.02,12.27,54.24],"center":[12.079444,54.15382],"cameras":{"og":{"focus":[12.079444,54.15382],"zoom":11},"x":{"focus":[12.082534,54.150223],"zoom":11}}},
   {"id":"gothenburg","name":"Gothenburg","country":"Sweden","tracked":true,"bbox":[11.65,57.57,12.02,57.77],"center":[11.849657,57.686513],"cameras":{"og":{"focus":[11.849657,57.686513],"zoom":11},"x":{"focus":[11.832643,57.689133],"zoom":11}}},
   {"id":"barcelona","name":"Barcelona","country":"Spain","tracked":true,"bbox":[1.94,41.2,2.31,41.48],"center":[2.122278,41.35335],"cameras":{"og":{"focus":[2.122278,41.35335],"zoom":11},"x":{"focus":[2.124166,41.36452],"zoom":11}}},
   {"id":"copenhagen","name":"Copenhagen","country":"Denmark","tracked":true,"bbox":[12.44,55.57,12.81,55.79],"center":[12.62279,55.697098],"cameras":{"og":{"focus":[12.62279,55.697098],"zoom":11},"x":{"focus":[12.624278,55.697743],"zoom":11}}}

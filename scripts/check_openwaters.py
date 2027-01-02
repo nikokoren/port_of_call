@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from port_of_call.catalog import stream_harbors
+from port_of_call.catalog import stream_harbors, verified_harbors
 from port_of_call.model import contains, iso, position
 
 AGENT = 'PortOfCall/0.1 (https://github.com/nikokoren/port_of_call)'
@@ -37,7 +37,10 @@ def summarize(features, bbox, now):
 
 def main():
     report = dict(started=iso(time.time()), areas={})
-    for harbor in stream_harbors() + [c for c in CANDIDATES if c['tracked']]:
+    live = verified_harbors('openwaters')
+    # Paused ports stay measured: they are still in the AISStream registry.
+    areas = {**live, **{h['id']: h for h in stream_harbors()}}
+    for harbor in [*areas.values()] + [c for c in CANDIDATES if c['tracked']]:
         west, south, east, north = harbor['bbox']
         url = f'https://ais.openwaters.io/v1/vessels?bbox={south},{west},{north},{east}&max_age=30m'
         request = Request(url, headers={'User-Agent': AGENT})

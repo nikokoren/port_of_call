@@ -210,13 +210,13 @@ class Enrichment(unittest.IsolatedAsyncioTestCase):
         self.assertNotIn('PRIVATE',rows[0][0]);self.assertEqual(set(json.loads(rows[0][0])),{'port','previous','imo','mmsi','ata','atd','nationality'})
 
     async def test_port_exact_code_and_coordinates(self):
-        entity=dict(id='Q1', labels={'en':{'value':'A real port'}}, claims={'P1937':[statement('DERSK')],
+        entity=dict(id='Q1', labels={'en':{'value':'A real port'}}, claims={'P1937':[statement('DEKEL')],
                     'P625':[statement(dict(globe='http://www.wikidata.org/entity/Q2',longitude=12,latitude=54))]})
         self.e.lookup=AsyncMock(return_value=entity)
-        result=await self.e.refresh(None,'port','DE RSK')
-        self.assertEqual(result['position'],[12,54]);self.assertEqual(result['code'],'DERSK')
-        self.assertEqual(resolve_port(self.s,'DE RSK',NOW)['name'],'A real port')
-        self.assertEqual(resolve_port(self.s,'DERSK',NOW)['name'],'A real port')
+        result=await self.e.refresh(None,'port','DE KEL')
+        self.assertEqual(result['position'],[12,54]);self.assertEqual(result['code'],'DEKEL')
+        self.assertEqual(resolve_port(self.s,'DE KEL',NOW)['name'],'A real port')
+        self.assertEqual(resolve_port(self.s,'DEKEL',NOW)['name'],'A real port')
         self.assertIsNone(resolve_port(self.s,'HAMBURG OR ROTTERDAM',NOW))
         self.assertEqual(resolve_port(self.s,'NLRTM',NOW)['code'],'NLRTM')
     async def test_unlocode_lookup_uses_wikidata_spaced_form(self):

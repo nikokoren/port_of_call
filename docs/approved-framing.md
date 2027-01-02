@@ -2,6 +2,8 @@
 
 The maintainer's [exported draft](approved-framing.json), based on revision `c06344e4dc8ebee09b0cae1dd2bd3d85a6e06d40`, is applied exactly to all sixteen harbors. It contains **32 independent cameras**, with the submitted longitude/latitude and integer zoom values preserved. [The registry](../port_of_call/harbors.json) stores them as `cameras.og` and `cameras.x`. The common `focus` and `zoom` remain the approved OG fallback.
 
+On 2 January 2027 the maintainer's framings for Amsterdam, Rostock and San Francisco were added the same way, for 38 cameras across nineteen harbors. The verification below covers the original sixteen.
+
 | Harbor | OG zoom | X zoom |
 |---|---:|---:|
 | Helsinki | 12 | 12 |

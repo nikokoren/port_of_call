@@ -4,7 +4,7 @@
 
 **Harbor Arrivals & Departures · See who's coming and going.**
 
-Port of Call displays observed vessel positions in eleven harbors. Eight use the Open Waters volunteer feed. Finland’s three ports use Fintraffic / Digitraffic.
+Port of Call displays observed vessel positions in fourteen harbors. Eleven use the Open Waters volunteer feed. Finland’s three ports use Fintraffic / Digitraffic.
 
 **AIS can be incomplete, delayed and inaccurate. Not for navigation.** A vessel marker is an observation, not proof of an arrival, departure or berth. Hulls point to true heading when available, otherwise course above 0.5 knots; without a usable bearing their orientation is decorative. Solid hulls indicate movement, outlined hulls indicate stopped vessels, and dashed outlines indicate positions older than 30 minutes. Five hull shapes distinguish cargo/tanker, passenger, fishing, other craft and unknown types; an optional full-screen legend explains them. The API total counts distinct vessels with recent reports in the selected observation area near the port, rather than a complete physical port census or the number of visible glyphs.
 
@@ -128,4 +128,4 @@ The [port-fact POI review](docs/port-fact-pois.md) adds 67 verified places to th
 
 [Interactive harbor framing editor](https://nikokoren.github.io/port_of_call/framing/) shows all reviewed POIs with independent OG/X camera drafts. [Instructions and verified zoom behavior](docs/framing-editor.md).
 
-The maintainer’s [approved OG and X framings](docs/approved-framing.md) now supply separate cameras for all sixteen harbors. The compact response balances vessel candidates across both views, while the native screen identity selects the correct camera in every layout.
+The maintainer’s [approved OG and X framings](docs/approved-framing.md) now supply separate cameras for all nineteen harbors. The compact response balances vessel candidates across both views, while the native screen identity selects the correct camera in every layout.

@@ -6,6 +6,8 @@ On 30 November 2026, 32 starred facts from three further reviews were added. The
 
 The [20 December beta update](facts-december-2026.md) brings the catalog to 425 facts and 130 places. The beta links another 16 facts to existing locations, bringing the number of mapped facts to 179.
 
+On 2 January 2027, Amsterdam, Rostock and San Francisco joined with 84 facts and 31 places. The catalog now covers 509 facts and 161 places, and 219 facts have an associated place. Their claims were compared with the linked source pages, most of them Wikipedia.
+
 ## Show the place mentioned in the fact
 
 The backend orders the current fact's associated POIs first and marks them `fact_related`. When **Show port facts?** is enabled and the fact is actually visible in the layout, the client gives its POI first chance at label space before ordinary ship-name labels. The same association rotates with the fact, including multi-harbor rotations and Finnish snapshots forwarded through the world backend. Multiple facts can reference the same place: the Ballard Locks blurbs select Ballard Locks.

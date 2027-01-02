@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-12-20",
+  "reviewed_on": "2027-01-02",
   "facts": [
     {
       "fact_id": "helsinki:0",
@@ -5021,6 +5021,1044 @@
       "source_url": "https://archive.org/download/biostor-251016/biostor-251016.pdf",
       "places": [],
       "review_note": "The supplied references do not establish a separate map coordinate for this fact."
+    },
+    {
+      "fact_id": "amsterdam:0",
+      "text": "Amsterdam is the second largest port in the Netherlands, after Rotterdam.",
+      "source_url": "https://en.wikipedia.org/wiki/Port_of_Amsterdam",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:1",
+      "text": "The North Sea Canal, built from 1865 to 1876, lets seagoing ships reach Amsterdam.",
+      "source_url": "https://en.wikipedia.org/wiki/North_Sea_Canal",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:2",
+      "text": "The IJmuiden sea lock on Amsterdam’s route to the sea is the largest in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/IJmuiden_sea_lock",
+      "places": [],
+      "review_note": "The locks at IJmuiden are outside this harbor map."
+    },
+    {
+      "fact_id": "amsterdam:3",
+      "text": "When IJmuiden’s North Lock opened in 1929, it was the largest canal lock in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/North_Sea_Canal",
+      "places": [],
+      "review_note": "The locks at IJmuiden are outside this harbor map."
+    },
+    {
+      "fact_id": "amsterdam:4",
+      "text": "Europe’s largest pumping station helps drain the North Sea Canal into the sea.",
+      "source_url": "https://en.wikipedia.org/wiki/North_Sea_Canal",
+      "places": [],
+      "review_note": "The pumping station at IJmuiden is outside this harbor map."
+    },
+    {
+      "fact_id": "amsterdam:5",
+      "text": "The IJ was once a bay. Most of it was drained between 1865 and 1876.",
+      "source_url": "https://en.wikipedia.org/wiki/IJ_(Amsterdam)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:6",
+      "text": "The name IJ comes from a West Frisian word for water.",
+      "source_url": "https://en.wikipedia.org/wiki/IJ_(Amsterdam)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:7",
+      "text": "The VOC ship Amsterdam was wrecked on its maiden voyage in 1749, near Hastings in England.",
+      "source_url": "https://en.wikipedia.org/wiki/Amsterdam_(1748_ship)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:8",
+      "text": "At low tide, the wreck of the 1748 ship Amsterdam is sometimes visible in England.",
+      "source_url": "https://en.wikipedia.org/wiki/Amsterdam_(1748_ship)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:9",
+      "text": "The Batavia, built in Amsterdam in 1628, was wrecked off Australia on her first voyage.",
+      "source_url": "https://en.wikipedia.org/wiki/Batavia_(1628_ship)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:10",
+      "text": "Explorer Henry Hudson set sail for North America from Amsterdam’s Schreierstoren tower.",
+      "source_url": "https://en.wikipedia.org/wiki/Schreierstoren",
+      "places": [
+        {
+          "name": "Schreierstoren",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q610402",
+          "position": [
+            4.902222,
+            52.376389
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:11",
+      "text": "The Schreierstoren is named for its sharp angle, not for weeping sailors’ wives.",
+      "source_url": "https://en.wikipedia.org/wiki/Schreierstoren",
+      "places": [
+        {
+          "name": "Schreierstoren",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q610402",
+          "position": [
+            4.902222,
+            52.376389
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:12",
+      "text": "The Montelbaanstoren was built in 1516 to defend Amsterdam and its harbour.",
+      "source_url": "https://en.wikipedia.org/wiki/Montelbaanstoren",
+      "places": [
+        {
+          "name": "Montelbaanstoren",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1946061",
+          "position": [
+            4.90563,
+            52.37204
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:13",
+      "text": "A shipyard crane at NDSM now holds a hotel with just three suites.",
+      "source_url": "https://en.wikipedia.org/wiki/NDSM",
+      "places": [
+        {
+          "name": "NDSM wharf",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q16665958",
+          "position": [
+            4.891507,
+            52.401604
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:14",
+      "text": "A former Soviet submarine lay at NDSM until 2019, when it was towed away for scrap.",
+      "source_url": "https://en.wikipedia.org/wiki/NDSM",
+      "places": [
+        {
+          "name": "NDSM wharf",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q16665958",
+          "position": [
+            4.891507,
+            52.401604
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:15",
+      "text": "REM Island was built at sea for pirate broadcasts. It is now a restaurant in Amsterdam.",
+      "source_url": "https://en.wikipedia.org/wiki/REM_Island",
+      "places": [],
+      "review_note": "The Wikidata coordinate marks the original site at sea, not the restaurant in Amsterdam, so it is not pinned."
+    },
+    {
+      "fact_id": "amsterdam:16",
+      "text": "Java Island was once home to a shipping line that served the Dutch East Indies.",
+      "source_url": "https://en.wikipedia.org/wiki/Java-eiland",
+      "places": [
+        {
+          "name": "Java Island",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q916990",
+          "position": [
+            4.9294,
+            52.3783
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:17",
+      "text": "KNSM Island is named after the steamship company that had its docks there.",
+      "source_url": "https://en.wikipedia.org/wiki/KNSM_Island",
+      "places": [
+        {
+          "name": "KNSM Island",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q993131",
+          "position": [
+            4.9431,
+            52.3769
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:18",
+      "text": "The Silodam homes stand on a former breakwater and include old grain silos.",
+      "source_url": "https://en.wikipedia.org/wiki/Silodam",
+      "places": [
+        {
+          "name": "Silodam",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q125679015",
+          "position": [
+            4.890556,
+            52.392222
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:19",
+      "text": "The Westerdok opened in 1834 and lost its purpose when the North Sea Canal opened in 1876.",
+      "source_url": "https://en.wikipedia.org/wiki/Westerdok",
+      "places": [
+        {
+          "name": "Westerdok",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1978521",
+          "position": [
+            4.89085,
+            52.38595
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:20",
+      "text": "Entrepotdok’s old warehouses, the first built after 1708, have been turned into homes.",
+      "source_url": "https://en.wikipedia.org/wiki/Entrepotdok",
+      "places": [
+        {
+          "name": "Entrepotdok",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q2452724",
+          "position": [
+            4.91694,
+            52.36771
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:21",
+      "text": "The Amsterdam–Rhine Canal runs 72 km and links the port with the Rhine.",
+      "source_url": "https://en.wikipedia.org/wiki/Amsterdam%E2%80%93Rhine_Canal",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:22",
+      "text": "SAIL Amsterdam opens with a parade of tall ships along the North Sea Canal.",
+      "source_url": "https://en.wikipedia.org/wiki/SAIL_Amsterdam",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:23",
+      "text": "In 2005, SAIL’s flagship ran aground with the Dutch crown prince on board.",
+      "source_url": "https://en.wikipedia.org/wiki/SAIL_Amsterdam",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "amsterdam:24",
+      "text": "The IJtunnel carries cars more than 20 metres below sea level.",
+      "source_url": "https://en.wikipedia.org/wiki/IJtunnel",
+      "places": [
+        {
+          "name": "IJtunnel",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1653953",
+          "position": [
+            4.91083,
+            52.37972
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "amsterdam:25",
+      "text": "Amsterdam has more than 100 km of canals, about 90 islands and 1,500 bridges.",
+      "source_url": "https://en.wikipedia.org/wiki/Canals_of_Amsterdam",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:0",
+      "text": "Rostock is the largest port on Germany’s Baltic coast.",
+      "source_url": "https://en.wikipedia.org/wiki/Rostock",
+      "places": [
+        {
+          "name": "Overseas port",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1090823",
+          "position": [
+            12.1153,
+            54.1479
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:1",
+      "text": "Rostock was the most important port city in East Germany.",
+      "source_url": "https://en.wikipedia.org/wiki/Rostock",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:2",
+      "text": "Rostock’s overseas port opened on 30 April 1960, when the city was in East Germany.",
+      "source_url": "https://de.wikipedia.org/wiki/Hafen_Rostock",
+      "places": [
+        {
+          "name": "Overseas port",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1090823",
+          "position": [
+            12.1153,
+            54.1479
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:3",
+      "text": "Warnemünde Lighthouse has stood at the mouth of the Warnow since 1898.",
+      "source_url": "https://en.wikipedia.org/wiki/Warnem%C3%BCnde_Lighthouse",
+      "places": [
+        {
+          "name": "Warnemünde Lighthouse",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1697562",
+          "position": [
+            12.0858,
+            54.1814
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:4",
+      "text": "Warnemünde’s lighthouse keeper once pumped 90 litres of petroleum up the tower every evening.",
+      "source_url": "https://en.wikipedia.org/wiki/Warnem%C3%BCnde_Lighthouse",
+      "places": [
+        {
+          "name": "Warnemünde Lighthouse",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1697562",
+          "position": [
+            12.0858,
+            54.1814
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:5",
+      "text": "Every August, about 250 traditional sailing ships visit Rostock for the Hanse Sail.",
+      "source_url": "https://en.wikipedia.org/wiki/Hanse_Sail",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:6",
+      "text": "The first Hanse Sail was held in July 1991, soon after German reunification.",
+      "source_url": "https://en.wikipedia.org/wiki/Hanse_Sail",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:7",
+      "text": "Germany’s first iron screw steamer was launched in Rostock in 1851.",
+      "source_url": "https://de.wikipedia.org/wiki/Neptun_Werft",
+      "places": [],
+      "review_note": "The Neptun Werft entity has no single coordinate."
+    },
+    {
+      "fact_id": "rostock:8",
+      "text": "The cargo ship Dresden has been a museum ship since 1970.",
+      "source_url": "https://de.wikipedia.org/wiki/Dresden_(Schiff,_1958)",
+      "places": [
+        {
+          "name": "Museum ship Dresden",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q2447858",
+          "position": [
+            12.086675,
+            54.141846
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:9",
+      "text": "East Germany’s first merchant ship was a steamer built in Rostock back in 1903.",
+      "source_url": "https://de.wikipedia.org/wiki/Vorw%C3%A4rts_(Schiff,_1903)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:10",
+      "text": "The Warnow Tunnel opened in 2003 as Germany’s first toll road of modern times.",
+      "source_url": "https://en.wikipedia.org/wiki/Warnow_Tunnel",
+      "places": [
+        {
+          "name": "Warnow Tunnel",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q646091",
+          "position": [
+            12.09352,
+            54.13505
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:11",
+      "text": "The Warnow Tunnel is made of six concrete sections, each about 120 metres long.",
+      "source_url": "https://de.wikipedia.org/wiki/Warnowtunnel",
+      "places": [
+        {
+          "name": "Warnow Tunnel",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q646091",
+          "position": [
+            12.09352,
+            54.13505
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:12",
+      "text": "From 1903 to 1995, ferries carried trains between Warnemünde and Gedser in Denmark.",
+      "source_url": "https://en.wikipedia.org/wiki/Gedser",
+      "places": [
+        {
+          "name": "Warnemünde station",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q801578",
+          "position": [
+            12.0908,
+            54.1771
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:13",
+      "text": "The ferry route from Rostock to Gedser in Denmark is 48 km long.",
+      "source_url": "https://de.wikipedia.org/wiki/F%C3%A4hrverbindung_Rostock%E2%80%93Gedser",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:14",
+      "text": "Germany’s first offshore wind turbine was built in Rostock’s Breitling in 2005.",
+      "source_url": "https://en.wikipedia.org/wiki/Breitling_(Warnow)",
+      "places": [
+        {
+          "name": "Breitling",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q906682",
+          "position": [
+            12.116667,
+            54.166667
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:15",
+      "text": "The Breitling is 2,500 metres wide but meets the sea through one narrow channel.",
+      "source_url": "https://en.wikipedia.org/wiki/Breitling_(Warnow)",
+      "places": [
+        {
+          "name": "Breitling",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q906682",
+          "position": [
+            12.116667,
+            54.166667
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:16",
+      "text": "The hooded beach chair is credited to Rostock basket maker Wilhelm Bartelmann.",
+      "source_url": "https://de.wikipedia.org/wiki/Strandkorb",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:17",
+      "text": "The first hooded beach chair is said to have been made in 1882 for a woman with rheumatism.",
+      "source_url": "https://de.wikipedia.org/wiki/Strandkorb",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:18",
+      "text": "In 1883, beach chairs were rented out near Warnemünde Lighthouse.",
+      "source_url": "https://de.wikipedia.org/wiki/Strandkorb",
+      "places": [
+        {
+          "name": "Warnemünde Lighthouse",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1697562",
+          "position": [
+            12.0858,
+            54.1814
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:19",
+      "text": "Painter Edvard Munch lived in Warnemünde in 1907 and 1908.",
+      "source_url": "https://de.wikipedia.org/wiki/Edvard_Munch",
+      "places": [
+        {
+          "name": "Edvard Munch House",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q136932072",
+          "position": [
+            12.08827,
+            54.17619
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:20",
+      "text": "Warnemünde pilot chief Stephan Jantzen kept going to sea rescues even after capsizing.",
+      "source_url": "https://de.wikipedia.org/wiki/Stephan_Jantzen",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:21",
+      "text": "In 1991, Rostock took over the ship Georg Büchner for a symbolic one Deutschmark.",
+      "source_url": "https://de.wikipedia.org/wiki/Georg_B%C3%BCchner_(Schiff)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:22",
+      "text": "The Victual Brothers were hired by the Dukes of Mecklenburg in 1392, then turned to piracy.",
+      "source_url": "https://en.wikipedia.org/wiki/Victual_Brothers",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:23",
+      "text": "AIDA Cruises has its headquarters in Rostock’s old city harbour.",
+      "source_url": "https://de.wikipedia.org/wiki/Hafen_Rostock",
+      "places": [
+        {
+          "name": "City harbour",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1746091",
+          "position": [
+            12.1394,
+            54.0933
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "rostock:24",
+      "text": "The Mönchentor is the last surviving gate between Rostock’s old town and its harbour.",
+      "source_url": "https://de.wikipedia.org/wiki/Rostocker_Stadthafen",
+      "places": [],
+      "review_note": "No reviewed Wikidata coordinate for the gate."
+    },
+    {
+      "fact_id": "rostock:25",
+      "text": "A river in Brazil is named after Rostock’s Warnow.",
+      "source_url": "https://en.wikipedia.org/wiki/Warnow",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "rostock:26",
+      "text": "The world’s first turbojet aircraft made its maiden flight from Rostock in 1939.",
+      "source_url": "https://en.wikipedia.org/wiki/Heinkel_He_178",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:0",
+      "text": "By 1851, over 800 ships filled Yerba Buena Cove, many deserted by crews hunting for gold.",
+      "source_url": "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:1",
+      "text": "Gold Rush sailing ships still lie buried beneath the streets of San Francisco.",
+      "source_url": "https://www.nps.gov/safr/learn/historyculture/buried-ships-of-san-francisco.htm",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:2",
+      "text": "The whaleship Niantic was run aground in 1849 and became a storehouse and hotel.",
+      "source_url": "https://en.wikipedia.org/wiki/Niantic_(whaling_vessel)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:3",
+      "text": "In 1775 the crew of the San Carlos became the first Europeans known to enter the bay by ship.",
+      "source_url": "https://en.wikipedia.org/wiki/Juan_de_Ayala",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:4",
+      "text": "The deepest part of San Francisco Bay, 372 feet down, is at the Golden Gate Bridge.",
+      "source_url": "https://en.wikipedia.org/wiki/San_Francisco_Bay",
+      "places": [
+        {
+          "name": "Golden Gate Bridge",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q44440",
+          "position": [
+            -122.478611,
+            37.819722
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:5",
+      "text": "Bar pilots board ships about 11 miles west of the Golden Gate Bridge to guide them in.",
+      "source_url": "https://www.kqed.org/news/12089929",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:6",
+      "text": "The US Navy suggested painting the Golden Gate Bridge with black and yellow stripes.",
+      "source_url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+      "places": [
+        {
+          "name": "Golden Gate Bridge",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q44440",
+          "position": [
+            -122.478611,
+            37.819722
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:7",
+      "text": "The Golden Gate Bridge was redesigned with an arch to save the old fort at Fort Point.",
+      "source_url": "https://en.wikipedia.org/wiki/Fort_Point,_San_Francisco",
+      "places": [
+        {
+          "name": "Golden Gate Bridge",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q44440",
+          "position": [
+            -122.478611,
+            37.819722
+          ]
+        },
+        {
+          "name": "Fort Point",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1438659",
+          "position": [
+            -122.477222,
+            37.810556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:8",
+      "text": "Alcatraz was home to the first lighthouse on the US Pacific coast, lit in 1854.",
+      "source_url": "https://en.wikipedia.org/wiki/Alcatraz_Island_Light",
+      "places": [
+        {
+          "name": "Alcatraz",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q4712967",
+          "position": [
+            -122.422192,
+            37.826233
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:9",
+      "text": "Point Bonita is the only US lighthouse that can only be reached by a suspension bridge.",
+      "source_url": "https://en.wikipedia.org/wiki/Point_Bonita_Lighthouse",
+      "places": [],
+      "review_note": "The place is at the edge of the view or crowds a nearby pin. Left out to keep this harbor at twelve places."
+    },
+    {
+      "fact_id": "san-francisco:10",
+      "text": "In 1960 the cargo ship India Bear rammed the Lime Point light station in heavy fog.",
+      "source_url": "https://en.wikipedia.org/wiki/Lime_Point_Light",
+      "places": [],
+      "review_note": "The place is at the edge of the view or crowds a nearby pin. Left out to keep this harbor at twelve places."
+    },
+    {
+      "fact_id": "san-francisco:11",
+      "text": "Mile Rocks Lighthouse lost its tower in 1966 and got a helipad instead.",
+      "source_url": "https://en.wikipedia.org/wiki/Mile_Rocks_Light",
+      "places": [
+        {
+          "name": "Mile Rocks Light",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q12061785",
+          "position": [
+            -122.510369,
+            37.792775
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:12",
+      "text": "The Ferry Building survived both the 1906 and the 1989 earthquakes with little damage.",
+      "source_url": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building",
+      "places": [
+        {
+          "name": "Ferry Building",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1408117",
+          "position": [
+            -122.393611,
+            37.795556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:13",
+      "text": "Until the 1930s, only London’s Charing Cross was a busier transit hub than the Ferry Building.",
+      "source_url": "https://en.wikipedia.org/wiki/San_Francisco_Ferry_Building",
+      "places": [
+        {
+          "name": "Ferry Building",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1408117",
+          "position": [
+            -122.393611,
+            37.795556
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:14",
+      "text": "Sea lions began hauling out at Pier 39 in September 1989, just before the earthquake.",
+      "source_url": "https://en.wikipedia.org/wiki/Pier_39",
+      "places": [
+        {
+          "name": "Pier 39",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q1856083",
+          "position": [
+            -122.410357,
+            37.809992
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:15",
+      "text": "In 1994 the Jeremiah O’Brien was the only large ship of the D-Day fleet to return to Normandy.",
+      "source_url": "https://en.wikipedia.org/wiki/SS_Jeremiah_O%27Brien",
+      "places": [
+        {
+          "name": "Jeremiah O’Brien museum",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q2464180",
+          "position": [
+            -122.407111,
+            37.808667
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:16",
+      "text": "The Jeremiah O’Brien’s engines stand in for the Titanic’s in the 1997 film.",
+      "source_url": "https://en.wikipedia.org/wiki/SS_Jeremiah_O%27Brien",
+      "places": [
+        {
+          "name": "Jeremiah O’Brien museum",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q2464180",
+          "position": [
+            -122.407111,
+            37.808667
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:17",
+      "text": "The sailing ship Balclutha, built in 1886, rounded Cape Horn 17 times in 13 years.",
+      "source_url": "https://en.wikipedia.org/wiki/Balclutha_(1886)",
+      "places": [
+        {
+          "name": "Hyde Street Pier",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q12060640",
+          "position": [
+            -122.421167,
+            37.808972
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:18",
+      "text": "The 1890 ferry Eureka could carry 2,300 passengers and 120 cars.",
+      "source_url": "https://en.wikipedia.org/wiki/Eureka_(ferryboat)",
+      "places": [
+        {
+          "name": "Hyde Street Pier",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q12060640",
+          "position": [
+            -122.421167,
+            37.808972
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:19",
+      "text": "The Bay Bridge runs through Yerba Buena Island in a tunnel 76 feet wide and 58 feet high.",
+      "source_url": "https://en.wikipedia.org/wiki/San_Francisco%E2%80%93Oakland_Bay_Bridge",
+      "places": [
+        {
+          "name": "Yerba Buena Island",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q768669",
+          "position": [
+            -122.366082,
+            37.809928
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:20",
+      "text": "Treasure Island was built in 1936–37 for the Golden Gate International Exposition.",
+      "source_url": "https://en.wikipedia.org/wiki/Treasure_Island,_San_Francisco",
+      "places": [
+        {
+          "name": "Treasure Island",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q778565",
+          "position": [
+            -122.371111,
+            37.824167
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:21",
+      "text": "After the 1989 earthquake, the fireboat Phoenix pumped bay water to fight the Marina fires.",
+      "source_url": "https://en.wikipedia.org/wiki/Phoenix_(fireboat)",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:22",
+      "text": "In 1935 the China Clipper left Alameda with the first airmail cargo to cross the Pacific.",
+      "source_url": "https://en.wikipedia.org/wiki/China_Clipper",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
+    },
+    {
+      "fact_id": "san-francisco:23",
+      "text": "USS Hornet, which picked up the Apollo 11 astronauts, is a museum ship in Alameda.",
+      "source_url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-12)",
+      "places": [
+        {
+          "name": "USS Hornet museum",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q7870256",
+          "position": [
+            -122.303,
+            37.7725
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:24",
+      "text": "Franklin Roosevelt’s presidential yacht, the Potomac, is preserved in Oakland.",
+      "source_url": "https://en.wikipedia.org/wiki/USS_Potomac_(AG-25)",
+      "places": [
+        {
+          "name": "USS Potomac museum",
+          "decision": "added",
+          "reason": "Named fixed place or museum site; verified Wikidata identity and Earth coordinate.",
+          "reference_url": "https://www.wikidata.org/wiki/Q3547436",
+          "position": [
+            -122.280111,
+            37.795278
+          ]
+        }
+      ],
+      "review_note": "Matched to the named fixed place(s)."
+    },
+    {
+      "fact_id": "san-francisco:25",
+      "text": "Richmond’s four Kaiser shipyards built 747 ships during World War II.",
+      "source_url": "https://en.wikipedia.org/wiki/Richmond_Shipyards",
+      "places": [],
+      "review_note": "The place is at the edge of the view or crowds a nearby pin. Left out to keep this harbor at twelve places."
+    },
+    {
+      "fact_id": "san-francisco:26",
+      "text": "In 1942 Richmond launched the Robert E. Peary less than five days after laying its keel.",
+      "source_url": "https://en.wikipedia.org/wiki/SS_Robert_E._Peary",
+      "places": [],
+      "review_note": "The place is at the edge of the view or crowds a nearby pin. Left out to keep this harbor at twelve places."
+    },
+    {
+      "fact_id": "san-francisco:27",
+      "text": "The Port of Oakland handles 99% of Northern California’s containerized cargo.",
+      "source_url": "https://www.portofoakland.com/port-history",
+      "places": [],
+      "review_note": "The Port of Oakland entity has no single coordinate."
+    },
+    {
+      "fact_id": "san-francisco:28",
+      "text": "The giant crane at Hunters Point was the largest in the world when it was finished in 1947.",
+      "source_url": "https://en.wikipedia.org/wiki/Hunters_Point_Naval_Shipyard",
+      "places": [],
+      "review_note": "The place is at the edge of the view or crowds a nearby pin. Left out to keep this harbor at twelve places."
+    },
+    {
+      "fact_id": "san-francisco:29",
+      "text": "Rival egg collectors on the Farallon Islands fought an Egg War that left two men dead.",
+      "source_url": "https://en.wikipedia.org/wiki/Farallon_Islands",
+      "places": [],
+      "review_note": "The Farallon Islands are outside this harbor map."
+    },
+    {
+      "fact_id": "san-francisco:30",
+      "text": "Around 2009, hundreds of harbor porpoises became a regular sight in San Francisco Bay.",
+      "source_url": "https://www.fisheries.noaa.gov/feature-story/california-harbor-porpoises-rebound-after-coastal-gillnetting-stopped",
+      "places": [],
+      "review_note": "General port history, statistics, culture or geography; no separate local fixed site to pin."
     }
   ]
 }
