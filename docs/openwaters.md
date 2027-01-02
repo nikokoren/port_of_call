@@ -2,11 +2,13 @@
 
 [Install or update](copy-paste.md) · [Health](https://port-of-call-world.5g5wqr7kzx-466.workers.dev/health) · [Current catalog](https://port-of-call-world.5g5wqr7kzx-466.workers.dev/api/v1/harbors)
 
-The production polling URL stays the same. Rotterdam, Antwerp, Hamburg, Southampton, Los Angeles / Long Beach, Seattle and Singapore use Open Waters. Helsinki, Turku and Rauma use the separate Finnish service. No personal token, receiver or paid plan is required. This installation uses free non-commercial access. AIS observations can be delayed or incomplete. Never use for navigation.
+The production polling URL stays the same. Rotterdam, Antwerp, Hamburg, Southampton, Los Angeles / Long Beach, New York / New Jersey, Seattle and Singapore use Open Waters. Helsinki, Turku and Rauma use the separate Finnish service. No personal token, receiver or paid plan is required. This installation uses free non-commercial access. AIS observations can be delayed or incomplete. Never use for navigation.
 
-Bremerhaven, Felixstowe, New York / New Jersey, Savannah, Houston and Charleston are paused. A saved selection containing only paused ports keeps the selected map and shows a notice. Mixed selections rotate among supported ports. Clear the selection to rotate through all ten. Updating an existing plugin requires Custom Fields, Shared and all four layouts for the new menu and display features. The previous world URL continues to serve older layouts.
+Bremerhaven, Felixstowe, Savannah, Houston and Charleston are paused. A saved selection containing only paused ports keeps the selected map and shows a notice. Mixed selections rotate among supported ports. Clear the selection to rotate through all eleven. Updating an existing plugin requires Custom Fields, Shared and all four layouts for the new menu and display features. The previous world URL continues to serve older layouts.
 
 Los Angeles / Long Beach returned on 2 January 2027. A volunteer receiver began covering it after the 1 January check found none, with 215 vessels in the first check. All of those reports came from one receiver, so the port goes quiet if that receiver stops.
+
+New York / New Jersey returned the same day. Every daily check since 26 December found 63 to 111 vessels from volunteer sources. It also depends on a single receiver for nearly all reports.
 
 ## Data access and terms
 

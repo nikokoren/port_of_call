@@ -4,7 +4,7 @@
 
 **Harbor Arrivals & Departures · See who's coming and going.**
 
-Port of Call displays observed vessel positions in ten harbors. Seven use the Open Waters volunteer feed. Finland’s three ports use Fintraffic / Digitraffic.
+Port of Call displays observed vessel positions in eleven harbors. Eight use the Open Waters volunteer feed. Finland’s three ports use Fintraffic / Digitraffic.
 
 **AIS can be incomplete, delayed and inaccurate. Not for navigation.** A vessel marker is an observation, not proof of an arrival, departure or berth. Hulls point to true heading when available, otherwise course above 0.5 knots; without a usable bearing their orientation is decorative. Solid hulls indicate movement, outlined hulls indicate stopped vessels, and dashed outlines indicate positions older than 30 minutes. Five hull shapes distinguish cargo/tanker, passenger, fishing, other craft and unknown types; an optional full-screen legend explains them. The API total counts distinct vessels with recent reports in the selected observation area near the port, rather than a complete physical port census or the number of visible glyphs.
 
@@ -30,7 +30,7 @@ The Finnish catalog is deliberately limited, not the full reach of its feed: a f
 
 The former AISStream profile is retired. See [coverage and changes for existing users](docs/openwaters.md).
 
-The **Cloudflare Workers Free backend** is deployed, reusing the Python domain code with a SQLite-backed Durable Object per profile. [Setup and free-plan limits](docs/cloudflare.md). GitHub Pages hosts the setup guide and links to the recipe source files, while the collector runs on Cloudflare. The Finnish backend is **deployed and verified** at https://port-of-call.5g5wqr7kzx-466.workers.dev. All eighteen harbor/framing/Spotlight combinations and the first public monitor run passed. A hosted TRMNL import/device test is still pending; no TRMNL account access was provided. The ready-to-copy [recipe settings](settings.yml) use the verified world backend, including Finnish ports, for all ten harbors. Use the [copy-and-paste guide](docs/copy-paste.md) to update your private plugin directly from GitHub. New streams need time to receive static/voyage metadata, and an area can show no observations during cold start. [Release gates](docs/release-checklist.md).
+The **Cloudflare Workers Free backend** is deployed, reusing the Python domain code with a SQLite-backed Durable Object per profile. [Setup and free-plan limits](docs/cloudflare.md). GitHub Pages hosts the setup guide and links to the recipe source files, while the collector runs on Cloudflare. The Finnish backend is **deployed and verified** at https://port-of-call.5g5wqr7kzx-466.workers.dev. All eighteen harbor/framing/Spotlight combinations and the first public monitor run passed. A hosted TRMNL import/device test is still pending; no TRMNL account access was provided. The ready-to-copy [recipe settings](settings.yml) use the verified world backend, including Finnish ports, for all eleven harbors. Use the [copy-and-paste guide](docs/copy-paste.md) to update your private plugin directly from GitHub. New streams need time to receive static/voyage metadata, and an area can show no observations during cold start. [Release gates](docs/release-checklist.md).
 
 ## Run locally
 

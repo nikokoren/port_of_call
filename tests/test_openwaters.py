@@ -63,8 +63,9 @@ class OpenWatersBeta(unittest.TestCase):
         from port_of_call.providers import openwaters
         from port_of_call.snapshot import snapshot
         ports = served_harbors('openwaters')
-        self.assertEqual(len(ports), 10)
+        self.assertEqual(len(ports), 11)
         self.assertIn('los-angeles-long-beach', ports)
+        self.assertIn('new-york-new-jersey', ports)
         self.assertNotIn('houston', ports)
         self.assertEqual(ports['turku']['provider'], 'digitraffic')
         event = self.event()
@@ -88,7 +89,7 @@ class WorldMigration(unittest.TestCase):
         from port_of_call.rotation import retired_selection, parse_selection
         active, former = served_harbors('openwaters'), verified_harbors('aisstream')
         paused = set(former) - set(active)
-        self.assertEqual(len(paused), 6)
+        self.assertEqual(len(paused), 5)
         for key in paused:
             self.assertEqual(retired_selection(key, active, former), [key])
             for retained in ('helsinki', 'seattle'):
@@ -96,7 +97,7 @@ class WorldMigration(unittest.TestCase):
                 self.assertEqual(retired_selection(mixed, active, former), [])
                 self.assertEqual(parse_selection(mixed, active), [retained])
         self.assertEqual(retired_selection('', active, former), [])
-        self.assertEqual(len(parse_selection('', active)), 10)
+        self.assertEqual(len(parse_selection('', active)), 11)
 
     def test_old_layouts_get_correct_source_and_license(self):
         from port_of_call.payload import world_credit
