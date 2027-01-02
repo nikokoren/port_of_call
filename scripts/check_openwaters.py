@@ -44,6 +44,7 @@ def main():
         with urlopen(request, timeout=30) as response:
             data = json.load(response)
         report['areas'][harbor['id']] = summarize(data['features'], harbor['bbox'], time.time())
+        time.sleep(3)  # Stay under the anonymous limit of 20 area queries per minute.
     print(json.dumps(report, indent=2))
 
 

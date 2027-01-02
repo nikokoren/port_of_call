@@ -4,7 +4,7 @@ San Francisco is measured by the [Open Waters coverage check](openwaters.md#oper
 
 ## Framing
 
-Maintainer's choice, 2 January 2027: focus 37.785, -122.37 at zoom 10, on both OG and X. The values are stored with the candidate in [the candidate list](../scripts/candidate_ports.json). The measured area covers everything the full-screen views show on both devices, landscape and portrait.
+Maintainer's choice, 2 January 2027: zoom 11 on both OG and X, each with its own focus. This replaces the first zoom 10 choice. The values are stored with the candidate in [the candidate list](../scripts/candidate_ports.json). The measured area covers everything the full-screen views show on both devices, landscape and portrait.
 
 ## Draft port facts
 
