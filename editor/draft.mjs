@@ -29,5 +29,19 @@ export function setCamera(draft,port,device,camera){
  else (draft.harbors[port.id]??={})[device]=clean;
  return draft;
 }
+// Candidate ports were first framed in another harbor's slot. Move any view that
+// is far from its own harbor to the port it actually shows.
+export function rehome(draft,ports){
+ const gap=(camera,port)=>Math.hypot(camera.focus[0]-port.center[0],camera.focus[1]-port.center[1]);
+ for(const port of ports)for(const [device,camera] of Object.entries({...draft.harbors[port.id]})){
+  if(gap(camera,port)<1.5)continue;
+  const home=ports.reduce((a,b)=>gap(camera,b)<gap(camera,a)?b:a);
+  if(gap(camera,home)>1)continue;
+  delete draft.harbors[port.id][device];
+  if(!Object.keys(draft.harbors[port.id]).length)delete draft.harbors[port.id];
+  if(!draft.harbors[home.id]?.[device])setCamera(draft,home,device,camera);
+ }
+ return draft;
+}
 export function draftHash(draft){const bytes=new TextEncoder().encode(JSON.stringify(draft));return btoa(String.fromCharCode(...bytes)).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');}
 export function readDraftHash(hash,ports){const value=hash.replace(/^#draft=/,'');if(value.length>20000)throw new Error('Draft link is too long.');return validateDraft(JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(value.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0)))),ports);}

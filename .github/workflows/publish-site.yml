@@ -9,6 +9,7 @@ on:
       - 'scripts/build_release_site.py'
       - 'scripts/build_framing_editor.mjs'
       - 'scripts/assets.py'
+      - 'scripts/candidate_ports.json'
       - 'editor/**'
       - 'port_of_call/harbors.json'
       - 'settings.yml'

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {DRAFT_KIND,cameraFor,zoomValue,validateDraft,setCamera,draftHash,readDraftHash} from '../editor/draft.mjs';
+import {DRAFT_KIND,cameraFor,zoomValue,validateDraft,setCamera,rehome,draftHash,readDraftHash} from '../editor/draft.mjs';
 const port={id:'seattle',focus:[-122.38083,47.63245],center:[-122.3,47.6],zoom:12};
 const fresh=()=>({kind:DRAFT_KIND,schema_version:1,base_revision:'reviewed-source',harbors:{}});
 test('framing draft keeps OG and X independent and resets only the chosen view',()=>{
@@ -29,4 +29,12 @@ test('published device profiles become the editor defaults without overriding lo
  setCamera(draft,reviewed,'x',{focus:[-122.4,47.65],zoom:11});assert.equal(cameraFor(reviewed,draft,'x').zoom,11);
  setCamera(draft,reviewed,'x',reviewed.cameras.x);assert.deepEqual(draft.harbors,{});
  assert.deepEqual(cameraFor(reviewed,draft,'og'),reviewed.cameras.og);
+});
+
+test('views framed in a borrowed slot move to the port they show',()=>{
+ const amsterdam={id:'amsterdam',center:[4.85,52.405],zoom:11},rotterdam={id:'rotterdam',center:[4.2,52],zoom:10},ports=[port,rotterdam,amsterdam],view={focus:[4.7,52.44],zoom:10};
+ const draft={...fresh(),harbors:{seattle:{og:{focus:[-122.4,47.65],zoom:11},x:view}}};
+ assert.deepEqual(rehome(draft,ports).harbors,{seattle:{og:{focus:[-122.4,47.65],zoom:11}},amsterdam:{x:view}});
+ const own={...fresh(),harbors:{seattle:{x:view},amsterdam:{x:{focus:[4.9,52.4],zoom:12}}}};
+ assert.deepEqual(rehome(own,ports).harbors,{amsterdam:{x:{focus:[4.9,52.4],zoom:12}}});
 });

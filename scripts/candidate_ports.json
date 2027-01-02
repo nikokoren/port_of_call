@@ -1,0 +1,8 @@
+[
+  {"id": "san-francisco", "name": "San Francisco", "country": "USA", "tracked": true, "bbox": [-122.73, 37.44, -122.01, 38.01], "center": [-122.37, 37.785], "cameras": {"og": {"focus": [-122.37, 37.785], "zoom": 10}, "x": {"focus": [-122.37, 37.785], "zoom": 10}}},
+  {"id": "amsterdam", "name": "Amsterdam", "country": "Netherlands", "tracked": false, "bbox": [4.6, 52.285, 5.1, 52.525], "center": [4.85, 52.405], "cameras": {"og": {"focus": [4.85, 52.405], "zoom": 11}, "x": {"focus": [4.85, 52.405], "zoom": 11}}},
+  {"id": "rostock", "name": "Rostock", "country": "Germany", "tracked": false, "bbox": [11.86, 54.03, 12.36, 54.27], "center": [12.11, 54.15], "cameras": {"og": {"focus": [12.11, 54.15], "zoom": 11}, "x": {"focus": [12.11, 54.15], "zoom": 11}}},
+  {"id": "gothenburg", "name": "Gothenburg", "country": "Sweden", "tracked": false, "bbox": [11.6, 57.57, 12.1, 57.81], "center": [11.85, 57.69], "cameras": {"og": {"focus": [11.85, 57.69], "zoom": 11}, "x": {"focus": [11.85, 57.69], "zoom": 11}}},
+  {"id": "barcelona", "name": "Barcelona", "country": "Spain", "tracked": false, "bbox": [1.92, 41.23, 2.42, 41.47], "center": [2.17, 41.35], "cameras": {"og": {"focus": [2.17, 41.35], "zoom": 11}, "x": {"focus": [2.17, 41.35], "zoom": 11}}},
+  {"id": "copenhagen", "name": "Copenhagen", "country": "Denmark", "tracked": false, "bbox": [12.38, 55.58, 12.88, 55.82], "center": [12.63, 55.7], "cameras": {"og": {"focus": [12.63, 55.7], "zoom": 11}, "x": {"focus": [12.63, 55.7], "zoom": 11}}}
+]

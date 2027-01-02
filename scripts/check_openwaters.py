@@ -2,6 +2,7 @@
 import json
 import time
 from collections import Counter
+from pathlib import Path
 from urllib.request import Request, urlopen
 
 from port_of_call.catalog import stream_harbors
@@ -10,14 +11,9 @@ from port_of_call.model import contains, iso, position
 AGENT = 'PortOfCall/0.1 (https://github.com/nikokoren/port_of_call)'
 
 
-# Areas under evaluation: measured here, but absent from the harbor registry,
-# the public catalog and the collector.
-CANDIDATES = [
-    # Bounds cover the approved OG and X views in both orientations. See docs/san-francisco.md.
-    dict(id='san-francisco', bbox=[-122.73, 37.44, -122.01, 38.01],
-         cameras={'og': {'focus': [-122.37, 37.785], 'zoom': 10},
-                  'x': {'focus': [-122.37, 37.785], 'zoom': 10}}),
-]
+# Areas under evaluation, absent from the harbor registry, the public catalog and
+# the collector. The framing editor lists them all; only tracked ones are measured.
+CANDIDATES = json.loads((Path(__file__).parent/'candidate_ports.json').read_text())
 
 
 def summarize(features, bbox, now):
@@ -41,7 +37,7 @@ def summarize(features, bbox, now):
 
 def main():
     report = dict(started=iso(time.time()), areas={})
-    for harbor in stream_harbors() + CANDIDATES:
+    for harbor in stream_harbors() + [c for c in CANDIDATES if c['tracked']]:
         west, south, east, north = harbor['bbox']
         url = f'https://ais.openwaters.io/v1/vessels?bbox={south},{west},{north},{east}&max_age=30m'
         request = Request(url, headers={'User-Agent': AGENT})

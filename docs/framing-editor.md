@@ -12,6 +12,8 @@ OG and X drafts are independent. Orientation changes the preview dimensions whil
 
 The focus coordinate is the harbor anchor in the clear part of the map, beside or above the port card. It differs from the visible map center when the card occupies space. The editor accounts for that offset when exporting a drag, so loading a draft reproduces its framing. The standard preview uses OG 800×480 at 1-bit, and X 1040×780 logical pixels scaled by the native framework to 1872×1404 at 4-bit; portrait swaps the dimensions. **Fit to window** changes only the editor's display scale.
 
+New ports under consideration appear first in the harbor menu. They come from [the candidate list](../scripts/candidate_ports.json) and are not in the plugin. Their dashed outline is the area measured, or proposed for measuring, by the coverage check. Add `?harbor=amsterdam` to the address to open a particular port.
+
 ## Can zoom be fractional?
 
 The native **helpers use whole numbers** in the pinned framework:
